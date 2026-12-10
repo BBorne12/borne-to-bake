@@ -179,9 +179,6 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
   transition: opacity .3s ease, transform .3s ease;
 }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform .5s ease; }
-.gallery-grid { grid-auto-flow: dense; }
-.gallery-item.is-wide { grid-column: span 2; aspect-ratio: auto; }
-.gallery-item.is-wide img { position: absolute; inset: 0; object-position: center; }
 .gallery-item:hover img { transform: scale(1.06); }
 .gallery-item figcaption {
   position: absolute; inset: auto 0 0 0; padding: 2.5rem 1.1rem 1rem;
@@ -193,6 +190,9 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
 .gallery-item:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .gallery-item.is-hidden { display: none; }
 
+.show-more-wrap { text-align: center; margin-top: 2rem; }
+.show-more { font: inherit; font-weight: 700; cursor: pointer; background: transparent; }
+.show-more[hidden] { display: none; }
 .gallery-more { text-align: center; margin: 2.5rem 0 0; }
 
 /* ---------- Holiday Menu ---------- */
@@ -328,9 +328,6 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
 @media (max-width: 960px) {
   .offer-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-  .gallery-item.narrow-on-small { grid-column: auto; aspect-ratio: 1; }
-  .gallery-item.narrow-on-small img { position: static; }
-  .gallery-item.is-wide:not(.narrow-on-small) { aspect-ratio: 2 / 1; }
   .about-inner, .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
   .about-photo { max-width: 380px; margin-inline: auto; }
 }

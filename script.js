@@ -41,14 +41,40 @@ filters.forEach((btn) => {
   if (f !== "all" && !items.some((i) => i.dataset.category === f)) btn.hidden = true;
 });
 
+// Show the first PAGE_SIZE photos of the current filter; "Show more" reveals the rest
+const PAGE_SIZE = 12;
+const showMoreBtn = document.querySelector(".show-more");
+let currentFilter = "all";
+let expanded = false;
+
+function applyGallery() {
+  let shown = 0;
+  items.forEach((item) => {
+    const match = currentFilter === "all" || item.dataset.category === currentFilter;
+    const collapsed = match && !expanded && shown >= PAGE_SIZE;
+    if (match) shown++;
+    item.classList.toggle("is-hidden", !match || collapsed);
+  });
+  const extra = shown - PAGE_SIZE;
+  showMoreBtn.hidden = expanded || extra <= 0;
+  showMoreBtn.textContent = `Show ${extra} more`;
+}
+
 filters.forEach((btn) => {
   btn.addEventListener("click", () => {
     filters.forEach((b) => b.classList.toggle("is-active", b === btn));
-    const f = btn.dataset.filter;
-    items.forEach((item) => {
-      item.classList.toggle("is-hidden", f !== "all" && item.dataset.category !== f);
-    });
+    currentFilter = btn.dataset.filter;
+    expanded = false;
+    applyGallery();
   });
+});
+
+showMoreBtn.addEventListener("click", () => {
+  const firstNew = visibleItems().length;
+  expanded = true;
+  applyGallery();
+  const next = visibleItems()[firstNew];
+  if (next) next.focus({ preventScroll: true });
 });
 
 // ---------- Lightbox ----------
@@ -108,3 +134,6 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowLeft") show(current - 1);
   if (e.key === "ArrowRight") show(current + 1);
 });
+
+// Initial gallery state
+applyGallery();
