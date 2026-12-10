@@ -285,7 +285,6 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
 .contact-list li > span { display: grid; }
 .contact-note { font-size: .85rem; color: rgba(246,234,210,.7); }
 .contact-preferred a { font-weight: 700; font-size: 1.15rem; color: var(--gold) !important; }
-.contact-hint { font-size: .85rem; color: rgba(246,234,210,.7); margin: .9rem 0 0; max-width: 40ch; }
 .menu-text-hint { font-size: .9rem; margin: .8rem 0 0 !important; color: var(--brown-2); }
 .contact .btn-primary { background: var(--gold); color: var(--brown); }
 .contact .btn-primary:hover { background: var(--cream-light); }
