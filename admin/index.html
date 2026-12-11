@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Borne to Bake | Admin</title>
+  <link rel="icon" href="../images/logo-round.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patua+One&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <!-- PIN screen -->
+  <main id="login" class="login" hidden>
+    <form class="login-card" id="login-form" autocomplete="off">
+      <img src="../images/logo-round.webp" alt="" width="96" height="96">
+      <h1>Borne to Bake admin</h1>
+      <label for="pin">Enter your PIN</label>
+      <input id="pin" name="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="12" required autofocus>
+      <button class="btn btn-primary" type="submit">Sign in</button>
+      <p class="login-msg" id="login-msg" role="alert"></p>
+    </form>
+  </main>
+
+  <!-- Portal -->
+  <div id="app" hidden>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="../" target="_blank" rel="noopener">
+          <img src="../images/logo-round.webp" alt="" width="36" height="36">
+          <span>Borne to Bake <small>admin</small></span>
+        </a>
+        <span class="status" id="status" title="Whether your latest change is on the website yet"></span>
+        <button class="link-btn" id="sign-out" type="button">Sign out</button>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="posts">New posts <span class="count" id="posts-count" hidden></span></button>
+        <button role="tab" data-tab="gallery">Gallery</button>
+        <button role="tab" data-tab="text">Website text</button>
+        <button role="tab" data-tab="settings">Settings</button>
+        <button role="tab" data-tab="usage">Site usage</button>
+        <button role="tab" data-tab="history">Recent changes</button>
+      </nav>
+    </header>
+    <main class="panel" id="panel"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <div class="busy" id="busy" hidden><div class="spinner"></div><p id="busy-msg">Saving…</p></div>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

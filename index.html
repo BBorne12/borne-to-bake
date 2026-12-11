@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Borne to Bake | Custom Cakes &amp; Baked Goods in Carmel, Indiana</title>
-  <meta name="description" content="Borne to Bake is a home-based cottage bakery in Carmel, Indiana, making custom cakes, cupcakes, cookies, pies, cheesecakes and more.">
+  <title data-edit="seo.title" data-edit-type="plain">Borne to Bake | Custom Cakes &amp; Baked Goods in Carmel, Indiana</title>
+  <meta name="description" data-edit="seo.description" data-edit-type="attr" content="Borne to Bake is a home-based cottage bakery in Carmel, Indiana, making custom cakes, cupcakes, cookies, pies, cheesecakes and more.">
   <link rel="icon" href="images/logo-round.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,6 +12,9 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <!-- ============ ANNOUNCEMENT (edited in the admin portal; hidden when empty) ============ -->
+  <div class="announcement" data-edit="announcement"></div>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
@@ -25,7 +28,7 @@
       </button>
       <nav class="site-nav" id="site-nav">
         <a href="#gallery">Gallery</a>
-        <a href="#menu">Holiday Menu</a>
+        <a href="#menu" data-toggle="menu" data-edit="nav.menu" data-edit-type="plain">Holiday Menu</a>
         <a href="#about">About</a>
         <a href="#order">How to Order</a>
         <a href="#contact" class="nav-cta">Contact</a>
@@ -38,9 +41,9 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Cottage bakery &middot; Carmel, Indiana</p>
-          <h1>Homemade cakes &amp; sweets, baked with love.</h1>
-          <p class="lead">
+          <p class="eyebrow" data-edit="hero.eyebrow">Cottage bakery &middot; Carmel, Indiana</p>
+          <h1 data-edit="hero.title">Homemade cakes &amp; sweets, baked with love.</h1>
+          <p class="lead" data-edit="hero.lead">
             Custom cakes, cupcakes, cookies, pies, cheesecakes and more,
             made to order in small batches right here in Carmel.
           </p>
@@ -63,29 +66,29 @@
             <div class="offer-icon" aria-hidden="true">
               <svg viewBox="0 0 64 64"><path d="M32 6c2 3 3 5 0 8-3-3-2-5 0-8z"/><rect x="30" y="14" width="4" height="10" rx="1"/><path d="M14 30c0-3 2-6 6-6h24c4 0 6 3 6 6v6H14z"/><rect x="8" y="36" width="48" height="16" rx="3"/><rect x="4" y="54" width="56" height="4" rx="2"/></svg>
             </div>
-            <h3>Custom Cakes</h3>
-            <p>Birthdays, showers, anniversaries and every celebration in between.</p>
+            <h3 data-edit="offer1.title">Custom Cakes</h3>
+            <p data-edit="offer1.text">Birthdays, showers, anniversaries and every celebration in between.</p>
           </article>
           <article class="offer-card">
             <div class="offer-icon" aria-hidden="true">
               <svg viewBox="0 0 64 64"><path d="M16 30c-4 0-6-4-4-7 1-2 4-3 6-2 0-6 6-10 12-9 2-5 10-5 12 0 6-1 12 3 12 9 2-1 5 0 6 2 2 3 0 7-4 7z" transform="translate(-4 0)"/><path d="M14 34h36l-5 24H19z"/></svg>
             </div>
-            <h3>Cupcakes</h3>
-            <p>By the dozen, in classic and seasonal flavors, decorated to match your theme.</p>
+            <h3 data-edit="offer2.title">Cupcakes</h3>
+            <p data-edit="offer2.text">By the dozen, in classic and seasonal flavors, decorated to match your theme.</p>
           </article>
           <article class="offer-card">
             <div class="offer-icon" aria-hidden="true">
               <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><circle cx="24" cy="24" r="3" fill="#f6ead2"/><circle cx="38" cy="22" r="2.5" fill="#f6ead2"/><circle cx="40" cy="36" r="3" fill="#f6ead2"/><circle cx="26" cy="40" r="2.5" fill="#f6ead2"/></svg>
             </div>
-            <h3>Cookies</h3>
-            <p>Decorated sugar cookies and bakery-style favorites for parties and gifts.</p>
+            <h3 data-edit="offer3.title">Cookies</h3>
+            <p data-edit="offer3.text">Decorated sugar cookies and bakery-style favorites for parties and gifts.</p>
           </article>
           <article class="offer-card">
             <div class="offer-icon" aria-hidden="true">
               <svg viewBox="0 0 64 64"><path d="M32 4l7 16 17 2-13 11 4 17-15-9-15 9 4-17L8 22l17-2z"/></svg>
             </div>
-            <h3>Pies, Cheesecakes &amp; More</h3>
-            <p>Pies, cheesecakes, cake jars and seasonal specials. Follow along on social media to catch them.</p>
+            <h3 data-edit="offer4.title">Pies, Cheesecakes &amp; More</h3>
+            <p data-edit="offer4.text">Pies, cheesecakes, cake jars and seasonal specials. Follow along on social media to catch them.</p>
           </article>
         </div>
       </div>
@@ -95,9 +98,9 @@
     <section class="gallery-section" id="gallery">
       <div class="container">
         <div class="section-head">
-          <p class="script">fresh from the oven</p>
-          <h2>Recent Bakes</h2>
-          <p>A look at some of the cakes and treats that have recently left our kitchen.</p>
+          <p class="script" data-edit="gallery.script">fresh from the oven</p>
+          <h2 data-edit="gallery.heading">Recent Bakes</h2>
+          <p data-edit="gallery.intro">A look at some of the cakes and treats that have recently left our kitchen.</p>
         </div>
 
         <div class="filters" role="group" aria-label="Filter gallery">
@@ -108,15 +111,14 @@
         </div>
 
         <!--
-          TO ADD A PHOTO: put the image file in images/gallery, then copy one of the
-          <figure> blocks below and change the src, alt text and caption.
-          data-category must be one of: cakes, cupcakes, cookies
-          (filter buttons with no photos are hidden automatically).
+          The photos below are generated from content/gallery.json. Manage them in the
+          admin portal (/admin/) or edit that file; data-category is cakes, cupcakes or cookies.
         -->
         <div class="gallery-grid">
+          <!-- gallery:start (generated from content/gallery.json by the admin portal) -->
           <figure class="gallery-item" data-category="cakes">
             <img src="images/gallery/thirty-bow-cake.jpg" alt="White buttercream cake with black ribbon bows and the word Thirty in black script on top" loading="lazy">
-            <figcaption>&ldquo;Thirty&rdquo; Birthday Cake with Black Bows</figcaption>
+            <figcaption>“Thirty” Birthday Cake with Black Bows</figcaption>
           </figure>
           <figure class="gallery-item" data-category="cakes">
             <img src="images/gallery/pink-castle-cake.jpg" alt="Pink drip cake with sprinkles, hearts, macarons and a pink glitter castle topper" loading="lazy">
@@ -187,12 +189,12 @@
             <figcaption>Cupcakes by the Dozen</figcaption>
           </figure>
           <figure class="gallery-item" data-category="cakes">
-            <img src="images/gallery/bride-to-be-hydrangea-cake.jpg" alt="White cake with blue hydrangeas, baby&#x27;s breath and a gold Bride to Be topper" loading="lazy">
+            <img src="images/gallery/bride-to-be-hydrangea-cake.jpg" alt="White cake with blue hydrangeas, baby's breath and a gold Bride to Be topper" loading="lazy">
             <figcaption>Bride-to-Be Hydrangea Cake</figcaption>
           </figure>
           <figure class="gallery-item" data-category="cakes">
             <img src="images/gallery/vintage-1976-cake.jpg" alt="Two-tier cream cake with chocolate drip, mini bottles and a Vintage 1976 Aged to Perfection plaque" loading="lazy">
-            <figcaption>&ldquo;Vintage 1976&rdquo; 50th Birthday Cake</figcaption>
+            <figcaption>“Vintage 1976” 50th Birthday Cake</figcaption>
           </figure>
           <figure class="gallery-item" data-category="cakes">
             <img src="images/gallery/vintage-butterfly-cake.jpg" alt="Small vintage-piped cake in cream, pink and lavender with purple butterflies" loading="lazy">
@@ -228,7 +230,7 @@
           </figure>
           <figure class="gallery-item" data-category="cakes">
             <img src="images/gallery/scorpio-birthday-cake.jpg" alt="Black and red heart-piped birthday cake with playing cards, dice and a Big Scorpio Energy topper" loading="lazy">
-            <figcaption>&ldquo;Big Scorpio Energy&rdquo; Birthday Cake</figcaption>
+            <figcaption>“Big Scorpio Energy” Birthday Cake</figcaption>
           </figure>
           <figure class="gallery-item" data-category="cakes">
             <img src="images/gallery/cherry-bow-birthday-cake.jpg" alt="White vintage-piped cake with cherries, red bows and Happy Birthday in red" loading="lazy">
@@ -238,6 +240,7 @@
             <img src="images/gallery/christmas-sugar-cookies.jpg" alt="Round sugar cookies iced red, green and white with holiday sprinkles" loading="lazy">
             <figcaption>Christmas Sugar Cookies</figcaption>
           </figure>
+          <!-- gallery:end -->
         </div>
 
         <div class="show-more-wrap">
@@ -254,22 +257,22 @@
 
     <!-- ============ HOLIDAY MENU ============
          Seasonal: update or remove this whole section when the holiday menu changes. -->
-    <section class="menu" id="menu">
+    <section class="menu" id="menu" data-toggle="menu">
       <div class="container">
         <div class="section-head">
-          <p class="script">'tis the season</p>
-          <h2>Holiday 2026 Menu</h2>
-          <p>Homemade pies for your holiday table. Every pie is 9 inches and serves 8.</p>
+          <p class="script" data-edit="menu.script">'tis the season</p>
+          <h2 data-edit="menu.heading">Holiday 2026 Menu</h2>
+          <p data-edit="menu.intro">Homemade pies for your holiday table. Every pie is 9 inches and serves 8.</p>
         </div>
 
         <div class="menu-card">
           <div class="menu-col">
             <div class="menu-heading">
-              <h3>Holiday Pies</h3>
-              <span class="price">$35</span>
+              <h3 data-edit="menu.col1.title">Holiday Pies</h3>
+              <span class="price" data-edit="menu.col1.price" data-edit-type="plain">$35</span>
             </div>
-            <p class="menu-sub">All fruit pies can be made with a Dutch (crumble) or lattice top.</p>
-            <ul class="menu-list menu-list--grid">
+            <p class="menu-sub" data-edit="menu.col1.sub">All fruit pies can be made with a Dutch (crumble) or lattice top.</p>
+            <ul class="menu-list menu-list--grid" data-edit="menu.col1.items" data-edit-type="menulist">
               <li>Apple</li>
               <li>Cherry</li>
               <li>Blueberry</li>
@@ -279,17 +282,17 @@
               <li>Sugar Cream</li>
               <li><span>French Silk<sup>*</sup></span></li>
             </ul>
-            <p class="menu-footnote"><sup>*</sup>French Silk pies are topped with fresh whipped cream. Add an extra tub for $5.</p>
+            <p class="menu-footnote" data-edit="menu.col1.footnote" data-edit-type="menutext"><sup>*</sup>French Silk pies are topped with fresh whipped cream. Add an extra tub for $5.</p>
           </div>
 
           <div class="menu-divider" aria-hidden="true"></div>
 
           <div class="menu-col">
             <div class="menu-heading">
-              <h3>Specialty Pies</h3>
-              <span class="price">$40</span>
+              <h3 data-edit="menu.col2.title">Specialty Pies</h3>
+              <span class="price" data-edit="menu.col2.price" data-edit-type="plain">$40</span>
             </div>
-            <ul class="menu-list">
+            <ul class="menu-list" data-edit="menu.col2.items" data-edit-type="pairs">
               <li>
                 <strong>Apple Cranberry</strong>
                 <span class="badge">&#9733; &ldquo;Current in Carmel&rdquo; Holiday Bake-off winner</span>
@@ -310,9 +313,9 @@
         </div>
 
         <div class="menu-notes">
-          <p><strong>Gluten-free and vegan options available</strong> (+$5).</p>
-          <p><strong>Reserve your pie:</strong> payment in full holds your spot. Pickup in southwest Carmel, or delivery for a fee.</p>
-          <a href="sms:+13174267630" class="btn btn-primary">Text to order a holiday pie</a>
+          <p data-edit="menu.note1"><strong>Gluten-free and vegan options available</strong> (+$5).</p>
+          <p data-edit="menu.note2"><strong>Reserve your pie:</strong> payment in full holds your spot. Pickup in southwest Carmel, or delivery for a fee.</p>
+          <a href="sms:+13174267630" class="btn btn-primary" data-edit="menu.button" data-edit-type="plain">Text to order a holiday pie</a>
           <p class="menu-text-hint">Text <strong>(317) 426-7630</strong> with the pies you'd like and your pickup date.</p>
         </div>
       </div>
@@ -322,22 +325,22 @@
     <section class="about" id="about">
       <div class="container about-inner">
         <div class="about-photo">
-          <img src="images/placeholders/baker.svg" alt="Placeholder: photo of the baker">
+          <img src="images/placeholders/baker.svg" alt="Placeholder: photo of the baker" data-edit="about.photo" data-edit-type="image">
         </div>
         <div class="about-text">
-          <p class="script">meet the baker</p>
-          <h2>Baked from the heart, in our home kitchen</h2>
-          <p>
+          <p class="script" data-edit="about.script">meet the baker</p>
+          <h2 data-edit="about.heading">Baked from the heart, in our home kitchen</h2>
+          <p data-edit="about.p1">
             Hi, I'm Tiffany, the baker behind Borne to Bake. [Placeholder: a few
             sentences about how she got started baking, what she loves about it, and
             what makes her cakes special.]
           </p>
-          <p>
+          <p data-edit="about.p2">
             Borne to Bake is a home-based cottage bakery in Carmel, Indiana. Every order is
             made from scratch in small batches, so each cake gets the time and attention
             your celebration deserves.
           </p>
-          <ul class="about-points">
+          <ul class="about-points" data-edit="about.points" data-edit-type="list">
             <li>&ldquo;Current in Carmel&rdquo; Holiday Bake-off winner</li>
             <li>Made from scratch</li>
             <li>Small-batch, made to order</li>
@@ -352,28 +355,28 @@
     <section class="order" id="order">
       <div class="container">
         <div class="section-head">
-          <p class="script">let's make something sweet</p>
-          <h2>How to Order</h2>
-          <p>Online ordering is coming soon. For now, ordering is simple:</p>
+          <p class="script" data-edit="order.script">let's make something sweet</p>
+          <h2 data-edit="order.heading">How to Order</h2>
+          <p data-edit="order.intro">Online ordering is coming soon. For now, ordering is simple:</p>
         </div>
         <ol class="steps">
           <li>
             <span class="step-num">1</span>
-            <h3>Send a text</h3>
+            <h3 data-edit="order.step1.title">Send a text</h3>
             <p>Text <a href="sms:+13174267630">(317) 426-7630</a> with your date, the occasion, how many people you're serving, and any ideas or inspiration photos.</p>
           </li>
           <li>
             <span class="step-num">2</span>
-            <h3>Design it together</h3>
-            <p>We'll talk through flavors, design and pricing, and confirm your order details.</p>
+            <h3 data-edit="order.step2.title">Design it together</h3>
+            <p data-edit="order.step2.text">We'll talk through flavors, design and pricing, and confirm your order details.</p>
           </li>
           <li>
             <span class="step-num">3</span>
-            <h3>Pick up or delivery</h3>
-            <p>Pick up your order in southwest Carmel, or have it delivered for a small fee. Then celebrate!</p>
+            <h3 data-edit="order.step3.title">Pick up or delivery</h3>
+            <p data-edit="order.step3.text">Pick up your order in southwest Carmel, or have it delivered for a small fee. Then celebrate!</p>
           </li>
         </ol>
-        <p class="order-note">
+        <p class="order-note" data-edit="order.note">
           Please secure your order at least <strong>one week</strong> before your pickup date.
           Payment in full holds your spot on the calendar. Venmo, Zelle and Cash App are accepted.
           Gluten-free and vegan options are available. Just ask, since pricing varies by item.
@@ -385,15 +388,15 @@
     <section class="contact" id="contact">
       <div class="container contact-inner">
         <div class="contact-text">
-          <p class="script">say hello</p>
-          <h2>Get in Touch</h2>
-          <p>Have a celebration coming up? We'd love to hear about it. <strong>Texting is the best way to reach us.</strong></p>
+          <p class="script" data-edit="contact.script">say hello</p>
+          <h2 data-edit="contact.heading">Get in Touch</h2>
+          <p data-edit="contact.intro">Have a celebration coming up? We'd love to hear about it. <strong>Texting is the best way to reach us.</strong></p>
           <ul class="contact-list">
             <li class="contact-preferred">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-4.6 3.7A.9.9 0 0 1 2 21V5a2 2 0 0 1 2-2zm3 6.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg>
               <span>
                 <a href="sms:+13174267630">Text (317) 426-7630</a>
-                <span class="contact-note">Preferred &middot; calls welcome too</span>
+                <span class="contact-note" data-edit="contact.phone_note">Preferred &middot; calls welcome too</span>
               </span>
             </li>
             <li>
@@ -404,15 +407,15 @@
             </li>
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></svg>
-              <span>Southwest Carmel, Indiana &middot; pickup or delivery</span>
+              <span data-edit="contact.location">Southwest Carmel, Indiana &middot; pickup or delivery</span>
             </li>
           </ul>
-          <a href="sms:+13174267630" class="btn btn-primary">Text us about an order</a>
+          <a href="sms:+13174267630" class="btn btn-primary" data-edit="contact.button" data-edit-type="plain">Text us about an order</a>
         </div>
 
         <div class="social-card">
-          <h3>Follow along</h3>
-          <p>See our newest creations and seasonal specials first.</p>
+          <h3 data-edit="contact.social_title">Follow along</h3>
+          <p data-edit="contact.social_text">See our newest creations and seasonal specials first.</p>
           <div class="social-links">
             <a href="#" class="social-btn" data-social="facebook" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.5V8H8v3.5h2V22h4V11.5h2.7L17 8z"/></svg>
@@ -432,7 +435,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <img src="images/logo-round.webp" alt="Borne to Bake logo" width="90" height="90">
-      <p class="footer-name">Borne to Bake &middot; Carmel, Indiana</p>
+      <p class="footer-name" data-edit="footer.name">Borne to Bake &middot; Carmel, Indiana</p>
       <div class="footer-social">
         <a href="#" data-social="facebook" aria-label="Facebook" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.5V8H8v3.5h2V22h4V11.5h2.7L17 8z"/></svg>
@@ -441,11 +444,12 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zm4.5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.6a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>
         </a>
       </div>
-      <p class="disclaimer">
+      <p class="disclaimer" data-edit="footer.disclaimer">
         This product is home produced and processed and the production area has not been
         inspected by the Indiana Department of Health. Products may contain or come into
         contact with common allergens, including wheat, eggs, milk, soy, and tree nuts.
       </p>
+      <p class="privacy" data-edit="footer.privacy">This site keeps basic visit statistics (approximate location based on your IP address, device type, and which photos and links are opened) to help us improve it.</p>
       <p class="copyright">&copy; <span id="year"></span> Borne to Bake. All rights reserved.</p>
     </div>
   </footer>
@@ -462,5 +466,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="stats.js"></script>
 </body>
 </html>

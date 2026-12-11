@@ -1,54 +1,58 @@
-# Weekly gallery update (instructions for the scheduled Claude task)
+# Weekly post check (instructions for the scheduled Claude task)
 
-Runs Monday mornings on this computer, in this repository. It has two parts: first publish what
-Tiffany approved last time, then collect new posts and email them to her for review.
-Talk to the review mailer only through `py tools/review_client.py` (see [review-mailer/SETUP.md](review-mailer/SETUP.md)).
+Runs Monday mornings on this computer, in this repository. It collects new Instagram and Facebook
+posts and adds them to the review list in the admin portal (bornetobakebakery.com/admin/, tab
+**New posts**), where Tiffany approves or rejects them. This task never adds anything to the
+public gallery itself: only the portal does that.
 
-## 0. Get ready
-- `git pull` on `main`. If the working tree has someone else's uncommitted changes, stop and report.
-- `py tools/review_client.py ping` must answer `ok`. If it fails, stop and report: nothing gets
-  emailed this week.
+## 1. Get ready
+- `git pull` on `main`. If the working tree has uncommitted changes you didn't make, stop and report.
 
-## 1. Publish last week's decisions
-`py tools/review_client.py decisions`
-- **approved**: for each, add the photo to the gallery:
-  - Copy `review-queue/<post_id>.jpg` to `images/gallery/<slug>.jpg`. If the queued file is
-    missing, download the post's image again at the same low resolution (about 640 px wide is fine).
-  - Add a `<figure class="gallery-item" data-category="<category>">` block at the **top** of
-    `.gallery-grid` in `index.html`, with the `alt` text and the caption, in the same style as the
-    existing blocks (HTML entities for curly quotes and apostrophes).
-- **rejected**: nothing to add.
-- Commit the approved ones together (for example "Add 3 approved posts to the gallery"), push to
-  `main` (GitHub Pages publishes bornetobakebakery.com), then
-  `py tools/review_client.py mark published <ids…>` and `py tools/review_client.py mark closed <rejected ids…>`.
-  Delete their files from `review-queue/`.
-- **pending**: leave them. Next week's email reminds Tiffany about them.
-
-## 2. Collect new posts
-- Check Instagram `@borne_to_bake` (https://www.instagram.com/borne_to_bake/) and Facebook
+## 2. Find new posts
+- Look at Instagram `@borne_to_bake` (https://www.instagram.com/borne_to_bake/) and Facebook
   (https://www.facebook.com/TiffanyBornetoBake/) for posts newer than `last_checked` in
   `.instagram-sync.json`.
-- Skip any post id already in `reviewed_post_ids` or already in the review sheet (`decisions` lists
-  every pending, approved and rejected id). Facebook often repeats Instagram posts: when it shows
-  the same photo, keep only the Instagram one. Give Facebook ids a `fb_` prefix.
-- Only photos of bakes belong in the gallery. Skip videos with no clear still, text-only posts,
-  menus and announcements. Mention what you skipped in the run summary.
-- For each kept post, save its image (the normal low-resolution one is fine) as
-  `review-queue/<post_id>.jpg`, then write:
-  - `caption`: a short gallery title, like the existing ones ("Pink Castle Drip Cake")
+- Skip any post already in `reviewed_post_ids`, or already waiting in `content/pending.json`
+  (`posts[].id`, `posts[].sources[].url`).
+- **One entry per bake, not per network.** Tiffany usually shares the same post on both. When a
+  Facebook post matches an Instagram post (same photo, or same caption within a few days), make it
+  **one** entry with both links in `sources`, using the Instagram post id. Add a Facebook-only
+  post with the id `fb_<facebook post id>`.
+- Only photos of bakes belong in the gallery. Skip text-only posts, menus, flyers, announcements,
+  and videos without a clear still. For a carousel, use the photo that best shows the bake. List
+  what you skipped in the run summary.
+
+## 3. Add them to the review list
+For each new post:
+- Save its image at normal social-media resolution (about 640 px wide is plenty; the site doesn't
+  need high resolution) as `images/pending/<id>.jpg`.
+- Add an entry at the **top** of `posts` in `content/pending.json`:
+  ```json
+  {
+    "id": "DgxM4AAh5Kx",
+    "image": "images/pending/DgxM4AAh5Kx.jpg",
+    "caption": "Pink Castle Drip Cake",
+    "alt": "Pink drip cake with sprinkles, hearts, macarons and a pink glitter castle topper",
+    "category": "cakes",
+    "posted_on": "2026-12-14",
+    "original_text": "the post's own text, shortened if very long",
+    "sources": [
+      { "network": "instagram", "url": "https://www.instagram.com/p/DgxM4AAh5Kx/" },
+      { "network": "facebook", "url": "https://www.facebook.com/…" }
+    ]
+  }
+  ```
+  - `caption`: a short gallery title in the style of `content/gallery.json` ("Pink Castle Drip Cake")
   - `alt`: one plain sentence describing the photo
   - `category`: `cakes`, `cupcakes` or `cookies`
-  - `slug`: lowercase-hyphenated file name, not already used in `images/gallery/`
-  - `posted_on`: the post date (ISO), `post_url`, `source` (`instagram` or `facebook`)
+- Add every id you looked at (kept or skipped) to the front of `reviewed_post_ids` in
+  `.instagram-sync.json`, and set `last_checked` to today.
+- Leave `history` in `content/pending.json`, `content/gallery.json` and `index.html` alone.
 
-## 3. Email Tiffany
-- Write `review-queue/batch.json` (`{"batch": "<today>", "posts": [... with "image": "review-queue/<id>.jpg"]}`)
-  and run `py tools/review_client.py submit review-queue/batch.json`.
-  This also reminds her about anything still pending. With nothing new and nothing pending, no
-  email is sent.
-- Add the new ids to `reviewed_post_ids` (newest first) and set `last_checked` to today in
-  `.instagram-sync.json`. Commit and push.
+## 4. Save
+- Commit (for example "Weekly post check: 3 new posts to review") and push to `main`.
+  If the push is rejected because the portal saved something meanwhile, `git pull --rebase` and push again.
 
 ## Finish
-Summarize in a few lines: what was published, what was emailed, what was skipped and why, and
-anything that failed.
+Summarize in a few lines: how many posts were added for review, what was skipped and why, and
+anything that failed (for example, Instagram asking to sign in).

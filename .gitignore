@@ -1,6 +1,5 @@
 .claude/
 .DS_Store
 Thumbs.db
-tools/review-mailer/.config.json
-review-queue/
+tools/admin-backend/.recovery.json
 __pycache__/

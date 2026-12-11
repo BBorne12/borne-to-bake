@@ -89,6 +89,21 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
 .btn-outline { border-color: var(--brown); color: var(--brown); }
 .btn-outline:hover { background: var(--brown); color: var(--cream-light); }
 
+/* ---------- Announcement banner (set in the admin portal; hidden when empty) ---------- */
+.announcement {
+  background: var(--brown);
+  color: var(--cream);
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.55rem 1.25rem;
+}
+.announcement:empty { display: none; }
+.announcement strong { color: var(--gold); }
+
+/* Sections the admin portal can switch off */
+[data-toggle][hidden] { display: none !important; }
+
 /* ---------- Header ---------- */
 .site-header {
   position: sticky;
@@ -308,6 +323,7 @@ section { padding: clamp(4rem, 8vw, 6.5rem) 0; }
 .footer-social a:hover { background: var(--copper); }
 .footer-social svg { width: 20px; height: 20px; fill: var(--cream); }
 .disclaimer { max-width: 640px; font-size: .8rem; line-height: 1.5; margin: .5rem 0 0; opacity: .8; }
+.privacy { max-width: 640px; font-size: .75rem; line-height: 1.5; margin: 0; opacity: .6; }
 .copyright { margin: 0; font-size: .8rem; opacity: .6; }
 
 /* ---------- Lightbox ---------- */

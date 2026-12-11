@@ -2,23 +2,42 @@
 
 Website for **Borne to Bake**, a home-based cottage bakery in Carmel, Indiana.
 
-A simple static site (plain HTML, CSS and JavaScript, no build step) showing recent bakes,
-the current holiday menu, how to order, and contact and social links.
+A simple static site (plain HTML, CSS and JavaScript, no build step), published by GitHub Pages at
+[bornetobakebakery.com](https://bornetobakebakery.com).
+
+## Admin portal
+
+[bornetobakebakery.com/admin/](https://bornetobakebakery.com/admin/) is PIN-protected. From it you can:
+
+- approve or reject new Instagram/Facebook posts for the gallery (collected weekly),
+- edit, reorder, remove or add gallery photos,
+- edit the text on the website, set an announcement banner, show or hide the holiday menu,
+- change the phone number, email and social links,
+- see site usage: visits, unique visitors, approximate locations, where visitors came from, photos viewed and links tapped,
+- change the PIN,
+- see recent changes and undo the last one.
+
+Each save becomes a commit on `main`, and the site updates about a minute later. The portal talks
+to a Google Apps Script service that checks the PIN and holds the GitHub key; see
+[tools/admin-backend/SETUP.md](tools/admin-backend/SETUP.md). The weekly post check is described in
+[tools/WEEKLY_UPDATE.md](tools/WEEKLY_UPDATE.md).
 
 ## Files
 
-- `index.html` – all page content
-- `styles.css` – look and layout (brand colors are at the top)
-- `script.js` – Facebook/Instagram links (set once at the top), gallery filter, photo viewer, mobile menu
-- `images/gallery/` – gallery photos
-- `images/logo-round.webp` – logo with transparent background
-
-## Updating
-
-- **Add a gallery photo:** put the image in `images/gallery/`, then copy a `<figure>` block in the
-  gallery section of `index.html` and change the image path, description and caption.
-- **Holiday menu:** the menu section in `index.html` is marked as seasonal; edit or remove it when the menu changes.
+- `index.html`: all page content. Elements with `data-edit="…"` are editable in the portal.
+  The gallery between the `gallery:start` and `gallery:end` comments is generated from
+  `content/gallery.json`, so edit that file (or use the portal) rather than the figures themselves.
+- `content/gallery.json`: gallery photos, in display order
+- `content/pending.json`: posts waiting for review, plus recent decisions
+- `styles.css`: look and layout (brand colors are at the top)
+- `script.js`: Facebook/Instagram links (set once at the top), gallery filter, photo viewer, mobile menu
+- `stats.js`: sends visit statistics to the admin service (only on bornetobakebakery.com)
+- `images/gallery/`: gallery photos. `images/pending/`: photos waiting for review.
+  `images/site/`: photos uploaded in the portal.
+- `admin/`: the admin portal
+- `.instagram-sync.json`: posts already looked at by the weekly check
 
 ## Viewing locally
 
-Open `index.html` in a browser, or run `python -m http.server` in this folder and visit http://localhost:8000.
+Run `python -m http.server` in this folder and visit http://localhost:8000.
+Try the portal without saving anything at http://localhost:8000/admin/?mock (any PIN works there).
