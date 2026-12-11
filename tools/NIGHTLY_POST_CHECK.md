@@ -1,6 +1,6 @@
-# Weekly post check (instructions for the scheduled Claude task)
+# Nightly post check (instructions for the scheduled Claude task)
 
-Runs Monday mornings on this computer, in this repository. It collects new Instagram and Facebook
+Runs every night around 1 a.m. on this computer, in this repository. It collects new Instagram and Facebook
 posts and adds them to the review list in the admin portal (bornetobakebakery.com/admin/, tab
 **New posts**), where Tiffany approves or rejects them. This task never adds anything to the
 public gallery itself: only the portal does that.
@@ -50,7 +50,7 @@ For each new post:
 - Leave `history` in `content/pending.json`, `content/gallery.json` and `index.html` alone.
 
 ## 4. Save
-- Commit (for example "Weekly post check: 3 new posts to review") and push to `main`.
+- If nothing new was found, still update `last_checked`. Commit (for example "Nightly post check: 3 new posts to review") and push to `main`.
   If the push is rejected because the portal saved something meanwhile, `git pull --rebase` and push again.
 
 ## Finish

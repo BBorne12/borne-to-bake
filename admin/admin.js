@@ -394,10 +394,10 @@
     const posts = state.pending.posts;
     panel.append(el("div", { class: "panel-head" },
       el("h2", { text: "New posts to review" }),
-      el("p", { text: "Recent Instagram and Facebook posts, collected every Monday. Approve the ones you want in the website gallery." })));
+      el("p", { text: "Recent Instagram and Facebook posts, collected every night. Approve the ones you want in the website gallery." })));
 
     if (!posts.length) {
-      panel.append(el("p", { class: "empty", text: "You're all caught up. New posts show up here after the weekly check." }));
+      panel.append(el("p", { class: "empty", text: "You're all caught up. New posts show up here after the nightly check." }));
     }
 
     posts.forEach((p) => {
@@ -1011,7 +1011,7 @@
         },
       }) : null)));
     box.replaceChildren(
-      el("p", { class: "hint", text: "The most recent change made here can be undone. \"Website update\" means a change made outside the portal, like the weekly post check." }),
+      el("p", { class: "hint", text: "The most recent change made here can be undone. \"Website update\" means a change made outside the portal, like the nightly post check." }),
       list);
   }
 
@@ -1126,7 +1126,7 @@
       return { ok: true, sha: "mock" + mock.n };
     }
     if (action === "history") {
-      return { ok: true, commits: mock.commits.concat([{ sha: "x", message: "Weekly post check", date: "2026-12-14T14:05:00Z", fromPortal: false }]) };
+      return { ok: true, commits: mock.commits.concat([{ sha: "x", message: "Nightly post check", date: "2026-12-14T14:05:00Z", fromPortal: false }]) };
     }
     if (action === "undo") return { ok: false, message: "Undo isn't available in test mode." };
     if (action === "changePin") return /^\d{4,12}$/.test(d.next) ? { ok: true } : { ok: false, message: "Bad PIN" };

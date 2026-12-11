@@ -9,7 +9,7 @@ A simple static site (plain HTML, CSS and JavaScript, no build step), published 
 
 [bornetobakebakery.com/admin/](https://bornetobakebakery.com/admin/) is PIN-protected. From it you can:
 
-- approve or reject new Instagram/Facebook posts for the gallery (collected weekly),
+- approve or reject new Instagram/Facebook posts for the gallery (collected nightly),
 - edit, reorder, remove or add gallery photos,
 - edit the text on the website, set an announcement banner, show or hide the holiday menu,
 - change the phone number, email and social links,
@@ -19,8 +19,8 @@ A simple static site (plain HTML, CSS and JavaScript, no build step), published 
 
 Each save becomes a commit on `main`, and the site updates about a minute later. The portal talks
 to a Google Apps Script service that checks the PIN and holds the GitHub key; see
-[tools/admin-backend/SETUP.md](tools/admin-backend/SETUP.md). The weekly post check is described in
-[tools/WEEKLY_UPDATE.md](tools/WEEKLY_UPDATE.md).
+[tools/admin-backend/SETUP.md](tools/admin-backend/SETUP.md). The nightly post check is described in
+[tools/NIGHTLY_POST_CHECK.md](tools/NIGHTLY_POST_CHECK.md).
 
 ## Files
 
@@ -35,7 +35,7 @@ to a Google Apps Script service that checks the PIN and holds the GitHub key; se
 - `images/gallery/`: gallery photos. `images/pending/`: photos waiting for review.
   `images/site/`: photos uploaded in the portal.
 - `admin/`: the admin portal
-- `.instagram-sync.json`: posts already looked at by the weekly check
+- `.instagram-sync.json`: posts already looked at by the nightly check
 
 ## Viewing locally
 
