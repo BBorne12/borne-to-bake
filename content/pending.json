@@ -1,24 +1,11 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "Dg0hjMQBDqc",
-      "image": "images/pending/Dg0hjMQBDqc.jpg",
       "caption": "IU 40th Birthday Cake",
-      "alt": "White buttercream cake with a red IU logo, red stripes, red sugar sprinkles and an edible image reading Bernie's 40th, Established 1986",
-      "category": "cakes",
-      "posted_on": "2026-12-11",
-      "original_text": "Happy birthday Bernie! Red velvet cake with custom edible image and fondant work.",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/Dg0hjMQBDqc/"
-        },
-        {
-          "network": "facebook",
-          "url": "https://www.facebook.com/TiffanyBornetoBake/posts/pfbid0HZqshSwpw16xGL4qyJfuF9FpjNrQSdkSyYPZo9xP7NdgRZfyvRTFmya6Jkz1NRksl"
-        }
-      ]
+      "decision": "approved",
+      "date": "2026-12-12T12:51:11.399Z"
     }
-  ],
-  "history": []
+  ]
 }
