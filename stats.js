@@ -6,7 +6,7 @@
 // Devices that have signed in to the admin portal are not counted.
 // =========================================================
 (() => {
-  const STATS_URL = ""; // the admin service's /exec address (same as admin/config.js)
+  const STATS_URL = "https://script.google.com/macros/s/AKfycbw4rrCc-4eQHBXuqrqN6T1ZB_4MLBSumP7KQdiA8Yzg4ptUNS5CyA6CsVogHUG0Re6k/exec"; // the admin service's /exec address (same as admin/config.js)
 
   if (!STATS_URL || !navigator.sendBeacon) return;
   if (!/(^|\.)bornetobakebakery\.com$/.test(location.hostname)) return;
