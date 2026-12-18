@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DJ4ZiQyOygp",
-      "image": "images/pending/DJ4ZiQyOygp.jpg",
-      "caption": "Flower Monogram Cupcakes",
-      "alt": "White frosted cupcakes with colorful fondant flowers and monogram letters",
-      "category": "cupcakes",
-      "posted_on": "2025-05-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DJ4ZiQyOygp/"
-        }
-      ]
-    },
-    {
       "id": "DJ4JLLdugww",
       "image": "images/pending/DJ4JLLdugww.jpg",
       "caption": "Paris 16th Birthday Cake",
@@ -663,6 +648,12 @@
   ],
   "history": [
     {
+      "id": "DJ4ZiQyOygp",
+      "caption": "Flower Monogram Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T21:11:39.777Z"
+    },
+    {
       "id": "DJ9TJ6VuomX",
       "caption": "Giant Bobber Smash Cake",
       "decision": "approved",
@@ -1255,12 +1246,6 @@
       "caption": "Giant Letter/Number Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T19:40:37.657Z"
-    },
-    {
-      "id": "DcbkT-_ldPu",
-      "caption": "Wedding Dessert Table",
-      "decision": "approved",
-      "date": "2026-12-18T19:39:48.959Z"
     }
   ]
 }

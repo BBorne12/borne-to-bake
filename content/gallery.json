@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/flower-monogram-cupcakes.jpg",
+    "caption": "Flower Monogram Cupcakes",
+    "alt": "White frosted cupcakes with colorful fondant flowers and monogram letters",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/giant-bobber-smash-cake.jpg",
     "caption": "Giant Bobber Smash Cake",
     "alt": "Giant cupcake shaped smash cake with ONE in blue and a cherry on top",
