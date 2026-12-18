@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DRz82f4EZMc",
-      "image": "images/pending/DRz82f4EZMc.jpg",
-      "caption": "Galaxy Moon Baby Shower Cake",
-      "alt": "Navy galaxy-painted cake with a white buttercream crescent moon and silver lettering",
-      "category": "cakes",
-      "posted_on": "2025-12-03",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DRz82f4EZMc/"
-        }
-      ]
-    },
-    {
       "id": "DRz8cW0kWAf",
       "image": "images/pending/DRz8cW0kWAf.jpg",
       "caption": "Pink Photo Heart Cake",
@@ -1427,6 +1412,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DRz82f4EZMc",
+      "caption": "Scorpio Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:35:35.918Z"
+    },
     {
       "id": "DR0DM6ckpaR",
       "caption": "Jelly Cat Rainbow Cake",
