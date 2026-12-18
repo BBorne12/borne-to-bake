@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DPwofY4EQdI",
-      "image": "images/pending/DPwofY4EQdI.jpg",
-      "caption": "Two-Tier Photo Birthday Cake",
-      "alt": "Two-tier blue cake with edible photo wraps and a Happy Birthday topper",
-      "category": "cakes",
-      "posted_on": "2025-10-13",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DPwofY4EQdI/"
-        }
-      ]
-    },
-    {
       "id": "DPv6kAqDntz",
       "image": "images/pending/DPv6kAqDntz.jpg",
       "caption": "Neon Paint Splatter Cake",
@@ -1247,6 +1232,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DPwofY4EQdI",
+      "caption": "Two-Tier K Pop Demon Hunters Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:49:59.969Z"
+    },
     {
       "id": "DQC4JRpEgeC",
       "caption": "Pink Birthday Sugar Cookies",
