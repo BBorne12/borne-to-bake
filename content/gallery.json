@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/paris-16th-birthday-cake.jpg",
+    "caption": "Paris 16th Birthday Cake",
+    "alt": "White cake with a Paris skyline, Eiffel Tower and street lamp toppers and macarons",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/flower-monogram-cupcakes.jpg",
     "caption": "Flower Monogram Cupcakes",
     "alt": "White frosted cupcakes with colorful fondant flowers and monogram letters",

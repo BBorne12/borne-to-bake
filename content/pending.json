@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DJ4JLLdugww",
-      "image": "images/pending/DJ4JLLdugww.jpg",
-      "caption": "Paris 16th Birthday Cake",
-      "alt": "White cake with a Paris skyline, Eiffel Tower and street lamp toppers and macarons",
-      "category": "cakes",
-      "posted_on": "2025-05-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DJ4JLLdugww/"
-        }
-      ]
-    },
-    {
       "id": "DJR_XGGOzHW",
       "image": "images/pending/DJR_XGGOzHW.jpg",
       "caption": "Pink Bow Drip Cake",
@@ -648,6 +633,12 @@
   ],
   "history": [
     {
+      "id": "DJ4JLLdugww",
+      "caption": "Paris 16th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:11:49.927Z"
+    },
+    {
       "id": "DJ4ZiQyOygp",
       "caption": "Flower Monogram Cupcakes",
       "decision": "approved",
@@ -1240,12 +1231,6 @@
       "caption": "Rainbow Lollipop 7th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:43:26.471Z"
-    },
-    {
-      "id": "DcTisCzMFMB",
-      "caption": "Giant Letter/Number Cupcakes",
-      "decision": "approved",
-      "date": "2026-12-18T19:40:37.657Z"
     }
   ]
 }
