@@ -9,7 +9,7 @@
 
   const CFG = window.ADMIN_CONFIG || {};
   const MOCK = new URLSearchParams(location.search).has("mock");
-  const CATEGORIES = [["cakes", "Cakes"], ["cupcakes", "Cupcakes"], ["cookies", "Cookies"], ["pies", "Pies"]];
+  const CATEGORIES = [["cakes", "Custom Cakes"], ["wedding", "Wedding Cakes"], ["cupcakes", "Cupcakes"], ["cookies", "Cookies"], ["pies", "Pies"], ["misc", "Misc."]];
   const GALLERY_START = "<!-- gallery:start";
   const GALLERY_END = "<!-- gallery:end -->";
 
