@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DG_zudvsYAy",
-      "image": "images/pending/DG_zudvsYAy.jpg",
-      "caption": "Painted Floral Cake",
-      "alt": "Cream cake with watercolor paint swatches and a crown of pink and purple flowers",
-      "category": "cakes",
-      "posted_on": "2025-03-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DG_zudvsYAy/"
-        }
-      ]
-    },
-    {
       "id": "DG_ujQzOQS9",
       "image": "images/pending/DG_ujQzOQS9.jpg",
       "caption": "Baby in Bloom Shower Cake",
@@ -407,6 +392,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DG_zudvsYAy",
+      "caption": "Painted Floral Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:16:19.498Z"
+    },
     {
       "id": "DHJ-z0Wuvbd",
       "caption": "Silver Two-Tier Cake",
@@ -1000,12 +991,6 @@
       "caption": "Dayton Flyers Graduation Cake",
       "decision": "approved",
       "date": "2026-12-18T19:49:19.170Z"
-    },
-    {
-      "id": "DYUnwtfRxiC",
-      "caption": "Colts Horseshoe Cupcakes",
-      "decision": "approved",
-      "date": "2026-12-18T19:49:06.764Z"
     }
   ]
 }

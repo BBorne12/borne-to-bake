@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/painted-floral-cake.jpg",
+    "caption": "Painted Floral Cake",
+    "alt": "Cream cake with watercolor paint swatches and a crown of pink and purple flowers",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/silver-two-tier-cake.jpg",
     "caption": "Silver Two-Tier Cake",
     "alt": "Two-tier metallic silver painted cake with piped borders",
