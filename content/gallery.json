@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/merry-christmas-picture-cookies.jpg",
+    "caption": "Merry Christmas Picture Cookies",
+    "alt": "Round sugar cookies with Christmas pictures and red and green sprinkles",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/monster-jam-5th-birthday-cake.jpg",
     "caption": "Monster Jam 5th Birthday Cake",
     "alt": "Lime green flame cake with checkered base, cookie dirt and monster trucks",

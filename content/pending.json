@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DD5Lzq4vNyN",
-      "image": "images/pending/DD5Lzq4vNyN.jpg",
-      "caption": "Merry Christmas Picture Cookies",
-      "alt": "Round sugar cookies with Christmas pictures and red and green sprinkles",
-      "category": "cookies",
-      "posted_on": "2024-12-22",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DD5Lzq4vNyN/"
-        }
-      ]
-    },
-    {
       "id": "DDz8cFlPsCg",
       "image": "images/pending/DDz8cFlPsCg.jpg",
       "caption": "Blue Rosette Birthday Cake",
@@ -77,6 +62,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DD5Lzq4vNyN",
+      "caption": "Merry Christmas Picture Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T21:21:38.106Z"
+    },
     {
       "id": "DEAyViyPdvq",
       "caption": "Monster Jam 5th Birthday Cake",
@@ -670,12 +661,6 @@
       "caption": "Chocolate Lover's Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:29:08.946Z"
-    },
-    {
-      "id": "DT5kDjMDbd4",
-      "caption": "Snickerdoodle 50th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:28:54.277Z"
     }
   ]
 }
