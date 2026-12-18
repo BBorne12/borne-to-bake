@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/my-melody-heart-cake.jpg",
+    "caption": "My Melody Heart Cake",
+    "alt": "Pink ruffled heart cake with a cute bunny character image",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/princess-and-the-frog-cake.jpg",
     "caption": "Princess and the Frog Cake",
     "alt": "Green cake with lily pads, flowers, butterflies and a princess figure",

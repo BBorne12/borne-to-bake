@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DIhhB7qOhvy",
-      "image": "images/pending/DIhhB7qOhvy.jpg",
-      "caption": "My Melody Heart Cake",
-      "alt": "Pink ruffled heart cake with a cute bunny character image",
-      "category": "cakes",
-      "posted_on": "2025-04-16",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DIhhB7qOhvy/"
-        }
-      ]
-    },
-    {
       "id": "DICcSdAPYav",
       "image": "images/pending/DICcSdAPYav.jpg",
       "caption": "Chocolate 60th Birthday Cake",
@@ -542,6 +527,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DIhhB7qOhvy",
+      "caption": "My Melody Heart Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:13:47.042Z"
+    },
     {
       "id": "DIhsF3hM-FS",
       "caption": "Princess and the Frog Cake",
@@ -1135,12 +1126,6 @@
       "caption": "Superhero Friends Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T19:46:12.826Z"
-    },
-    {
-      "id": "DZkf_x6shyl",
-      "caption": "IU Sugar Cookies",
-      "decision": "approved",
-      "date": "2026-12-18T19:45:59.770Z"
     }
   ]
 }
