@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DJ9TJ6VuomX",
-      "image": "images/pending/DJ9TJ6VuomX.jpg",
-      "caption": "Giant Cupcake Smash Cake",
-      "alt": "Giant cupcake shaped smash cake with ONE in blue and a cherry on top",
-      "category": "cakes",
-      "posted_on": "2025-05-22",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DJ9TJ6VuomX/"
-        }
-      ]
-    },
-    {
       "id": "DJ4ZiQyOygp",
       "image": "images/pending/DJ4ZiQyOygp.jpg",
       "caption": "Flower Monogram Cupcakes",
@@ -678,6 +663,12 @@
   ],
   "history": [
     {
+      "id": "DJ9TJ6VuomX",
+      "caption": "Giant Bobber Smash Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:11:21.950Z"
+    },
+    {
       "id": "DJ-WaZEM47O",
       "caption": "Drill Team Congratulations Cake",
       "decision": "approved",
@@ -1270,12 +1261,6 @@
       "caption": "Wedding Dessert Table",
       "decision": "approved",
       "date": "2026-12-18T19:39:48.959Z"
-    },
-    {
-      "id": "DcdyrC3lcaC",
-      "caption": "Raspberry Crown Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:39:23.379Z"
     }
   ]
 }
