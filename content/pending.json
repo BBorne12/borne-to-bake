@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DI9EtFYulm6",
-      "image": "images/pending/DI9EtFYulm6.jpg",
-      "caption": "Chocolate Cream Pie",
-      "alt": "Cream pie with chocolate shavings in a fluted crust",
-      "category": "pies",
-      "posted_on": "2025-04-27",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DI9EtFYulm6/"
-        }
-      ]
-    },
-    {
       "id": "DI6hnxdOoIh",
       "image": "images/pending/DI6hnxdOoIh.jpg",
       "caption": "Lemon Meringue Pie",
@@ -602,6 +587,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DI9EtFYulm6",
+      "caption": "French Silk Pie",
+      "decision": "approved",
+      "date": "2026-12-18T21:13:07.148Z"
+    },
     {
       "id": "DJFKx02PSg3",
       "caption": "Banana Cream Pie Cake",
@@ -1195,12 +1186,6 @@
       "caption": "Wrestling Ring Cake",
       "decision": "approved",
       "date": "2026-12-18T19:45:27.966Z"
-    },
-    {
-      "id": "DaqVDS2hQAq",
-      "caption": "Starry Sky Photo Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:45:18.818Z"
     }
   ]
 }

@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/french-silk-pie.jpg",
+    "caption": "French Silk Pie",
+    "alt": "Cream pie with chocolate shavings in a fluted crust",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/banana-cream-pie-cake-2.jpg",
     "caption": "Banana Cream Pie Cake",
     "alt": "Cream cake with lemon curd on top and crumb borders",
