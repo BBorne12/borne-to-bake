@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/minion-birthday-cake.jpg",
+    "caption": "Minion Birthday Cake",
+    "alt": "Yellow cake decorated as a Minion face with goggles and a name and 2 in blue",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/black-and-white-chanel-cake.jpg",
     "caption": "Black and White Chanel Cake",
     "alt": "Black and white striped cake with a fondant bow, a white camellia and an interlocking C logo",

@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKzi3RpsoNw",
-      "image": "images/pending/DKzi3RpsoNw.jpg",
-      "caption": "Minion Birthday Cake",
-      "alt": "Yellow cake decorated as a Minion face with goggles and a name and 2 in blue",
-      "category": "cakes",
-      "posted_on": "2025-06-12",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKzi3RpsoNw/"
-        }
-      ]
-    },
-    {
       "id": "DKzfANDxds1",
       "image": "images/pending/DKzfANDxds1.jpg",
       "caption": "Classic 50th Birthday Cake",
@@ -842,6 +827,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DKzi3RpsoNw",
+      "caption": "Minion Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:07:07.379Z"
+    },
     {
       "id": "DLM9ohMuy3P",
       "caption": "Black and White Chanel Cake",
