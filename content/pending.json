@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DcdyrC3lcaC",
-      "image": "images/pending/DcdyrC3lcaC.jpg",
-      "caption": "Strawberry Crown Cake",
-      "alt": "White textured buttercream cake ringed with fresh strawberries on top and a name in red letters",
-      "category": "cakes",
-      "posted_on": "2026-08-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DcdyrC3lcaC/"
-        }
-      ]
-    },
-    {
       "id": "DcbkT-_ldPu",
       "image": "images/pending/DcbkT-_ldPu.jpg",
       "caption": "Wedding Dessert Table",
@@ -2177,6 +2162,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DcdyrC3lcaC",
+      "caption": "Raspberry Crown Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:39:23.379Z"
+    },
     {
       "id": "Dcy1Xjmhsp-",
       "caption": "Golf Ball Cake",

@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/raspberry-crown-cake.jpg",
+    "caption": "Raspberry Crown Cake",
+    "alt": "White textured buttercream cake ringed with fresh strawberries on top and a name in red letters",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/golf-ball-cake.jpg",
     "caption": "Golf Ball Cake",
     "alt": "Round cake decorated as a dimpled golf ball with a name in black script, sitting on green buttercream grass",
