@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLxItHPM9NX",
-      "image": "images/pending/DLxItHPM9NX.jpg",
-      "caption": "Leopard Forty Cake",
-      "alt": "Pink cake with a leopard print panel, gold beads and a Forty topper",
-      "category": "cakes",
-      "posted_on": "2025-07-06",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLxItHPM9NX/"
-        }
-      ]
-    },
-    {
       "id": "DLuqswOsFXr",
       "image": "images/pending/DLuqswOsFXr.jpg",
       "caption": "Lindt Chocolate Birthday Cake",
@@ -1007,6 +992,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLxItHPM9NX",
+      "caption": "Leopard Forty Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:03:53.828Z"
+    },
     {
       "id": "DMfsra7sjF3",
       "caption": "Vintage Yellow Bow Cake",
