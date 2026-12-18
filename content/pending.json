@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLim8kaO8Df",
-      "image": "images/pending/DLim8kaO8Df.jpg",
-      "caption": "Under the Sea Two-Tier Cake",
-      "alt": "Two-tier ocean cake in teal and white with shells, anchors and bubbles",
-      "category": "cakes",
-      "posted_on": "2025-06-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLim8kaO8Df/"
-        }
-      ]
-    },
-    {
       "id": "DLimId6OmAg",
       "image": "images/pending/DLimId6OmAg.jpg",
       "caption": "Mermaid Anchor Cupcakes",
@@ -977,6 +962,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLim8kaO8Df",
+      "caption": "Under the Sea Two-Tier Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:04:36.206Z"
+    },
     {
       "id": "DLuqswOsFXr",
       "caption": "Lindt Chocolate Birthday Cake",
