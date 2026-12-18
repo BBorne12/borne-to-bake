@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pastel-ombre-birthday-cake.jpg",
+    "caption": "Pastel Ombre Birthday Cake",
+    "alt": "Cake shading from pink to purple to teal with pink piped lettering on top",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/dayton-flyers-sugar-cookies.jpg",
     "caption": "Dayton Flyers Sugar Cookies",
     "alt": "Round sugar cookies with the Dayton Flyers logo and red and blue sprinkle borders",

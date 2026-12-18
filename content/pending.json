@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DXw-Q1rgCiL",
-      "image": "images/pending/DXw-Q1rgCiL.jpg",
-      "caption": "Pastel Ombre Birthday Cake",
-      "alt": "Cake shading from pink to purple to teal with pink piped lettering on top",
-      "category": "cakes",
-      "posted_on": "2026-04-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DXw-Q1rgCiL/"
-        }
-      ]
-    },
-    {
       "id": "DXw635xj5Al",
       "image": "images/pending/DXw635xj5Al.jpg",
       "caption": "Dessert Bar Sampler Box",
@@ -1862,6 +1847,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DXw-Q1rgCiL",
+      "caption": "Pastel Ombre Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:49:36.707Z"
+    },
     {
       "id": "DYUnKzfA1IF",
       "caption": "Dayton Flyers Sugar Cookies",
