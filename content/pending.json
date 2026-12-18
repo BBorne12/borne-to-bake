@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DcTisCzMFMB",
-      "image": "images/pending/DcTisCzMFMB.jpg",
-      "caption": "Giant Letter Cookies",
-      "alt": "Large letter-shaped cookies decorated in white and blue icing displayed at an event table",
-      "category": "cookies",
-      "posted_on": "2026-08-21",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DcTisCzMFMB/"
-        }
-      ]
-    },
-    {
       "id": "DbLYv7bh2IK",
       "image": "images/pending/DbLYv7bh2IK.jpg",
       "caption": "Rainbow Lollipop 7th Birthday Cake",
@@ -2147,6 +2132,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DcTisCzMFMB",
+      "caption": "Giant Letter/Number Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T19:40:37.657Z"
+    },
     {
       "id": "DcbkT-_ldPu",
       "caption": "Wedding Dessert Table",
