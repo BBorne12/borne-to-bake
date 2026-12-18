@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLM9ohMuy3P",
-      "image": "images/pending/DLM9ohMuy3P.jpg",
-      "caption": "Black and White Couture Cake",
-      "alt": "Black and white striped cake with a fondant bow, a white camellia and an interlocking C logo",
-      "category": "cakes",
-      "posted_on": "2025-06-22",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLM9ohMuy3P/"
-        }
-      ]
-    },
-    {
       "id": "DKzi3RpsoNw",
       "image": "images/pending/DKzi3RpsoNw.jpg",
       "caption": "Minion Birthday Cake",
@@ -857,6 +842,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLM9ohMuy3P",
+      "caption": "Black and White Chanel Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:06:58.482Z"
+    },
     {
       "id": "DLVU0NnOpjM",
       "caption": "Choo Choo Train 2nd Birthday Cake",
