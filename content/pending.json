@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFpz8Z4uO4T",
-      "image": "images/pending/DFpz8Z4uO4T.jpg",
-      "caption": "Cars 4th Birthday Cake",
-      "alt": "Red and checkered race car cake with toy cars and a yellow 4",
-      "category": "cakes",
-      "posted_on": "2025-02-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFpz8Z4uO4T/"
-        }
-      ]
-    },
-    {
       "id": "DFldib6vpKV",
       "image": "images/pending/DFldib6vpKV.jpg",
       "caption": "Retirement Clock Cake",
@@ -272,6 +257,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFpz8Z4uO4T",
+      "caption": "Cars 4th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:17:56.205Z"
+    },
     {
       "id": "DFp0PkBumi5",
       "caption": "Cherry Heart Cake",
@@ -865,12 +856,6 @@
       "caption": "Banana Cream Pie Cake",
       "decision": "approved",
       "date": "2026-12-18T20:11:43.892Z"
-    },
-    {
-      "id": "DWtoBN5mX3x",
-      "caption": "Motorcycle Dad Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:11:11.771Z"
     }
   ]
 }
