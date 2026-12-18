@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKfTCHoOEsG",
-      "image": "images/pending/DKfTCHoOEsG.jpg",
-      "caption": "Pastel 80th Birthday Cake",
-      "alt": "Yellow cake with a lavender painted stripe, gold leaf and a Happy 80th Birthday topper",
-      "category": "cakes",
-      "posted_on": "2025-06-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKfTCHoOEsG/"
-        }
-      ]
-    },
-    {
       "id": "DKfQBQ6OBqn",
       "image": "images/pending/DKfQBQ6OBqn.jpg",
       "caption": "IU Nursing Graduation Cake",
@@ -768,6 +753,12 @@
   ],
   "history": [
     {
+      "id": "DKfTCHoOEsG",
+      "caption": "Pastel 80th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:09:51.850Z"
+    },
+    {
       "id": "DKr0oaLs8Z1",
       "caption": "Racing Flag Carrot Cake",
       "decision": "approved",
@@ -1360,12 +1351,6 @@
       "caption": "Number Six Barbie Cupcake Cake",
       "decision": "approved",
       "date": "2026-12-18T19:37:41.970Z"
-    },
-    {
-      "id": "DerldJsuxU9",
-      "caption": "Barbie Cupcakes",
-      "decision": "approved",
-      "date": "2026-12-18T19:37:11.841Z"
     }
   ]
 }

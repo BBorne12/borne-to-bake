@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pastel-80th-birthday-cake.jpg",
+    "caption": "Pastel 80th Birthday Cake",
+    "alt": "Yellow cake with a lavender painted stripe, gold leaf and a Happy 80th Birthday topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/racing-flag-carrot-cake.jpg",
     "caption": "Racing Flag Carrot Cake",
     "alt": "White cake with pecans, Happy Birthday and checkered racing flags",
