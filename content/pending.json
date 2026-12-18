@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DVrAkN9jXno",
-      "image": "images/pending/DVrAkN9jXno.jpg",
-      "caption": "Custom Logo Cookies",
-      "alt": "Individually wrapped round sugar cookies printed with a business logo",
-      "category": "cookies",
-      "posted_on": "2026-03-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVrAkN9jXno/"
-        }
-      ]
-    },
-    {
       "id": "DVqx3r3jC01",
       "image": "images/pending/DVqx3r3jC01.jpg",
       "caption": "Party Girl 50th Birthday Cake",
@@ -1697,6 +1682,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DVrAkN9jXno",
+      "caption": "Custom Logo Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T20:12:43.885Z"
+    },
     {
       "id": "DVv7iuDD_uU",
       "caption": "Song Lyric Heart Cake",
