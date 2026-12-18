@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DZkfuT3vbUx",
-      "image": "images/pending/DZkfuT3vbUx.jpg",
-      "caption": "Superhero Friends Cupcakes",
-      "alt": "A tray of white frosted cupcakes topped with colorful superhero character toppers",
-      "category": "cupcakes",
-      "posted_on": "2026-06-14",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DZkfuT3vbUx/"
-        }
-      ]
-    },
-    {
       "id": "DZDD-JTuaip",
       "image": "images/pending/DZDD-JTuaip.jpg",
       "caption": "Purple Photo Birthday Cake",
@@ -2027,6 +2012,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DZkfuT3vbUx",
+      "caption": "Superhero Friends Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T19:46:12.826Z"
+    },
     {
       "id": "DZkf_x6shyl",
       "caption": "IU Sugar Cookies",

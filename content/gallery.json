@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/superhero-friends-cupcakes.jpg",
+    "caption": "Superhero Friends Cupcakes",
+    "alt": "A tray of white frosted cupcakes topped with colorful superhero character toppers",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/iu-sugar-cookies.jpg",
     "caption": "IU Sugar Cookies",
     "alt": "Round sugar cookies iced in red and white with the Indiana University logo",
