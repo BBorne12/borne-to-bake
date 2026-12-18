@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DWwVKzumFYH",
-      "image": "images/pending/DWwVKzumFYH.jpg",
-      "caption": "Coconut Cream Pie",
-      "alt": "Pie with whipped cream topping sprinkled with toasted coconut",
-      "category": "pies",
-      "posted_on": "2026-04-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DWwVKzumFYH/"
-        }
-      ]
-    },
-    {
       "id": "DWwU4iTlbA1",
       "image": "images/pending/DWwU4iTlbA1.jpg",
       "caption": "Zootopia 7th Birthday Cake",
@@ -1802,6 +1787,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DWwVKzumFYH",
+      "caption": "Coconut Cream Pie",
+      "decision": "approved",
+      "date": "2026-12-18T20:10:40.482Z"
+    },
     {
       "id": "DWwlxAGkfm3",
       "caption": "Hamilton Cupcakes",

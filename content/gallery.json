@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/coconut-cream-pie.jpg",
+    "caption": "Coconut Cream Pie",
+    "alt": "Pie with whipped cream topping sprinkled with toasted coconut",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/hamilton-cupcakes.jpg",
     "caption": "Hamilton Cupcakes",
     "alt": "Cupcakes with gold sprinkles and black star toppers reading Hamilton",
