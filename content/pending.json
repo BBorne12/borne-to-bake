@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DHJ-z0Wuvbd",
-      "image": "images/pending/DHJ-z0Wuvbd.jpg",
-      "caption": "Silver Two-Tier Cake",
-      "alt": "Two-tier metallic silver painted cake with piped borders",
-      "category": "cakes",
-      "posted_on": "2025-03-13",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DHJ-z0Wuvbd/"
-        }
-      ]
-    },
-    {
       "id": "DG_zudvsYAy",
       "image": "images/pending/DG_zudvsYAy.jpg",
       "caption": "Painted Floral Cake",
@@ -422,6 +407,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DHJ-z0Wuvbd",
+      "caption": "Silver Two-Tier Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:16:07.559Z"
+    },
     {
       "id": "DHJ_RSSu8ze",
       "caption": "Bubble 20th Birthday Cake",
@@ -1015,12 +1006,6 @@
       "caption": "Colts Horseshoe Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T19:49:06.764Z"
-    },
-    {
-      "id": "DYcI5naOgoC",
-      "caption": "White Rosette Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:48:56.803Z"
     }
   ]
 }
