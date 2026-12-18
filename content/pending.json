@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DR0Dc1lkpe5",
-      "image": "images/pending/DR0Dc1lkpe5.jpg",
-      "caption": "Strawberry Rosette Cake",
-      "alt": "White rosette cake with fresh strawberries in the center",
-      "category": "cakes",
-      "posted_on": "2025-12-03",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DR0Dc1lkpe5/"
-        }
-      ]
-    },
-    {
       "id": "DR0DM6ckpaR",
       "image": "images/pending/DR0DM6ckpaR.jpg",
       "caption": "Smiling Pastel Rainbow Cake",
@@ -1457,6 +1442,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DR0Dc1lkpe5",
+      "caption": "Strawberry Rosette Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:30:45.907Z"
+    },
     {
       "id": "DR4vsDYkbiB",
       "caption": "Love You Forever Heart Cake",
