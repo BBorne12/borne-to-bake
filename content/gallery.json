@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/bubble-20th-birthday-cake.jpg",
+    "caption": "Bubble 20th Birthday Cake",
+    "alt": "White cake with pink rosettes, clear bubbles and a pink 20",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/don-julio-strawberry-cake.jpg",
     "caption": "Don Julio Strawberry Cake",
     "alt": "Pink drip cake with chocolate-dipped strawberries and a gold Happy Birthday",

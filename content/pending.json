@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DHJ_RSSu8ze",
-      "image": "images/pending/DHJ_RSSu8ze.jpg",
-      "caption": "Bubble 20th Birthday Cake",
-      "alt": "White cake with pink rosettes, clear bubbles and a pink 20",
-      "category": "cakes",
-      "posted_on": "2025-03-13",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DHJ_RSSu8ze/"
-        }
-      ]
-    },
-    {
       "id": "DHJ-z0Wuvbd",
       "image": "images/pending/DHJ-z0Wuvbd.jpg",
       "caption": "Silver Two-Tier Cake",
@@ -437,6 +422,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DHJ_RSSu8ze",
+      "caption": "Bubble 20th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:15:52.106Z"
+    },
     {
       "id": "DHPJdnAuGNQ",
       "caption": "Don Julio Strawberry Cake",
@@ -1030,12 +1021,6 @@
       "caption": "White Rosette Cake",
       "decision": "approved",
       "date": "2026-12-18T19:48:56.803Z"
-    },
-    {
-      "id": "DYh3ciaNy08",
-      "caption": "Lego Face Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:48:46.812Z"
     }
   ]
 }
