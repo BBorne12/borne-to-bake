@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DPv6kAqDntz",
-      "image": "images/pending/DPv6kAqDntz.jpg",
-      "caption": "Neon Paint Splatter Cake",
-      "alt": "Black cake splattered with neon paint colors",
-      "category": "cakes",
-      "posted_on": "2025-10-13",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DPv6kAqDntz/"
-        }
-      ]
-    },
-    {
       "id": "DPeNiv4DqyV",
       "image": "images/pending/DPeNiv4DqyV.jpg",
       "caption": "Pink Drip Birthday Cake",
@@ -1232,6 +1217,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DPv6kAqDntz",
+      "caption": "Neon Paint Splatter Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:51:42.459Z"
+    },
     {
       "id": "DPwofY4EQdI",
       "caption": "Two-Tier K Pop Demon Hunters Birthday Cake",
