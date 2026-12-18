@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYh3yIbp0yV",
-      "image": "images/pending/DYh3yIbp0yV.jpg",
-      "caption": "Tropical Stitch Birthday Cake",
-      "alt": "Purple cake with Stitch, hibiscus flowers, turquoise rosettes, tropical leaves and a gold topper",
-      "category": "cakes",
-      "posted_on": "2026-05-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYh3yIbp0yV/"
-        }
-      ]
-    },
-    {
       "id": "DYh3ciaNy08",
       "image": "images/pending/DYh3ciaNy08.jpg",
       "caption": "Lego Face Birthday Cake",
@@ -1952,6 +1937,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYh3yIbp0yV",
+      "caption": "Tropical Stitch Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:48:34.027Z"
+    },
     {
       "id": "DYh4O2vtQ61",
       "caption": "Spider-Man Birthday Cake",
