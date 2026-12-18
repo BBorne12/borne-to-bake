@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DdpH7E6le1r",
-      "image": "images/pending/DdpH7E6le1r.jpg",
-      "caption": "Very Hungry Caterpillar Smash Cake",
-      "alt": "Small first birthday smash cake with a caterpillar design on a high chair decorated with a ribbon banner",
-      "category": "cakes",
-      "posted_on": "2026-09-23",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DdpH7E6le1r/"
-        }
-      ]
-    },
-    {
       "id": "Dcy1Xjmhsp-",
       "image": "images/pending/Dcy1Xjmhsp-.jpg",
       "caption": "Golf Ball Cake",
@@ -2207,6 +2192,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DdpH7E6le1r",
+      "caption": "Very Hungry Caterpillar Smash Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:38:33.173Z"
+    },
     {
       "id": "DdtvZfcB0X6",
       "caption": "Mickey Mouse 45th Birthday Cake",
