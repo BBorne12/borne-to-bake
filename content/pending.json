@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DGteQujPhbf",
-      "image": "images/pending/DGteQujPhbf.jpg",
-      "caption": "Pink Butterfly Birthday Cake",
-      "alt": "White cake with pink geometric designs, pink rosettes and butterflies",
-      "category": "cakes",
-      "posted_on": "2025-03-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DGteQujPhbf/"
-        }
-      ]
-    },
-    {
       "id": "DGq0f75vmej",
       "image": "images/pending/DGq0f75vmej.jpg",
       "caption": "Tiramisu Birthday Cake",
@@ -377,6 +362,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DGteQujPhbf",
+      "caption": "Pink Butterfly Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:16:42.175Z"
+    },
     {
       "id": "DG_ujQzOQS9",
       "caption": "Baby in Bloom Shower Cake",
@@ -970,12 +961,6 @@
       "caption": "Pastel Ombre Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:49:36.707Z"
-    },
-    {
-      "id": "DYUnKzfA1IF",
-      "caption": "Dayton Flyers Sugar Cookies",
-      "decision": "approved",
-      "date": "2026-12-18T19:49:25.484Z"
     }
   ]
 }
