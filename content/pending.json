@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKU-H3POv8B",
-      "image": "images/pending/DKU-H3POv8B.jpg",
-      "caption": "Construction Dirt Cakes",
-      "alt": "Two chocolate cakes with cookie crumb dirt, toy construction trucks and cones",
-      "category": "cakes",
-      "posted_on": "2025-05-31",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKU-H3POv8B/"
-        }
-      ]
-    },
-    {
       "id": "DKSBFNaOp9A",
       "image": "images/pending/DKSBFNaOp9A.jpg",
       "caption": "Hydrangea Wedding Cake",
@@ -738,6 +723,12 @@
   ],
   "history": [
     {
+      "id": "DKU-H3POv8B",
+      "caption": "Construction Dirt Cakes",
+      "decision": "approved",
+      "date": "2026-12-18T21:10:18.886Z"
+    },
+    {
       "id": "DKfQBQ6OBqn",
       "caption": "IU Nursing Graduation Cake",
       "decision": "approved",
@@ -1330,12 +1321,6 @@
       "caption": "Mickey Mouse 45th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:38:19.839Z"
-    },
-    {
-      "id": "DeF3Sd2uUcs",
-      "caption": "Macaron 60th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:37:59.911Z"
     }
   ]
 }
