@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DHRvRF3uhbH",
-      "image": "images/pending/DHRvRF3uhbH.jpg",
-      "caption": "Green Rose Birthday Cake",
-      "alt": "Green cake with pink roses, a pink name plaque and a gold topper",
-      "category": "cakes",
-      "posted_on": "2025-03-16",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DHRvRF3uhbH/"
-        }
-      ]
-    },
-    {
       "id": "DHPJdnAuGNQ",
       "image": "images/pending/DHPJdnAuGNQ.jpg",
       "caption": "Pink Chocolate Strawberry Cake",
@@ -467,6 +452,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DHRvRF3uhbH",
+      "caption": "Rose Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:14:58.927Z"
+    },
     {
       "id": "DH8zQzzuez-",
       "caption": "Pineapple Flower Butterfly Hummingbird Cake",
@@ -1060,12 +1051,6 @@
       "caption": "Tropical Stitch Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:48:34.027Z"
-    },
-    {
-      "id": "DYh4O2vtQ61",
-      "caption": "Spider-Man Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:48:23.172Z"
     }
   ]
 }

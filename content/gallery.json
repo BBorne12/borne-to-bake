@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/rose-birthday-cake.jpg",
+    "caption": "Rose Birthday Cake",
+    "alt": "Green cake with pink roses, a pink name plaque and a gold topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/pineapple-flower-butterfly-hummingbird-cake.jpg",
     "caption": "Pineapple Flower Butterfly Hummingbird Cake",
     "alt": "Gray rosette cake with dried pineapple flowers and gold butterflies",
