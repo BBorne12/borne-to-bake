@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DNEI-YuPpUT",
-      "image": "images/pending/DNEI-YuPpUT.jpg",
-      "caption": "Citrus Wedding Cake",
-      "alt": "Three-tier white cake decorated with orange and grapefruit slices and green leaves",
-      "category": "cakes",
-      "posted_on": "2025-08-07",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DNEI-YuPpUT/"
-        }
-      ]
-    },
-    {
       "id": "DM1cZEGsn4L",
       "image": "images/pending/DM1cZEGsn4L.jpg",
       "caption": "Wrigley Field Birthday Cake",
@@ -1142,6 +1127,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DNEI-YuPpUT",
+      "caption": "Citrus Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:55:07.627Z"
+    },
     {
       "id": "DOOu0jYkTAd",
       "caption": "Mahjong Tile Cookies",

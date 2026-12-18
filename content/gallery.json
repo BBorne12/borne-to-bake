@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/citrus-wedding-cake.jpg",
+    "caption": "Citrus Wedding Cake",
+    "alt": "Three-tier white cake decorated with orange and grapefruit slices and green leaves",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/mahjong-tile-cookies.jpg",
     "caption": "Mahjong Tile Cookies",
     "alt": "Rectangular cookies decorated as mahjong tiles in blue, red and green",
