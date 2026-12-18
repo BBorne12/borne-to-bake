@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pink-drip-birthday-cake.jpg",
+    "caption": "Pink Drip Birthday Cake",
+    "alt": "Pink drip cake topped with gold chocolate spheres",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/neon-paint-splatter-cake.jpg",
     "caption": "Neon Paint Splatter Cake",
     "alt": "Black cake splattered with neon paint colors",

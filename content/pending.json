@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DPeNiv4DqyV",
-      "image": "images/pending/DPeNiv4DqyV.jpg",
-      "caption": "Pink Drip Birthday Cake",
-      "alt": "Pink drip cake topped with gold chocolate spheres",
-      "category": "cakes",
-      "posted_on": "2025-10-06",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DPeNiv4DqyV/"
-        }
-      ]
-    },
-    {
       "id": "DPOpvXTjifg",
       "image": "images/pending/DPOpvXTjifg.jpg",
       "caption": "Teal Butterfly Cake",
@@ -1217,6 +1202,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DPeNiv4DqyV",
+      "caption": "Pink Drip Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:52:01.252Z"
+    },
     {
       "id": "DPv6kAqDntz",
       "caption": "Neon Paint Splatter Cake",
