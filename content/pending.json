@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DULUSQYjnz1",
-      "image": "images/pending/DULUSQYjnz1.jpg",
-      "caption": "Neon Drip 7th Birthday Cake",
-      "alt": "Pink and green striped cake with a pink drip, rosettes, disco balls and a name and 7 topper",
-      "category": "cakes",
-      "posted_on": "2026-01-31",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DULUSQYjnz1/"
-        }
-      ]
-    },
-    {
       "id": "DULRwXSjjwY",
       "image": "images/pending/DULRwXSjjwY.jpg",
       "caption": "Hot Wheels Birthday Cake",
@@ -1607,6 +1592,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DULUSQYjnz1",
+      "caption": "Zombies 7th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:15:26.334Z"
+    },
     {
       "id": "DVBZKx4jFxz",
       "caption": "Lavender Heart Cake",
