@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pink-vintage-mini-cake.jpg",
+    "caption": "Pink Vintage Mini Cake",
+    "alt": "Small pink cake with vintage piping and Happy Birthday written on top",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/halloween-sugar-cookies.jpg",
     "caption": "Halloween Sugar Cookies",
     "alt": "Orange pumpkin cookies and round cookies with Halloween designs and colorful sprinkles",

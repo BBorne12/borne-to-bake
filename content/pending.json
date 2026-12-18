@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQzbDlIkXFW",
-      "image": "images/pending/DQzbDlIkXFW.jpg",
-      "caption": "Pink Vintage Mini Cake",
-      "alt": "Small pink cake with vintage piping and Happy Birthday written on top",
-      "category": "cakes",
-      "posted_on": "2025-11-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQzbDlIkXFW/"
-        }
-      ]
-    },
-    {
       "id": "DQXYN74EvZH",
       "image": "images/pending/DQXYN74EvZH.jpg",
       "caption": "Red and Gold 50th Birthday Cake",
@@ -1337,6 +1322,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQzbDlIkXFW",
+      "caption": "Pink Vintage Mini Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:36:59.985Z"
+    },
     {
       "id": "DQ1m8ytEeGX",
       "caption": "Halloween Sugar Cookies",
