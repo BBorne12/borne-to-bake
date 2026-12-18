@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DXwq94lj01o",
-      "image": "images/pending/DXwq94lj01o.jpg",
-      "caption": "Three-Tier 50th Birthday Cake",
-      "alt": "Three-tier blue, gold and tan cake with hobby silhouettes and a gold 50 topper",
-      "category": "cakes",
-      "posted_on": "2026-04-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DXwq94lj01o/"
-        }
-      ]
-    },
-    {
       "id": "DWwlxAGkfm3",
       "image": "images/pending/DWwlxAGkfm3.jpg",
       "caption": "Hamilton Cupcakes",
@@ -1832,6 +1817,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DXwq94lj01o",
+      "caption": "Three-Tier 50th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:10:04.707Z"
+    },
     {
       "id": "DXw635xj5Al",
       "caption": "Cake Sampler Box",
