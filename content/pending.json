@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DGi1Hbfuin0",
-      "image": "images/pending/DGi1Hbfuin0.jpg",
-      "caption": "Cookies and Cream Skeleton Cake",
-      "alt": "Cookie crumb covered cake with a black Happy Birthday skeleton topper",
-      "category": "cakes",
-      "posted_on": "2025-02-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DGi1Hbfuin0/"
-        }
-      ]
-    },
-    {
       "id": "DGgF4Q5OeII",
       "image": "images/pending/DGgF4Q5OeII.jpg",
       "caption": "Moana 6th Birthday Cake",
@@ -332,6 +317,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DGi1Hbfuin0",
+      "caption": "Cookies and Cream Skeleton Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:17:18.351Z"
+    },
     {
       "id": "DGq0NFMP_45",
       "caption": "Stitch 9th Birthday Cake",
@@ -925,12 +916,6 @@
       "caption": "Hamilton Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T20:10:20.157Z"
-    },
-    {
-      "id": "DXwq94lj01o",
-      "caption": "Three-Tier 50th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:10:04.707Z"
     }
   ]
 }
