@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DIhsF3hM-FS",
-      "image": "images/pending/DIhsF3hM-FS.jpg",
-      "caption": "Princess and the Frog Cake",
-      "alt": "Green cake with lily pads, flowers, butterflies and a princess figure",
-      "category": "cakes",
-      "posted_on": "2025-04-16",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DIhsF3hM-FS/"
-        }
-      ]
-    },
-    {
       "id": "DIhhB7qOhvy",
       "image": "images/pending/DIhhB7qOhvy.jpg",
       "caption": "My Melody Heart Cake",
@@ -557,6 +542,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DIhsF3hM-FS",
+      "caption": "Princess and the Frog Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:13:36.287Z"
+    },
     {
       "id": "DI1MSCkOncc",
       "caption": "Little Mermaid Cake",
@@ -1150,12 +1141,6 @@
       "caption": "IU Sugar Cookies",
       "decision": "approved",
       "date": "2026-12-18T19:45:59.770Z"
-    },
-    {
-      "id": "DZlJd5vzKpc",
-      "caption": "Pink 21st Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:45:52.715Z"
     }
   ]
 }

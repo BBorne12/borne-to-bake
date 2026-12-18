@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/princess-and-the-frog-cake.jpg",
+    "caption": "Princess and the Frog Cake",
+    "alt": "Green cake with lily pads, flowers, butterflies and a princess figure",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/little-mermaid-cake.jpg",
     "caption": "Little Mermaid Cake",
     "alt": "Teal ocean cake with a mermaid figure, coral and seashells, shown from two sides",
