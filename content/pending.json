@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DEU6tsaOUm-",
-      "image": "images/pending/DEU6tsaOUm-.jpg",
-      "caption": "Purple Two-Tier Heart Cake",
-      "alt": "Two-tier lavender heart cake with ruffled piping and pearls",
-      "category": "cakes",
-      "posted_on": "2025-01-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DEU6tsaOUm-/"
-        }
-      ]
-    },
-    {
       "id": "DELUvhhvhb1",
       "image": "images/pending/DELUvhhvhb1.jpg",
       "caption": "Astronaut Space Cake",
@@ -152,6 +137,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DEU6tsaOUm-",
+      "caption": "Purple Vintage Heart Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:20:40.852Z"
+    },
     {
       "id": "DFBEje2PSCh",
       "caption": "Italian Cream Birthday Cake",
@@ -745,12 +736,6 @@
       "caption": "Butterfly Rosette Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:13:44.414Z"
-    },
-    {
-      "id": "DVHwD6IjIkF",
-      "caption": "Pastel Mickey Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:13:29.637Z"
     }
   ]
 }
