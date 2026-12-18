@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DSIx25XEltN",
-      "image": "images/pending/DSIx25XEltN.jpg",
-      "caption": "Kitty Cat Face Cake",
-      "alt": "White cake decorated as a cat face with pink ears and a crown of pink, purple and green rosettes",
-      "category": "cakes",
-      "posted_on": "2025-12-11",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DSIx25XEltN/"
-        }
-      ]
-    },
-    {
       "id": "DR4ywGWESt7",
       "image": "images/pending/DR4ywGWESt7.jpg",
       "caption": "Coconut Birthday Cake",
@@ -1502,6 +1487,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DSIx25XEltN",
+      "caption": "Kitty Cat Face Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:30:05.890Z"
+    },
     {
       "id": "DSvmsvIkuCg",
       "caption": "Chocolate Drip Birthday Cake",

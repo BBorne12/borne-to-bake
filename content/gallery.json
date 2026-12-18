@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/kitty-cat-face-cake.jpg",
+    "caption": "Kitty Cat Face Cake",
+    "alt": "White cake decorated as a cat face with pink ears and a crown of pink, purple and green rosettes",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/chocolate-drip-birthday-cake.jpg",
     "caption": "Chocolate Drip Birthday Cake",
     "alt": "Chocolate buttercream cake with a chocolate drip and piped Happy Birthday",
