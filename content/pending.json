@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQ2OrxqklCY",
-      "image": "images/pending/DQ2OrxqklCY.jpg",
-      "caption": "Champagne Bottle Birthday Cake",
-      "alt": "White and pink cake with a painted champagne bottle, pink and gold spheres and a gold topper",
-      "category": "cakes",
-      "posted_on": "2025-11-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQ2OrxqklCY/"
-        }
-      ]
-    },
-    {
       "id": "DQ1vtiwkUAQ",
       "image": "images/pending/DQ1vtiwkUAQ.jpg",
       "caption": "Teddy Bear Cupcakes",
@@ -1382,6 +1367,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQ2OrxqklCY",
+      "caption": "Champagne Bottle Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:36:16.897Z"
+    },
     {
       "id": "DQ7AL9OEcir",
       "caption": "Busch Light Cake",
