@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/homemade-buckeyes.jpg",
+    "caption": "Homemade Buckeyes",
+    "alt": "A box of peanut butter buckeye candies dipped in chocolate",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/mardi-gras-king-cake.jpg",
     "caption": "Mardi Gras King Cake",
     "alt": "Ring-shaped king cake with white glaze, purple, green and gold sugar and beads",

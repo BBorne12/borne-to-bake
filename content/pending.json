@@ -1,22 +1,12 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "DOOvJGjkeHN",
-      "image": "images/pending/DOOvJGjkeHN.jpg",
       "caption": "Homemade Buckeyes",
-      "alt": "A box of peanut butter buckeye candies dipped in chocolate",
-      "category": "cookies",
-      "posted_on": "2025-09-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DOOvJGjkeHN/"
-        }
-      ]
-    }
-  ],
-  "history": [
+      "decision": "approved",
+      "date": "2026-12-18T22:29:35.209Z"
+    },
     {
       "id": "DVCecjXkRjc",
       "caption": "Mardi Gras King Cake",
@@ -610,12 +600,6 @@
       "caption": "Kitty Cat Face Cake",
       "decision": "approved",
       "date": "2026-12-18T20:30:05.890Z"
-    },
-    {
-      "id": "DSvmsvIkuCg",
-      "caption": "Chocolate Drip Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:29:54.420Z"
     }
   ]
 }
