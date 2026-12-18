@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/hot-wheels-birthday-cake.jpg",
+    "caption": "Hot Wheels Birthday Cake",
+    "alt": "Blue and checkered cake with a race track loop, toy cars and a flame topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/zombies-7th-birthday-cake.jpg",
     "caption": "Zombies 7th Birthday Cake",
     "alt": "Pink and green striped cake with a pink drip, rosettes, disco balls and a name and 7 topper",

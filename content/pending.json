@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DULRwXSjjwY",
-      "image": "images/pending/DULRwXSjjwY.jpg",
-      "caption": "Hot Wheels Birthday Cake",
-      "alt": "Blue and checkered cake with a race track loop, toy cars and a flame topper",
-      "category": "cakes",
-      "posted_on": "2026-01-31",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DULRwXSjjwY/"
-        }
-      ]
-    },
-    {
       "id": "DT5kDjMDbd4",
       "image": "images/pending/DT5kDjMDbd4.jpg",
       "caption": "Snickerdoodle 50th Birthday Cake",
@@ -1592,6 +1577,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DULRwXSjjwY",
+      "caption": "Hot Wheels Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:15:36.794Z"
+    },
     {
       "id": "DULUSQYjnz1",
       "caption": "Zombies 7th Birthday Cake",
