@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DJ-WaZEM47O",
-      "image": "images/pending/DJ-WaZEM47O.jpg",
-      "caption": "Dance Team Congratulations Cake",
-      "alt": "Cake with blue rosettes, an edible photo and dancer silhouette toppers",
-      "category": "cakes",
-      "posted_on": "2025-05-22",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DJ-WaZEM47O/"
-        }
-      ]
-    },
-    {
       "id": "DJ9TJ6VuomX",
       "image": "images/pending/DJ9TJ6VuomX.jpg",
       "caption": "Giant Cupcake Smash Cake",
@@ -693,6 +678,12 @@
   ],
   "history": [
     {
+      "id": "DJ-WaZEM47O",
+      "caption": "Drill Team Congratulations Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:11:01.727Z"
+    },
+    {
       "id": "DKNdg51Opyr",
       "caption": "Sonic Birthday Cake",
       "decision": "approved",
@@ -1285,12 +1276,6 @@
       "caption": "Raspberry Crown Cake",
       "decision": "approved",
       "date": "2026-12-18T19:39:23.379Z"
-    },
-    {
-      "id": "Dcy1Xjmhsp-",
-      "caption": "Golf Ball Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:38:45.550Z"
     }
   ]
 }
