@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DG_ujQzOQS9",
-      "image": "images/pending/DG_ujQzOQS9.jpg",
-      "caption": "Baby in Bloom Shower Cake",
-      "alt": "Cream textured cake with baby's breath and a Baby in Bloom topper",
-      "category": "cakes",
-      "posted_on": "2025-03-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DG_ujQzOQS9/"
-        }
-      ]
-    },
-    {
       "id": "DGteQujPhbf",
       "image": "images/pending/DGteQujPhbf.jpg",
       "caption": "Pink Butterfly Birthday Cake",
@@ -392,6 +377,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DG_ujQzOQS9",
+      "caption": "Baby in Bloom Shower Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:16:28.769Z"
+    },
     {
       "id": "DG_zudvsYAy",
       "caption": "Painted Floral Cake",
@@ -985,12 +976,6 @@
       "caption": "Dayton Flyers Sugar Cookies",
       "decision": "approved",
       "date": "2026-12-18T19:49:25.484Z"
-    },
-    {
-      "id": "DYUneHXBcmm",
-      "caption": "Dayton Flyers Graduation Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:49:19.170Z"
     }
   ]
 }
