@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/gold-macaron-birthday-cake.jpg",
+    "caption": "Gold Macaron Birthday Cake",
+    "alt": "White cake with gold flakes, gold palm leaf toppers, macarons and gold spheres",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/banana-cream-pie-cake.jpg",
     "caption": "Banana Cream Pie Cake",
     "alt": "Cream buttercream cake topped with vanilla wafers and banana pudding, with a gold Happy Birthday sign",

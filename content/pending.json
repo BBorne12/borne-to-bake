@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DWWiAAyjhPJ",
-      "image": "images/pending/DWWiAAyjhPJ.jpg",
-      "caption": "Gold Macaron Birthday Cake",
-      "alt": "White cake with gold flakes, gold palm leaf toppers, macarons and gold spheres",
-      "category": "cakes",
-      "posted_on": "2026-03-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DWWiAAyjhPJ/"
-        }
-      ]
-    },
-    {
       "id": "DVwDam_kdeP",
       "image": "images/pending/DVwDam_kdeP.jpg",
       "caption": "Birthday Queen Crown Cake",
@@ -1742,6 +1727,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DWWiAAyjhPJ",
+      "caption": "Gold Macaron Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:11:59.460Z"
+    },
     {
       "id": "DWbabrtFxy3",
       "caption": "Banana Cream Pie Cake",
