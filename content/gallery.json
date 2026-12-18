@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/coconut-birthday-cake.jpg",
+    "caption": "Coconut Birthday Cake",
+    "alt": "White cake covered in coconut flakes with blue Happy Birthday lettering",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/kitty-cat-face-cake.jpg",
     "caption": "Kitty Cat Face Cake",
     "alt": "White cake decorated as a cat face with pink ears and a crown of pink, purple and green rosettes",

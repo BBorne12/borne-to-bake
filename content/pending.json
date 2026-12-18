@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DR4ywGWESt7",
-      "image": "images/pending/DR4ywGWESt7.jpg",
-      "caption": "Coconut Birthday Cake",
-      "alt": "White cake covered in coconut flakes with blue Happy Birthday lettering",
-      "category": "cakes",
-      "posted_on": "2025-12-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DR4ywGWESt7/"
-        }
-      ]
-    },
-    {
       "id": "DR4vsDYkbiB",
       "image": "images/pending/DR4vsDYkbiB.jpg",
       "caption": "Love You Forever Heart Cake",
@@ -1487,6 +1472,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DR4ywGWESt7",
+      "caption": "Coconut Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:30:24.476Z"
+    },
     {
       "id": "DSIx25XEltN",
       "caption": "Kitty Cat Face Cake",
