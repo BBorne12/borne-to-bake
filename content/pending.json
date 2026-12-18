@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLVU0NnOpjM",
-      "image": "images/pending/DLVU0NnOpjM.jpg",
-      "caption": "Choo Choo Train 2nd Birthday Cake",
-      "alt": "Blue and white cake with a gold 2, a toy train topper and red and white spheres",
-      "category": "cakes",
-      "posted_on": "2025-06-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLVU0NnOpjM/"
-        }
-      ]
-    },
-    {
       "id": "DLM9ohMuy3P",
       "image": "images/pending/DLM9ohMuy3P.jpg",
       "caption": "Black and White Couture Cake",
@@ -872,6 +857,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLVU0NnOpjM",
+      "caption": "Choo Choo Train 2nd Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:06:31.331Z"
+    },
     {
       "id": "DLXPKInOZqY",
       "caption": "Forty Bow Cake",
