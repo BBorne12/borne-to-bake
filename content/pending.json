@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DICb5czvu3C",
-      "image": "images/pending/DICb5czvu3C.jpg",
-      "caption": "Basketball Cake",
-      "alt": "Orange basketball cake with a white net design",
-      "category": "cakes",
-      "posted_on": "2025-04-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DICb5czvu3C/"
-        }
-      ]
-    },
-    {
       "id": "DH8zm_SOsD7",
       "image": "images/pending/DH8zm_SOsD7.jpg",
       "caption": "Snow White 7th Birthday Cake",
@@ -512,6 +497,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DICb5czvu3C",
+      "caption": "Basketball Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:14:07.908Z"
+    },
     {
       "id": "DICcSdAPYav",
       "caption": "Chocolate 60th Birthday Cake",
@@ -1105,12 +1096,6 @@
       "caption": "Reds Baseball Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:47:54.756Z"
-    },
-    {
-      "id": "DZDD-JTuaip",
-      "caption": "K Pop Demon Hunters Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:47:38.757Z"
     }
   ]
 }

@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/basketball-cake.jpg",
+    "caption": "Basketball Cake",
+    "alt": "Orange basketball cake with a white net design",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/chocolate-60th-birthday-cake.jpg",
     "caption": "Chocolate 60th Birthday Cake",
     "alt": "Chocolate drip cake with chocolate rosettes, a 60 plaque and a gold topper",
