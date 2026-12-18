@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DOOu0jYkTAd",
-      "image": "images/pending/DOOu0jYkTAd.jpg",
-      "caption": "Mahjong Tile Cookies",
-      "alt": "Rectangular cookies decorated as mahjong tiles in blue, red and green",
-      "category": "cookies",
-      "posted_on": "2025-09-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DOOu0jYkTAd/"
-        }
-      ]
-    },
-    {
       "id": "DNEI-YuPpUT",
       "image": "images/pending/DNEI-YuPpUT.jpg",
       "caption": "Citrus Wedding Cake",
@@ -1157,6 +1142,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DOOu0jYkTAd",
+      "caption": "Mahjong Tile Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T20:54:57.927Z"
+    },
     {
       "id": "DOWHy3LDrcp",
       "caption": "Golf Course Birthday Cake",

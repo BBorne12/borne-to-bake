@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/mahjong-tile-cookies.jpg",
+    "caption": "Mahjong Tile Cookies",
+    "alt": "Rectangular cookies decorated as mahjong tiles in blue, red and green",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/golf-course-birthday-cake.jpg",
     "caption": "Golf Course Birthday Cake",
     "alt": "Green grass buttercream cake with a sand trap, flag and golf ball",
