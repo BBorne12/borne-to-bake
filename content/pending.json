@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFBEje2PSCh",
-      "image": "images/pending/DFBEje2PSCh.jpg",
-      "caption": "Pecan Coconut Birthday Cake",
-      "alt": "White cake with toasted coconut, pecan halves and a gold Happy Birthday",
-      "category": "cakes",
-      "posted_on": "2025-01-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFBEje2PSCh/"
-        }
-      ]
-    },
-    {
       "id": "DEU6tsaOUm-",
       "image": "images/pending/DEU6tsaOUm-.jpg",
       "caption": "Purple Two-Tier Heart Cake",
@@ -167,6 +152,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFBEje2PSCh",
+      "caption": "Italian Cream Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:20:07.904Z"
+    },
     {
       "id": "DFBFKSOvXqN",
       "caption": "Purple Butterfly Rosette Cake",
@@ -760,12 +751,6 @@
       "caption": "Pastel Mickey Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:13:29.637Z"
-    },
-    {
-      "id": "DVqxVtQlTon",
-      "caption": "Dinosaur 1st Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:13:17.740Z"
     }
   ]
 }
