@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DaNtTikhZBT",
-      "image": "images/pending/DaNtTikhZBT.jpg",
-      "caption": "Wrestling Ring Cake",
-      "alt": "White cake with a wrestling logo, topped with a wrestling ring and action figures",
-      "category": "cakes",
-      "posted_on": "2026-06-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DaNtTikhZBT/"
-        }
-      ]
-    },
-    {
       "id": "DZsygifuUVj",
       "image": "images/pending/DZsygifuUVj.jpg",
       "caption": "Gold and Cream 21st Birthday Cake",
@@ -2087,6 +2072,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DaNtTikhZBT",
+      "caption": "Wrestling Ring Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:45:27.966Z"
+    },
     {
       "id": "DaqVDS2hQAq",
       "caption": "Starry Sky Photo Cake",
