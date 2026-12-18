@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/rustic-wedding-cake.jpg",
+    "caption": "Rustic Wedding Cake",
+    "alt": "Three-tier white wedding cake with roses and a Mr and Mrs topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/beach-birthday-cake.jpg",
     "caption": "Beach Birthday Cake",
     "alt": "Blue wave cake with a sandy top, beach chairs, an umbrella and shells",

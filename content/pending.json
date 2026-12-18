@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQJw2i8jqhS",
-      "image": "images/pending/DQJw2i8jqhS.jpg",
-      "caption": "Rustic Wedding Cake",
-      "alt": "Three-tier white wedding cake with roses and a Mr and Mrs topper",
-      "category": "cakes",
-      "posted_on": "2025-10-23",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQJw2i8jqhS/"
-        }
-      ]
-    },
-    {
       "id": "DQFMHHTEb_S",
       "image": "images/pending/DQFMHHTEb_S.jpg",
       "caption": "Cookie Monster Smash Cake",
@@ -1292,6 +1277,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQJw2i8jqhS",
+      "caption": "Rustic Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:37:34.674Z"
+    },
     {
       "id": "DQNG5yeEtp-",
       "caption": "Beach Birthday Cake",
