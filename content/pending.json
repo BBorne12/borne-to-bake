@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DT5kDjMDbd4",
-      "image": "images/pending/DT5kDjMDbd4.jpg",
-      "caption": "Snickerdoodle 50th Birthday Cake",
-      "alt": "Cinnamon buttercream cake with cookie pieces, a gold Happy Birthday and a gold 50",
-      "category": "cakes",
-      "posted_on": "2026-01-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DT5kDjMDbd4/"
-        }
-      ]
-    },
-    {
       "id": "DSxmszplSha",
       "image": "images/pending/DSxmszplSha.jpg",
       "caption": "Chocolate Lover's Birthday Cake",
@@ -1577,6 +1562,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DT5kDjMDbd4",
+      "caption": "Snickerdoodle 50th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:28:54.277Z"
+    },
     {
       "id": "DULRwXSjjwY",
       "caption": "Hot Wheels Birthday Cake",
