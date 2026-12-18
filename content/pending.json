@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFc7E1juwrX",
-      "image": "images/pending/DFc7E1juwrX.jpg",
-      "caption": "Assorted Cupcakes",
-      "alt": "Chocolate and vanilla cupcakes with assorted colorful frostings and sprinkles",
-      "category": "cupcakes",
-      "posted_on": "2025-01-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFc7E1juwrX/"
-        }
-      ]
-    },
-    {
       "id": "DFBFKSOvXqN",
       "image": "images/pending/DFBFKSOvXqN.jpg",
       "caption": "Purple Butterfly Rosette Cake",
@@ -197,6 +182,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFc7E1juwrX",
+      "caption": "Assorted Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T21:18:43.413Z"
+    },
     {
       "id": "DFdBdLQuLa9",
       "caption": "Wicked Birthday Cake",
@@ -790,12 +781,6 @@
       "caption": "Party Girl 50th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:12:58.233Z"
-    },
-    {
-      "id": "DVrAkN9jXno",
-      "caption": "Custom Logo Cookies",
-      "decision": "approved",
-      "date": "2026-12-18T20:12:43.885Z"
     }
   ]
 }

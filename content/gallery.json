@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/assorted-cupcakes.jpg",
+    "caption": "Assorted Cupcakes",
+    "alt": "Chocolate and vanilla cupcakes with assorted colorful frostings and sprinkles",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/wicked-birthday-cake.jpg",
     "caption": "Wicked Birthday Cake",
     "alt": "Half green, half pink cake with black and clear spheres, butterflies and Wicked lettering",
