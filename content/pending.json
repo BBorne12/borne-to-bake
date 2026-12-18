@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLdIHZ9ubEq",
-      "image": "images/pending/DLdIHZ9ubEq.jpg",
-      "caption": "Frozen Snowflake Cake",
-      "alt": "White and blue drip cake with snowflakes, rosettes and an ice princess figure",
-      "category": "cakes",
-      "posted_on": "2025-06-28",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLdIHZ9ubEq/"
-        }
-      ]
-    },
-    {
       "id": "DLdHjAzOy2_",
       "image": "images/pending/DLdHjAzOy2_.jpg",
       "caption": "Under the Sea Cupcakes",
@@ -947,6 +932,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLdIHZ9ubEq",
+      "caption": "Frozen Snowflake Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:04:57.529Z"
+    },
     {
       "id": "DLimId6OmAg",
       "caption": "Mermaid Anchor Cupcakes",

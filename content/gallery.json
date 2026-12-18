@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/frozen-snowflake-cake.jpg",
+    "caption": "Frozen Snowflake Cake",
+    "alt": "White and blue drip cake with snowflakes, rosettes and an ice princess figure",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/mermaid-anchor-cupcakes.jpg",
     "caption": "Mermaid Anchor Cupcakes",
     "alt": "Teal and purple frosted cupcakes with anchors, shells and starfish",
