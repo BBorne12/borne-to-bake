@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/colts-horseshoe-cupcakes.jpg",
+    "caption": "Colts Horseshoe Cupcakes",
+    "alt": "White frosted cupcakes topped with blue horseshoe decorations",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/white-rosette-cake.jpg",
     "caption": "White Rosette Cake",
     "alt": "Cake covered in white buttercream rosettes",

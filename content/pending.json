@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYUnwtfRxiC",
-      "image": "images/pending/DYUnwtfRxiC.jpg",
-      "caption": "Colts Horseshoe Cupcakes",
-      "alt": "White frosted cupcakes topped with blue horseshoe decorations",
-      "category": "cupcakes",
-      "posted_on": "2026-05-14",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYUnwtfRxiC/"
-        }
-      ]
-    },
-    {
       "id": "DYUneHXBcmm",
       "image": "images/pending/DYUneHXBcmm.jpg",
       "caption": "Dayton Flyers Graduation Cake",
@@ -1907,6 +1892,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYUnwtfRxiC",
+      "caption": "Colts Horseshoe Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T19:49:06.764Z"
+    },
     {
       "id": "DYcI5naOgoC",
       "caption": "White Rosette Cake",
