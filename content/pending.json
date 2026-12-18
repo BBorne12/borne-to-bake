@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKurG4iOkZd",
-      "image": "images/pending/DKurG4iOkZd.jpg",
-      "caption": "Pink Dog Lover's Graduation Cake",
-      "alt": "Pink cake with a dog figure, a graduation cap and an Oh the Places You'll Go style topper",
-      "category": "cakes",
-      "posted_on": "2025-06-10",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKurG4iOkZd/"
-        }
-      ]
-    },
-    {
       "id": "DKugw-zMNlk",
       "image": "images/pending/DKugw-zMNlk.jpg",
       "caption": "Strawberry Graduation Cake",
@@ -812,6 +797,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DKurG4iOkZd",
+      "caption": "Dog Lover's Graduation Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:07:50.716Z"
+    },
     {
       "id": "DKzfANDxds1",
       "caption": "Classic 50th Birthday Cake",
