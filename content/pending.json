@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLXzY_tunwm",
-      "image": "images/pending/DLXzY_tunwm.jpg",
-      "caption": "Doll Party 5th Birthday Cake",
-      "alt": "White cake with colorful rosettes, doll figures, an edible picture and a pink 5",
-      "category": "cakes",
-      "posted_on": "2025-06-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLXzY_tunwm/"
-        }
-      ]
-    },
-    {
       "id": "DLXPKInOZqY",
       "image": "images/pending/DLXPKInOZqY.jpg",
       "caption": "Forty Bow Cake",
@@ -902,6 +887,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLXzY_tunwm",
+      "caption": "Sprunki 5th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:06:03.673Z"
+    },
     {
       "id": "DLabXYnO76F",
       "caption": "Daisy Birthday Cake",
