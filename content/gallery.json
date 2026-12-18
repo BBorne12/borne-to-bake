@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/jelly-cat-rainbow-cake.jpg",
+    "caption": "Jelly Cat Rainbow Cake",
+    "alt": "Pastel striped cake with a white frosted top, a smiling face and little feet",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/strawberry-rosette-cake.jpg",
     "caption": "Strawberry Rosette Cake",
     "alt": "White rosette cake with fresh strawberries in the center",
