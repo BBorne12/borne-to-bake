@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DHPJdnAuGNQ",
-      "image": "images/pending/DHPJdnAuGNQ.jpg",
-      "caption": "Pink Chocolate Strawberry Cake",
-      "alt": "Pink drip cake with chocolate-dipped strawberries and a gold Happy Birthday",
-      "category": "cakes",
-      "posted_on": "2025-03-15",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DHPJdnAuGNQ/"
-        }
-      ]
-    },
-    {
       "id": "DHJ_RSSu8ze",
       "image": "images/pending/DHJ_RSSu8ze.jpg",
       "caption": "Bubble 20th Birthday Cake",
@@ -452,6 +437,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DHPJdnAuGNQ",
+      "caption": "Don Julio Strawberry Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:15:41.514Z"
+    },
     {
       "id": "DHRvRF3uhbH",
       "caption": "Rose Birthday Cake",
@@ -1045,12 +1036,6 @@
       "caption": "Lego Face Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:48:46.812Z"
-    },
-    {
-      "id": "DYh3yIbp0yV",
-      "caption": "Tropical Stitch Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:48:34.027Z"
     }
   ]
 }
