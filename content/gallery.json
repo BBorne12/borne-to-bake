@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/classic-happy-birthday-cake.jpg",
+    "caption": "Classic Happy Birthday Cake",
+    "alt": "White buttercream cake with Happy Birthday piped in blue",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/retirement-clock-cake.jpg",
     "caption": "Retirement Clock Cake",
     "alt": "White cake with a blue drip and a clock face reading Who Cares I'm Retired",

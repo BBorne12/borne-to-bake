@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFlSo-7vFtr",
-      "image": "images/pending/DFlSo-7vFtr.jpg",
-      "caption": "Classic Happy Birthday Cake",
-      "alt": "White buttercream cake with Happy Birthday piped in blue",
-      "category": "cakes",
-      "posted_on": "2025-02-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFlSo-7vFtr/"
-        }
-      ]
-    },
-    {
       "id": "DFiWoTSuDXG",
       "image": "images/pending/DFiWoTSuDXG.jpg",
       "caption": "SpongeBob 30 Years Later Cake",
@@ -242,6 +227,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFlSo-7vFtr",
+      "caption": "Classic Happy Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:18:14.884Z"
+    },
     {
       "id": "DFldib6vpKV",
       "caption": "Retirement Clock Cake",
@@ -835,12 +826,6 @@
       "caption": "Birthday Queen Crown Cake",
       "decision": "approved",
       "date": "2026-12-18T20:12:15.261Z"
-    },
-    {
-      "id": "DWWiAAyjhPJ",
-      "caption": "Gold Macaron Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:11:59.460Z"
     }
   ]
 }
