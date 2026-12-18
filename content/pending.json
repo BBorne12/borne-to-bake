@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DcbkT-_ldPu",
-      "image": "images/pending/DcbkT-_ldPu.jpg",
-      "caption": "Wedding Dessert Table",
-      "alt": "White floral wedding cake beside rows of mini desserts in clear cups on a decorated table",
-      "category": "cakes",
-      "posted_on": "2026-08-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DcbkT-_ldPu/"
-        }
-      ]
-    },
-    {
       "id": "DcTisCzMFMB",
       "image": "images/pending/DcTisCzMFMB.jpg",
       "caption": "Giant Letter Cookies",
@@ -2162,6 +2147,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DcbkT-_ldPu",
+      "caption": "Wedding Dessert Table",
+      "decision": "approved",
+      "date": "2026-12-18T19:39:48.959Z"
+    },
     {
       "id": "DcdyrC3lcaC",
       "caption": "Raspberry Crown Cake",
