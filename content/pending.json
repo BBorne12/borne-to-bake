@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DSxflsplbJO",
-      "image": "images/pending/DSxflsplbJO.jpg",
-      "caption": "Pink Pearl 80th Birthday Cake",
-      "alt": "White cake with pink lace design, pink and gold spheres and an 80 sign",
-      "category": "cakes",
-      "posted_on": "2025-12-27",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DSxflsplbJO/"
-        }
-      ]
-    },
-    {
       "id": "DSvnd86kqDX",
       "image": "images/pending/DSvnd86kqDX.jpg",
       "caption": "Cow Print 2nd Birthday Cake",
@@ -1547,6 +1532,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DSxflsplbJO",
+      "caption": "Pink Pearl 80th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:29:22.960Z"
+    },
     {
       "id": "DSxmszplSha",
       "caption": "Chocolate Lover's Birthday Cake",
