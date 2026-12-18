@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DWwlxAGkfm3",
-      "image": "images/pending/DWwlxAGkfm3.jpg",
-      "caption": "Hamilton Cupcakes",
-      "alt": "Cupcakes with gold sprinkles and black star toppers reading Hamilton",
-      "category": "cupcakes",
-      "posted_on": "2026-04-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DWwlxAGkfm3/"
-        }
-      ]
-    },
-    {
       "id": "DWwVKzumFYH",
       "image": "images/pending/DWwVKzumFYH.jpg",
       "caption": "Coconut Cream Pie",
@@ -1817,6 +1802,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DWwlxAGkfm3",
+      "caption": "Hamilton Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T20:10:20.157Z"
+    },
     {
       "id": "DXwq94lj01o",
       "caption": "Three-Tier 50th Birthday Cake",
