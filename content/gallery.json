@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/cake-sampler-box.jpg",
+    "caption": "Cake Sampler Box",
+    "alt": "A box of labeled brownies and dessert bars cut into squares",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/pastel-ombre-birthday-cake.jpg",
     "caption": "Pastel Ombre Birthday Cake",
     "alt": "Cake shading from pink to purple to teal with pink piped lettering on top",

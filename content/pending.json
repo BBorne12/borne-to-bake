@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DXw635xj5Al",
-      "image": "images/pending/DXw635xj5Al.jpg",
-      "caption": "Dessert Bar Sampler Box",
-      "alt": "A box of labeled brownies and dessert bars cut into squares",
-      "category": "cookies",
-      "posted_on": "2026-04-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DXw635xj5Al/"
-        }
-      ]
-    },
-    {
       "id": "DXwq94lj01o",
       "image": "images/pending/DXwq94lj01o.jpg",
       "caption": "Three-Tier 50th Birthday Cake",
@@ -1847,6 +1832,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DXw635xj5Al",
+      "caption": "Cake Sampler Box",
+      "decision": "approved",
+      "date": "2026-12-18T19:50:02.181Z"
+    },
     {
       "id": "DXw-Q1rgCiL",
       "caption": "Pastel Ombre Birthday Cake",
