@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DWwU4iTlbA1",
-      "image": "images/pending/DWwU4iTlbA1.jpg",
-      "caption": "Zootopia 7th Birthday Cake",
-      "alt": "Blue cake with green leaves and a 7, topped with animated animal character figures",
-      "category": "cakes",
-      "posted_on": "2026-04-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DWwU4iTlbA1/"
-        }
-      ]
-    },
-    {
       "id": "DWtoBN5mX3x",
       "image": "images/pending/DWtoBN5mX3x.jpg",
       "caption": "Motorcycle Dad Birthday Cake",
@@ -1787,6 +1772,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DWwU4iTlbA1",
+      "caption": "Zootopia 7th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:10:56.700Z"
+    },
     {
       "id": "DWwVKzumFYH",
       "caption": "Coconut Cream Pie",
