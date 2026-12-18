@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DI1MSCkOncc",
-      "image": "images/pending/DI1MSCkOncc.jpg",
-      "caption": "Little Mermaid Cake",
-      "alt": "Teal ocean cake with a mermaid figure, coral and seashells, shown from two sides",
-      "category": "cakes",
-      "posted_on": "2025-04-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DI1MSCkOncc/"
-        }
-      ]
-    },
-    {
       "id": "DIhsF3hM-FS",
       "image": "images/pending/DIhsF3hM-FS.jpg",
       "caption": "Princess and the Frog Cake",
@@ -572,6 +557,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DI1MSCkOncc",
+      "caption": "Little Mermaid Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:13:25.965Z"
+    },
     {
       "id": "DI6hnxdOoIh",
       "caption": "Lemon Meringue Pie",
@@ -1165,12 +1156,6 @@
       "caption": "Pink 21st Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:45:52.715Z"
-    },
-    {
-      "id": "DZsygifuUVj",
-      "caption": "Gold and Cream 21st Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:45:43.082Z"
     }
   ]
 }

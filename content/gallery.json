@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/little-mermaid-cake.jpg",
+    "caption": "Little Mermaid Cake",
+    "alt": "Teal ocean cake with a mermaid figure, coral and seashells, shown from two sides",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/lemon-meringue-pie.jpg",
     "caption": "Lemon Meringue Pie",
     "alt": "Pie with tall golden toasted meringue",
