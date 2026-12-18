@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMlKgfOOQkv",
-      "image": "images/pending/DMlKgfOOQkv.jpg",
-      "caption": "Minecraft Creeper Cake",
-      "alt": "Green pixel-pattern buttercream cake with a Creeper face",
-      "category": "cakes",
-      "posted_on": "2025-07-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMlKgfOOQkv/"
-        }
-      ]
-    },
-    {
       "id": "DMi8UK9uOzm",
       "image": "images/pending/DMi8UK9uOzm.jpg",
       "caption": "Ladybug 1st Birthday Cake",
@@ -1067,6 +1052,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMlKgfOOQkv",
+      "caption": "Minecraft Creeper Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:02:57.112Z"
+    },
     {
       "id": "DMllj0Ou8xk",
       "caption": "Basketball Birthday Cake",
