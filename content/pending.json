@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DaqVDS2hQAq",
-      "image": "images/pending/DaqVDS2hQAq.jpg",
-      "caption": "Starry Sky Photo Cake",
-      "alt": "Light blue cake with painted clouds, yellow stars and an edible photo on top",
-      "category": "cakes",
-      "posted_on": "2026-07-11",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DaqVDS2hQAq/"
-        }
-      ]
-    },
-    {
       "id": "DaNtTikhZBT",
       "image": "images/pending/DaNtTikhZBT.jpg",
       "caption": "Wrestling Ring Cake",
@@ -2102,6 +2087,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DaqVDS2hQAq",
+      "caption": "Starry Sky Photo Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:45:18.818Z"
+    },
     {
       "id": "Da-ngCsJBgj",
       "caption": "Minnie Mouse 2nd Birthday Cake",
