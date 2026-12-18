@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/stitch-9th-birthday-cake.jpg",
+    "caption": "Stitch 9th Birthday Cake",
+    "alt": "Blue drip cake with sprinkles and a Stitch name and 9 topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/tiramisu-birthday-cake.jpg",
     "caption": "Tiramisu Birthday Cake",
     "alt": "Cream cake dusted with cocoa with a gold Happy Birthday topper",

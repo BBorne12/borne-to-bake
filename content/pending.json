@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DGq0NFMP_45",
-      "image": "images/pending/DGq0NFMP_45.jpg",
-      "caption": "Stitch 9th Birthday Cake",
-      "alt": "Blue drip cake with sprinkles and a Stitch name and 9 topper",
-      "category": "cakes",
-      "posted_on": "2025-03-01",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DGq0NFMP_45/"
-        }
-      ]
-    },
-    {
       "id": "DGi1Hbfuin0",
       "image": "images/pending/DGi1Hbfuin0.jpg",
       "caption": "Cookies and Cream Skeleton Cake",
@@ -347,6 +332,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DGq0NFMP_45",
+      "caption": "Stitch 9th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:17:09.500Z"
+    },
     {
       "id": "DGq0f75vmej",
       "caption": "Tiramisu Birthday Cake",
@@ -940,12 +931,6 @@
       "caption": "Three-Tier 50th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:10:04.707Z"
-    },
-    {
-      "id": "DXw635xj5Al",
-      "caption": "Cake Sampler Box",
-      "decision": "approved",
-      "date": "2026-12-18T19:50:02.181Z"
     }
   ]
 }
