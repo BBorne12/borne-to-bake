@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/iu-sugar-cookies.jpg",
+    "caption": "IU Sugar Cookies",
+    "alt": "Round sugar cookies iced in red and white with the Indiana University logo",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/pink-21st-birthday-cake.jpg",
     "caption": "Pink 21st Birthday Cake",
     "alt": "Cream cake with pink buttercream borders, pink dots and a name with 21 piped in pink",

@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DZkf_x6shyl",
-      "image": "images/pending/DZkf_x6shyl.jpg",
-      "caption": "IU Sugar Cookies",
-      "alt": "Round sugar cookies iced in red and white with the Indiana University logo",
-      "category": "cookies",
-      "posted_on": "2026-06-14",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DZkf_x6shyl/"
-        }
-      ]
-    },
-    {
       "id": "DZkfuT3vbUx",
       "image": "images/pending/DZkfuT3vbUx.jpg",
       "caption": "Superhero Friends Cupcakes",
@@ -2042,6 +2027,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DZkf_x6shyl",
+      "caption": "IU Sugar Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T19:45:59.770Z"
+    },
     {
       "id": "DZlJd5vzKpc",
       "caption": "Pink 21st Birthday Cake",
