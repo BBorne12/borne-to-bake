@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/lemon-meringue-pie.jpg",
+    "caption": "Lemon Meringue Pie",
+    "alt": "Pie with tall golden toasted meringue",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/french-silk-pie.jpg",
     "caption": "French Silk Pie",
     "alt": "Cream pie with chocolate shavings in a fluted crust",

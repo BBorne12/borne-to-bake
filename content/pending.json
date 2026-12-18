@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DI6hnxdOoIh",
-      "image": "images/pending/DI6hnxdOoIh.jpg",
-      "caption": "Lemon Meringue Pie",
-      "alt": "Pie with tall golden toasted meringue",
-      "category": "pies",
-      "posted_on": "2025-04-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DI6hnxdOoIh/"
-        }
-      ]
-    },
-    {
       "id": "DI1MSCkOncc",
       "image": "images/pending/DI1MSCkOncc.jpg",
       "caption": "Little Mermaid Cake",
@@ -587,6 +572,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DI6hnxdOoIh",
+      "caption": "Lemon Meringue Pie",
+      "decision": "approved",
+      "date": "2026-12-18T21:13:16.092Z"
+    },
     {
       "id": "DI9EtFYulm6",
       "caption": "French Silk Pie",
@@ -1180,12 +1171,6 @@
       "caption": "Gold and Cream 21st Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:45:43.082Z"
-    },
-    {
-      "id": "DaNtTikhZBT",
-      "caption": "Wrestling Ring Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:45:27.966Z"
     }
   ]
 }
