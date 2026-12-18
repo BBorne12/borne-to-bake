@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pastel-mickey-birthday-cake.jpg",
+    "caption": "Pastel Mickey Birthday Cake",
+    "alt": "White cake with pastel Mickey Mouse head shapes and a pastel name sign topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/dinosaur-1st-birthday-cake.jpg",
     "caption": "Dinosaur 1st Birthday Cake",
     "alt": "White cake with a green dinosaur, colorful dots and a Happy 1st Birthday message",
