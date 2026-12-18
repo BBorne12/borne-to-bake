@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFiWoTSuDXG",
-      "image": "images/pending/DFiWoTSuDXG.jpg",
-      "caption": "SpongeBob 30 Years Later Cake",
-      "alt": "Blue ruffled heart cake with undersea characters and a 30 Years Later message",
-      "category": "cakes",
-      "posted_on": "2025-02-01",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFiWoTSuDXG/"
-        }
-      ]
-    },
-    {
       "id": "DFdBdLQuLa9",
       "image": "images/pending/DFdBdLQuLa9.jpg",
       "caption": "Wicked Birthday Cake",
@@ -227,6 +212,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFiWoTSuDXG",
+      "caption": "SpongeBob 30 Years Later Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:18:25.304Z"
+    },
     {
       "id": "DFlSo-7vFtr",
       "caption": "Classic Happy Birthday Cake",
@@ -820,12 +811,6 @@
       "caption": "Song Lyric Heart Cake",
       "decision": "approved",
       "date": "2026-12-18T20:12:26.938Z"
-    },
-    {
-      "id": "DVwDam_kdeP",
-      "caption": "Birthday Queen Crown Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:12:15.261Z"
     }
   ]
 }
