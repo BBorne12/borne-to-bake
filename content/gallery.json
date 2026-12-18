@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/classic-50th-birthday-cake.jpg",
+    "caption": "Classic 50th Birthday Cake",
+    "alt": "White cake with a gold board and a Happy 50th Birthday topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/minion-birthday-cake.jpg",
     "caption": "Minion Birthday Cake",
     "alt": "Yellow cake decorated as a Minion face with goggles and a name and 2 in blue",

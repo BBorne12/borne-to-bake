@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKzfANDxds1",
-      "image": "images/pending/DKzfANDxds1.jpg",
-      "caption": "Classic 50th Birthday Cake",
-      "alt": "White cake with a gold board and a Happy 50th Birthday topper",
-      "category": "cakes",
-      "posted_on": "2025-06-12",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKzfANDxds1/"
-        }
-      ]
-    },
-    {
       "id": "DKurG4iOkZd",
       "image": "images/pending/DKurG4iOkZd.jpg",
       "caption": "Pink Dog Lover's Graduation Cake",
@@ -827,6 +812,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DKzfANDxds1",
+      "caption": "Classic 50th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:07:23.333Z"
+    },
     {
       "id": "DKzi3RpsoNw",
       "caption": "Minion Birthday Cake",
