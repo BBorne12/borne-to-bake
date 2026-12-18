@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYUnKzfA1IF",
-      "image": "images/pending/DYUnKzfA1IF.jpg",
-      "caption": "Dayton Flyers Sugar Cookies",
-      "alt": "Round sugar cookies with the Dayton Flyers logo and red and blue sprinkle borders",
-      "category": "cookies",
-      "posted_on": "2026-05-14",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYUnKzfA1IF/"
-        }
-      ]
-    },
-    {
       "id": "DXw-Q1rgCiL",
       "image": "images/pending/DXw-Q1rgCiL.jpg",
       "caption": "Pastel Ombre Birthday Cake",
@@ -1877,6 +1862,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYUnKzfA1IF",
+      "caption": "Dayton Flyers Sugar Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T19:49:25.484Z"
+    },
     {
       "id": "DYUneHXBcmm",
       "caption": "Dayton Flyers Graduation Cake",

@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/dayton-flyers-sugar-cookies.jpg",
+    "caption": "Dayton Flyers Sugar Cookies",
+    "alt": "Round sugar cookies with the Dayton Flyers logo and red and blue sprinkle borders",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/dayton-flyers-graduation-cake.jpg",
     "caption": "Dayton Flyers Graduation Cake",
     "alt": "White cake with a Dayton Flyers logo, red and blue sprinkles, a graduation cap and diploma topper",
