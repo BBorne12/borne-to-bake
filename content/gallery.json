@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/lego-face-birthday-cake.jpg",
+    "caption": "Lego Face Birthday Cake",
+    "alt": "Yellow cake with a smiling building-block face, colorful candy bricks and a red 11 topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/tropical-stitch-birthday-cake.jpg",
     "caption": "Tropical Stitch Birthday Cake",
     "alt": "Purple cake with Stitch, hibiscus flowers, turquoise rosettes, tropical leaves and a gold topper",

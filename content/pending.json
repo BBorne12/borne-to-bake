@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYh3ciaNy08",
-      "image": "images/pending/DYh3ciaNy08.jpg",
-      "caption": "Lego Face Birthday Cake",
-      "alt": "Yellow cake with a smiling building-block face, colorful candy bricks and a red 11 topper",
-      "category": "cakes",
-      "posted_on": "2026-05-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYh3ciaNy08/"
-        }
-      ]
-    },
-    {
       "id": "DYcI5naOgoC",
       "image": "images/pending/DYcI5naOgoC.jpg",
       "caption": "White Rosette Cake",
@@ -1937,6 +1922,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYh3ciaNy08",
+      "caption": "Lego Face Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:48:46.812Z"
+    },
     {
       "id": "DYh3yIbp0yV",
       "caption": "Tropical Stitch Birthday Cake",
