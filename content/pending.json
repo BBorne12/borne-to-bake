@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DZDCuMZR3tf",
-      "image": "images/pending/DZDCuMZR3tf.jpg",
-      "caption": "Reds Baseball Birthday Cake",
-      "alt": "White cake with a Cincinnati Reds logo, baseballs, a mitt and a red number 5 topper",
-      "category": "cakes",
-      "posted_on": "2026-06-01",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DZDCuMZR3tf/"
-        }
-      ]
-    },
-    {
       "id": "DYh4o_yBF2p",
       "image": "images/pending/DYh4o_yBF2p.jpg",
       "caption": "Spider-Man Birthday Cake",
@@ -1997,6 +1982,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DZDCuMZR3tf",
+      "caption": "Reds Baseball Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:47:54.756Z"
+    },
     {
       "id": "DZDD-JTuaip",
       "caption": "K Pop Demon Hunters Birthday Cake",
