@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DSvnd86kqDX",
-      "image": "images/pending/DSvnd86kqDX.jpg",
-      "caption": "Cow Print 2nd Birthday Cake",
-      "alt": "Two-tier pink and cow-print cake displayed with matching balloons",
-      "category": "cakes",
-      "posted_on": "2025-12-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DSvnd86kqDX/"
-        }
-      ]
-    },
-    {
       "id": "DSvmsvIkuCg",
       "image": "images/pending/DSvmsvIkuCg.jpg",
       "caption": "Chocolate Drip Birthday Cake",
@@ -1532,6 +1517,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DSvnd86kqDX",
+      "caption": "Cow Print 2nd Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:29:35.781Z"
+    },
     {
       "id": "DSxflsplbJO",
       "caption": "Pink Pearl 80th Birthday Cake",
