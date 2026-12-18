@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DOqk9XCDlPb",
-      "image": "images/pending/DOqk9XCDlPb.jpg",
-      "caption": "Pink Bow Birthday Cake",
-      "alt": "Cream cake with pink hearts, pink ribbon bows and Happy Birthday in pink",
-      "category": "cakes",
-      "posted_on": "2025-09-16",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DOqk9XCDlPb/"
-        }
-      ]
-    },
-    {
       "id": "DOWHy3LDrcp",
       "image": "images/pending/DOWHy3LDrcp.jpg",
       "caption": "Golf Course Birthday Cake",
@@ -1187,6 +1172,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DOqk9XCDlPb",
+      "caption": "Pink Bow Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:52:26.298Z"
+    },
     {
       "id": "DPOpvXTjifg",
       "caption": "Teal Butterfly Cake",

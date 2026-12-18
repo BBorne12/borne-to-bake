@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pink-bow-birthday-cake.jpg",
+    "caption": "Pink Bow Birthday Cake",
+    "alt": "Cream cake with pink hearts, pink ribbon bows and Happy Birthday in pink",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/teal-butterfly-cake.jpg",
     "caption": "Teal Butterfly Cake",
     "alt": "White cake with teal and gold spheres, teal butterflies and gold wire butterflies",
