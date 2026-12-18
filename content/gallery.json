@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/mardi-gras-king-cake.jpg",
+    "caption": "Mardi Gras King Cake",
+    "alt": "Ring-shaped king cake with white glaze, purple, green and gold sugar and beads",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/designer-calendar-cake.jpg",
     "caption": "Designer Calendar Cake",
     "alt": "Cream cake with a black calendar number design and designer lettering",

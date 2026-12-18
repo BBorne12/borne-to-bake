@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DVCecjXkRjc",
-      "image": "images/pending/DVCecjXkRjc.jpg",
-      "caption": "Mardi Gras King Cake",
-      "alt": "Ring-shaped king cake with white glaze, purple, green and gold sugar and beads",
-      "category": "misc",
-      "posted_on": "2026-02-21",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVCecjXkRjc/"
-        }
-      ]
-    },
-    {
       "id": "DOOvJGjkeHN",
       "image": "images/pending/DOOvJGjkeHN.jpg",
       "caption": "Homemade Buckeyes",
@@ -32,6 +17,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DVCecjXkRjc",
+      "caption": "Mardi Gras King Cake",
+      "decision": "approved",
+      "date": "2026-12-18T22:29:25.393Z"
+    },
     {
       "id": "DDz8Hj4PAAo",
       "caption": "Designer Calendar Cake",
@@ -625,12 +616,6 @@
       "caption": "Chocolate Drip Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:29:54.420Z"
-    },
-    {
-      "id": "DSvnd86kqDX",
-      "caption": "Cow Print 2nd Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:29:35.781Z"
     }
   ]
 }
