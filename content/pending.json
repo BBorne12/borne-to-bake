@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMllj0Ou8xk",
-      "image": "images/pending/DMllj0Ou8xk.jpg",
-      "caption": "Basketball Birthday Cake",
-      "alt": "White cake with basketball player silhouettes, a basketball and sneakers on top",
-      "category": "cakes",
-      "posted_on": "2025-07-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMllj0Ou8xk/"
-        }
-      ]
-    },
-    {
       "id": "DMlKgfOOQkv",
       "image": "images/pending/DMlKgfOOQkv.jpg",
       "caption": "Minecraft Creeper Cake",
@@ -1082,6 +1067,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMllj0Ou8xk",
+      "caption": "Basketball Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:02:45.982Z"
+    },
     {
       "id": "DMqSN5Gu3Ty",
       "caption": "Pastel Stripe Birthday Cake",
