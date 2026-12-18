@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "Dcy1Xjmhsp-",
-      "image": "images/pending/Dcy1Xjmhsp-.jpg",
-      "caption": "Golf Ball Cake",
-      "alt": "Round cake decorated as a dimpled golf ball with a name in black script, sitting on green buttercream grass",
-      "category": "cakes",
-      "posted_on": "2026-09-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/Dcy1Xjmhsp-/"
-        }
-      ]
-    },
-    {
       "id": "DcdyrC3lcaC",
       "image": "images/pending/DcdyrC3lcaC.jpg",
       "caption": "Strawberry Crown Cake",
@@ -2192,6 +2177,12 @@
     }
   ],
   "history": [
+    {
+      "id": "Dcy1Xjmhsp-",
+      "caption": "Golf Ball Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:38:45.550Z"
+    },
     {
       "id": "DdpH7E6le1r",
       "caption": "Very Hungry Caterpillar Smash Cake",
