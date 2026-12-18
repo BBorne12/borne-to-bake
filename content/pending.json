@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DVv7iuDD_uU",
-      "image": "images/pending/DVv7iuDD_uU.jpg",
-      "caption": "Song Lyric Heart Cake",
-      "alt": "White heart-shaped cake with ruffled piping, black ribbon bows and a song lyric printed on top",
-      "category": "cakes",
-      "posted_on": "2026-03-11",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVv7iuDD_uU/"
-        }
-      ]
-    },
-    {
       "id": "DVrAkN9jXno",
       "image": "images/pending/DVrAkN9jXno.jpg",
       "caption": "Custom Logo Cookies",
@@ -1712,6 +1697,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DVv7iuDD_uU",
+      "caption": "Song Lyric Heart Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:12:26.938Z"
+    },
     {
       "id": "DVwDam_kdeP",
       "caption": "Birthday Queen Crown Cake",
