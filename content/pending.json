@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DEAyViyPdvq",
-      "image": "images/pending/DEAyViyPdvq.jpg",
-      "caption": "Monster Jam 5th Birthday Cake",
-      "alt": "Lime green flame cake with checkered base, cookie dirt and monster trucks",
-      "category": "cakes",
-      "posted_on": "2024-12-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DEAyViyPdvq/"
-        }
-      ]
-    },
-    {
       "id": "DD5Lzq4vNyN",
       "image": "images/pending/DD5Lzq4vNyN.jpg",
       "caption": "Merry Christmas Picture Cookies",
@@ -92,6 +77,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DEAyViyPdvq",
+      "caption": "Monster Jam 5th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:21:28.632Z"
+    },
     {
       "id": "DECzelRu_4T",
       "caption": "Homemade Cookie Assortment",
@@ -685,12 +676,6 @@
       "caption": "Snickerdoodle 50th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:28:54.277Z"
-    },
-    {
-      "id": "DULRwXSjjwY",
-      "caption": "Hot Wheels Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:15:36.794Z"
     }
   ]
 }
