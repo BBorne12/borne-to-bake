@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DgaGGwqBzOc",
-      "image": "images/pending/DgaGGwqBzOc.jpg",
-      "caption": "Decorate-Your-Own Cookie Kit",
-      "alt": "Plain sugar cookies in holiday shapes in a box with cups of sprinkles for decorating at home",
-      "category": "cookies",
-      "posted_on": "2026-12-01",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DgaGGwqBzOc/"
-        }
-      ]
-    },
-    {
       "id": "DerldJsuxU9",
       "image": "images/pending/DerldJsuxU9.jpg",
       "caption": "Pink Glam Cupcakes",
@@ -2282,6 +2267,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DgaGGwqBzOc",
+      "caption": "Decorate-Your-Own Cookie Kit",
+      "decision": "approved",
+      "date": "2026-12-18T19:36:26.652Z"
+    },
     {
       "id": "Dg0hjMQBDqc",
       "caption": "IU 40th Birthday Cake",
