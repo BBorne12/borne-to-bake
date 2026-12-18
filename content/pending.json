@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DICcSdAPYav",
-      "image": "images/pending/DICcSdAPYav.jpg",
-      "caption": "Chocolate 60th Birthday Cake",
-      "alt": "Chocolate drip cake with chocolate rosettes, a 60 plaque and a gold topper",
-      "category": "cakes",
-      "posted_on": "2025-04-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DICcSdAPYav/"
-        }
-      ]
-    },
-    {
       "id": "DICb5czvu3C",
       "image": "images/pending/DICb5czvu3C.jpg",
       "caption": "Basketball Cake",
@@ -527,6 +512,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DICcSdAPYav",
+      "caption": "Chocolate 60th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:13:55.365Z"
+    },
     {
       "id": "DIhhB7qOhvy",
       "caption": "My Melody Heart Cake",
@@ -1120,12 +1111,6 @@
       "caption": "K Pop Demon Hunters Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:47:38.757Z"
-    },
-    {
-      "id": "DZkfuT3vbUx",
-      "caption": "Superhero Friends Cupcakes",
-      "decision": "approved",
-      "date": "2026-12-18T19:46:12.826Z"
     }
   ]
 }
