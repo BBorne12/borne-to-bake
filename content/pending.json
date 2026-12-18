@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DerlUGptN1m",
-      "image": "images/pending/DerlUGptN1m.jpg",
-      "caption": "Number Six Pink Cupcake Cake",
-      "alt": "Pink frosted cupcakes arranged in the shape of the number 6 with sparkly toppers",
-      "category": "cupcakes",
-      "posted_on": "2026-10-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DerlUGptN1m/"
-        }
-      ]
-    },
-    {
       "id": "DeF3Sd2uUcs",
       "image": "images/pending/DeF3Sd2uUcs.jpg",
       "caption": "Macaron 60th Birthday Cake",
@@ -2252,6 +2237,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DerlUGptN1m",
+      "caption": "Number Six Barbie Cupcake Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:37:41.970Z"
+    },
     {
       "id": "DerldJsuxU9",
       "caption": "Barbie Cupcakes",
