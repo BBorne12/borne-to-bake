@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/homemade-cookie-assortment.jpg",
+    "caption": "Homemade Cookie Assortment",
+    "alt": "Trays of chocolate, chocolate chip, oatmeal and peanut butter cookies",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/gingerbread-cake.jpg",
     "caption": "Gingerbread Cake",
     "alt": "Cream striped cake topped with oatmeal cream pie cookies",

@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DECzelRu_4T",
-      "image": "images/pending/DECzelRu_4T.jpg",
-      "caption": "Homemade Cookie Assortment",
-      "alt": "Trays of chocolate, chocolate chip, oatmeal and peanut butter cookies",
-      "category": "cookies",
-      "posted_on": "2024-12-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DECzelRu_4T/"
-        }
-      ]
-    },
-    {
       "id": "DEAyViyPdvq",
       "image": "images/pending/DEAyViyPdvq.jpg",
       "caption": "Monster Jam 5th Birthday Cake",
@@ -107,6 +92,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DECzelRu_4T",
+      "caption": "Homemade Cookie Assortment",
+      "decision": "approved",
+      "date": "2026-12-18T21:21:19.026Z"
+    },
     {
       "id": "DEC0CKcucsA",
       "caption": "Gingerbread Cake",
@@ -700,12 +691,6 @@
       "caption": "Hot Wheels Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:15:36.794Z"
-    },
-    {
-      "id": "DULUSQYjnz1",
-      "caption": "Zombies 7th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:15:26.334Z"
     }
   ]
 }
