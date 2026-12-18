@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DGgDJj8Ob_K",
-      "image": "images/pending/DGgDJj8Ob_K.jpg",
-      "caption": "Macaron 13th Birthday Cake",
-      "alt": "White cake with pink rosettes, macarons, pearls and a gold 13",
-      "category": "cakes",
-      "posted_on": "2025-02-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DGgDJj8Ob_K/"
-        }
-      ]
-    },
-    {
       "id": "DFp0PkBumi5",
       "image": "images/pending/DFp0PkBumi5.jpg",
       "caption": "Cherry Heart Cake",
@@ -302,6 +287,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DGgDJj8Ob_K",
+      "caption": "Macaron 13th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:17:36.284Z"
+    },
     {
       "id": "DGgF4Q5OeII",
       "caption": "Moana 6th Birthday Cake",
@@ -895,12 +886,6 @@
       "caption": "Zootopia 7th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:10:56.700Z"
-    },
-    {
-      "id": "DWwVKzumFYH",
-      "caption": "Coconut Cream Pie",
-      "decision": "approved",
-      "date": "2026-12-18T20:10:40.482Z"
     }
   ]
 }
