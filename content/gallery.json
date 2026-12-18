@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/wicked-birthday-cake.jpg",
+    "caption": "Wicked Birthday Cake",
+    "alt": "Half green, half pink cake with black and clear spheres, butterflies and Wicked lettering",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/spongebob-30-years-later-cake.jpg",
     "caption": "SpongeBob 30 Years Later Cake",
     "alt": "Blue ruffled heart cake with undersea characters and a 30 Years Later message",

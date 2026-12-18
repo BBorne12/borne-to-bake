@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFdBdLQuLa9",
-      "image": "images/pending/DFdBdLQuLa9.jpg",
-      "caption": "Wicked Birthday Cake",
-      "alt": "Half green, half pink cake with black and clear spheres, butterflies and Wicked lettering",
-      "category": "cakes",
-      "posted_on": "2025-01-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFdBdLQuLa9/"
-        }
-      ]
-    },
-    {
       "id": "DFc7E1juwrX",
       "image": "images/pending/DFc7E1juwrX.jpg",
       "caption": "Assorted Cupcakes",
@@ -212,6 +197,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFdBdLQuLa9",
+      "caption": "Wicked Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:18:32.748Z"
+    },
     {
       "id": "DFiWoTSuDXG",
       "caption": "SpongeBob 30 Years Later Cake",
@@ -805,12 +796,6 @@
       "caption": "Custom Logo Cookies",
       "decision": "approved",
       "date": "2026-12-18T20:12:43.885Z"
-    },
-    {
-      "id": "DVv7iuDD_uU",
-      "caption": "Song Lyric Heart Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:12:26.938Z"
     }
   ]
 }
