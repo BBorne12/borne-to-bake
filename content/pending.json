@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DSvmsvIkuCg",
-      "image": "images/pending/DSvmsvIkuCg.jpg",
-      "caption": "Chocolate Drip Birthday Cake",
-      "alt": "Chocolate buttercream cake with a chocolate drip and piped Happy Birthday",
-      "category": "cakes",
-      "posted_on": "2025-12-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DSvmsvIkuCg/"
-        }
-      ]
-    },
-    {
       "id": "DSIx25XEltN",
       "image": "images/pending/DSIx25XEltN.jpg",
       "caption": "Kitty Cat Face Cake",
@@ -1517,6 +1502,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DSvmsvIkuCg",
+      "caption": "Chocolate Drip Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:29:54.420Z"
+    },
     {
       "id": "DSvnd86kqDX",
       "caption": "Cow Print 2nd Birthday Cake",

@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/chocolate-drip-birthday-cake.jpg",
+    "caption": "Chocolate Drip Birthday Cake",
+    "alt": "Chocolate buttercream cake with a chocolate drip and piped Happy Birthday",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/cow-print-2nd-birthday-cake.jpg",
     "caption": "Cow Print 2nd Birthday Cake",
     "alt": "Two-tier pink and cow-print cake displayed with matching balloons",
