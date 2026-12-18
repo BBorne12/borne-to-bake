@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "Da-ngCsJBgj",
-      "image": "images/pending/Da-ngCsJBgj.jpg",
-      "caption": "Minnie Mouse 2nd Birthday Cake",
-      "alt": "Two-tier pink and cream cake with a big pink polka-dot bow, Minnie Mouse ears and a number 2",
-      "category": "cakes",
-      "posted_on": "2026-07-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/Da-ngCsJBgj/"
-        }
-      ]
-    },
-    {
       "id": "DaqVDS2hQAq",
       "image": "images/pending/DaqVDS2hQAq.jpg",
       "caption": "Starry Sky Photo Cake",
@@ -2117,6 +2102,12 @@
     }
   ],
   "history": [
+    {
+      "id": "Da-ngCsJBgj",
+      "caption": "Minnie Mouse 2nd Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:43:40.395Z"
+    },
     {
       "id": "DbLYv7bh2IK",
       "caption": "Rainbow Lollipop 7th Birthday Cake",
