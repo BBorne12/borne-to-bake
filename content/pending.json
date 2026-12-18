@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DOWHy3LDrcp",
-      "image": "images/pending/DOWHy3LDrcp.jpg",
-      "caption": "Golf Course Birthday Cake",
-      "alt": "Green grass buttercream cake with a sand trap, flag and golf ball",
-      "category": "cakes",
-      "posted_on": "2025-09-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DOWHy3LDrcp/"
-        }
-      ]
-    },
-    {
       "id": "DOOvJGjkeHN",
       "image": "images/pending/DOOvJGjkeHN.jpg",
       "caption": "Homemade Buckeyes",
@@ -1172,6 +1157,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DOWHy3LDrcp",
+      "caption": "Golf Course Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:52:39.673Z"
+    },
     {
       "id": "DOqk9XCDlPb",
       "caption": "Pink Bow Birthday Cake",
