@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DVGgiVsjqQP",
-      "image": "images/pending/DVGgiVsjqQP.jpg",
-      "caption": "Butterfly Rosette Birthday Cake",
-      "alt": "Cream rosette cake with pink and purple butterflies and a gold Happy Birthday topper",
-      "category": "cakes",
-      "posted_on": "2026-02-23",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVGgiVsjqQP/"
-        }
-      ]
-    },
-    {
       "id": "DVCecjXkRjc",
       "image": "images/pending/DVCecjXkRjc.jpg",
       "caption": "Mardi Gras King Cake",
@@ -1637,6 +1622,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DVGgiVsjqQP",
+      "caption": "Butterfly Rosette Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:13:44.414Z"
+    },
     {
       "id": "DVHwD6IjIkF",
       "caption": "Pastel Mickey Birthday Cake",
