@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/mermaid-anchor-cupcakes.jpg",
+    "caption": "Mermaid Anchor Cupcakes",
+    "alt": "Teal and purple frosted cupcakes with anchors, shells and starfish",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/under-the-sea-two-tier-wedding-cake.jpg",
     "caption": "Under the Sea Two-Tier Wedding Cake",
     "alt": "Two-tier ocean cake in teal and white with shells, anchors and bubbles",

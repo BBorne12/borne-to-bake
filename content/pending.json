@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLimId6OmAg",
-      "image": "images/pending/DLimId6OmAg.jpg",
-      "caption": "Mermaid Anchor Cupcakes",
-      "alt": "Teal and purple frosted cupcakes with anchors, shells and starfish",
-      "category": "cupcakes",
-      "posted_on": "2025-06-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLimId6OmAg/"
-        }
-      ]
-    },
-    {
       "id": "DLdIHZ9ubEq",
       "image": "images/pending/DLdIHZ9ubEq.jpg",
       "caption": "Frozen Snowflake Cake",
@@ -962,6 +947,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLimId6OmAg",
+      "caption": "Mermaid Anchor Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T21:04:45.472Z"
+    },
     {
       "id": "DLim8kaO8Df",
       "caption": "Under the Sea Two-Tier Wedding Cake",
