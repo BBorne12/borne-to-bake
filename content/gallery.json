@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/vintage-yellow-bow-cake.jpg",
+    "caption": "Vintage Yellow Bow Cake",
+    "alt": "Pale yellow cake with ruffled vintage piping and pink ribbon bows",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/pink-ombre-crown-cake.jpg",
     "caption": "Pink Ombre Crown Cake",
     "alt": "Rosette cake shading from white to pink with a gold crown on top",

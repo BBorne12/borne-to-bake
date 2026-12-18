@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMfsra7sjF3",
-      "image": "images/pending/DMfsra7sjF3.jpg",
-      "caption": "Vintage Yellow Bow Cake",
-      "alt": "Pale yellow cake with ruffled vintage piping and pink ribbon bows",
-      "category": "cakes",
-      "posted_on": "2025-07-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMfsra7sjF3/"
-        }
-      ]
-    },
-    {
       "id": "DLxItHPM9NX",
       "image": "images/pending/DLxItHPM9NX.jpg",
       "caption": "Leopard Forty Cake",
@@ -1022,6 +1007,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMfsra7sjF3",
+      "caption": "Vintage Yellow Bow Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:03:44.168Z"
+    },
     {
       "id": "DMgqsrwsk93",
       "caption": "Pink Ombre Crown Cake",
