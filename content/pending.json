@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMi8UK9uOzm",
-      "image": "images/pending/DMi8UK9uOzm.jpg",
-      "caption": "Ladybug 1st Birthday Cake",
-      "alt": "Pink cake with ladybugs, white flowers and a number 1 topper",
-      "category": "cakes",
-      "posted_on": "2025-07-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMi8UK9uOzm/"
-        }
-      ]
-    },
-    {
       "id": "DMgqsrwsk93",
       "image": "images/pending/DMgqsrwsk93.jpg",
       "caption": "Pink Ombre Crown Cake",
@@ -1052,6 +1037,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMi8UK9uOzm",
+      "caption": "Ladybug 1st Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:03:14.337Z"
+    },
     {
       "id": "DMlKgfOOQkv",
       "caption": "Minecraft Creeper Cake",
