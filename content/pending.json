@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLXPKInOZqY",
-      "image": "images/pending/DLXPKInOZqY.jpg",
-      "caption": "Forty Bow Cake",
-      "alt": "Cream ruffled cake with Forty on top and a big black bow",
-      "category": "cakes",
-      "posted_on": "2025-06-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLXPKInOZqY/"
-        }
-      ]
-    },
-    {
       "id": "DLVU0NnOpjM",
       "image": "images/pending/DLVU0NnOpjM.jpg",
       "caption": "Choo Choo Train 2nd Birthday Cake",
@@ -887,6 +872,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLXPKInOZqY",
+      "caption": "Forty Bow Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:06:16.892Z"
+    },
     {
       "id": "DLXzY_tunwm",
       "caption": "Sprunki 5th Birthday Cake",
