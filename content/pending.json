@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMqSN5Gu3Ty",
-      "image": "images/pending/DMqSN5Gu3Ty.jpg",
-      "caption": "Pastel Stripe Birthday Cake",
-      "alt": "Pastel striped cake with silver spheres and pink lettering",
-      "category": "cakes",
-      "posted_on": "2025-07-28",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMqSN5Gu3Ty/"
-        }
-      ]
-    },
-    {
       "id": "DMllj0Ou8xk",
       "image": "images/pending/DMllj0Ou8xk.jpg",
       "caption": "Basketball Birthday Cake",
@@ -1097,6 +1082,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMqSN5Gu3Ty",
+      "caption": "Pastel Stripe Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:02:34.743Z"
+    },
     {
       "id": "DMxXDwxOZNt",
       "caption": "Baby Shower Cake",
