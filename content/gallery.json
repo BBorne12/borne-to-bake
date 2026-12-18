@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/tiramisu-birthday-cake.jpg",
+    "caption": "Tiramisu Birthday Cake",
+    "alt": "Cream cake dusted with cocoa with a gold Happy Birthday topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/pink-butterfly-birthday-cake.jpg",
     "caption": "Pink Butterfly Birthday Cake",
     "alt": "White cake with pink geometric designs, pink rosettes and butterflies",

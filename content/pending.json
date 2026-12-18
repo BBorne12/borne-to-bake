@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DGq0f75vmej",
-      "image": "images/pending/DGq0f75vmej.jpg",
-      "caption": "Tiramisu Birthday Cake",
-      "alt": "Cream cake dusted with cocoa with a gold Happy Birthday topper",
-      "category": "cakes",
-      "posted_on": "2025-03-01",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DGq0f75vmej/"
-        }
-      ]
-    },
-    {
       "id": "DGq0NFMP_45",
       "image": "images/pending/DGq0NFMP_45.jpg",
       "caption": "Stitch 9th Birthday Cake",
@@ -362,6 +347,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DGq0f75vmej",
+      "caption": "Tiramisu Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:16:58.538Z"
+    },
     {
       "id": "DGteQujPhbf",
       "caption": "Pink Butterfly Birthday Cake",
@@ -955,12 +946,6 @@
       "caption": "Cake Sampler Box",
       "decision": "approved",
       "date": "2026-12-18T19:50:02.181Z"
-    },
-    {
-      "id": "DXw-Q1rgCiL",
-      "caption": "Pastel Ombre Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:49:36.707Z"
     }
   ]
 }
