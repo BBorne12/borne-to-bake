@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DbLYv7bh2IK",
-      "image": "images/pending/DbLYv7bh2IK.jpg",
-      "caption": "Rainbow Lollipop 7th Birthday Cake",
-      "alt": "White cake with rainbow sprinkles at the base, candy pieces and a giant swirl lollipop with a red 7 topper",
-      "category": "cakes",
-      "posted_on": "2026-07-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DbLYv7bh2IK/"
-        }
-      ]
-    },
-    {
       "id": "Da-ngCsJBgj",
       "image": "images/pending/Da-ngCsJBgj.jpg",
       "caption": "Minnie Mouse 2nd Birthday Cake",
@@ -2132,6 +2117,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DbLYv7bh2IK",
+      "caption": "Rainbow Lollipop 7th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:43:26.471Z"
+    },
     {
       "id": "DcTisCzMFMB",
       "caption": "Giant Letter/Number Cupcakes",
