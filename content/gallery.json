@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/lindt-chocolate-birthday-cake.jpg",
+    "caption": "Lindt Chocolate Birthday Cake",
+    "alt": "Chocolate buttercream cake topped with wrapped chocolate truffles and a Happy Birthday topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/leopard-forty-cake.jpg",
     "caption": "Leopard Forty Cake",
     "alt": "Pink cake with a leopard print panel, gold beads and a Forty topper",

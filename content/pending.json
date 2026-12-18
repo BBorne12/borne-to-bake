@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLuqswOsFXr",
-      "image": "images/pending/DLuqswOsFXr.jpg",
-      "caption": "Lindt Chocolate Birthday Cake",
-      "alt": "Chocolate buttercream cake topped with wrapped chocolate truffles and a Happy Birthday topper",
-      "category": "cakes",
-      "posted_on": "2025-07-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLuqswOsFXr/"
-        }
-      ]
-    },
-    {
       "id": "DLim8kaO8Df",
       "image": "images/pending/DLim8kaO8Df.jpg",
       "caption": "Under the Sea Two-Tier Cake",
@@ -992,6 +977,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLuqswOsFXr",
+      "caption": "Lindt Chocolate Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:04:12.079Z"
+    },
     {
       "id": "DLxItHPM9NX",
       "caption": "Leopard Forty Cake",
