@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKSBFNaOp9A",
-      "image": "images/pending/DKSBFNaOp9A.jpg",
-      "caption": "Hydrangea Wedding Cake",
-      "alt": "Three-tier white textured wedding cake with blue hydrangeas and baby's breath",
-      "category": "cakes",
-      "posted_on": "2025-05-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKSBFNaOp9A/"
-        }
-      ]
-    },
-    {
       "id": "DKNdg51Opyr",
       "image": "images/pending/DKNdg51Opyr.jpg",
       "caption": "Sonic Birthday Cake",
@@ -723,6 +708,12 @@
   ],
   "history": [
     {
+      "id": "DKSBFNaOp9A",
+      "caption": "Hydrangea Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:10:27.653Z"
+    },
+    {
       "id": "DKU-H3POv8B",
       "caption": "Construction Dirt Cakes",
       "decision": "approved",
@@ -1315,12 +1306,6 @@
       "caption": "Very Hungry Caterpillar Smash Cake",
       "decision": "approved",
       "date": "2026-12-18T19:38:33.173Z"
-    },
-    {
-      "id": "DdtvZfcB0X6",
-      "caption": "Mickey Mouse 45th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:38:19.839Z"
     }
   ]
 }
