@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYh4O2vtQ61",
-      "image": "images/pending/DYh4O2vtQ61.jpg",
-      "caption": "Red Spider Birthday Cake",
-      "alt": "Red cake with black spiders and webs, a blue base and a Spider-Man figure topper",
-      "category": "cakes",
-      "posted_on": "2026-05-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYh4O2vtQ61/"
-        }
-      ]
-    },
-    {
       "id": "DYh3yIbp0yV",
       "image": "images/pending/DYh3yIbp0yV.jpg",
       "caption": "Tropical Stitch Birthday Cake",
@@ -1967,6 +1952,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYh4O2vtQ61",
+      "caption": "Spider-Man Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:48:23.172Z"
+    },
     {
       "id": "DYh4o_yBF2p",
       "caption": "Spider-Man Birthday Cake",
