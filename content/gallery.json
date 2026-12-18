@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/beach-birthday-cake.jpg",
+    "caption": "Beach Birthday Cake",
+    "alt": "Blue wave cake with a sandy top, beach chairs, an umbrella and shells",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/red-and-gold-50th-birthday-cake.jpg",
     "caption": "Red and Gold 50th Birthday Cake",
     "alt": "Two-tier red and cream quilted cake with gold details, a white flower, a 50 medallion and a crown",

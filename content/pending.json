@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQNG5yeEtp-",
-      "image": "images/pending/DQNG5yeEtp-.jpg",
-      "caption": "Beach Birthday Cake",
-      "alt": "Blue wave cake with a sandy top, beach chairs, an umbrella and shells",
-      "category": "cakes",
-      "posted_on": "2025-10-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQNG5yeEtp-/"
-        }
-      ]
-    },
-    {
       "id": "DQJw2i8jqhS",
       "image": "images/pending/DQJw2i8jqhS.jpg",
       "caption": "Rustic Wedding Cake",
@@ -1307,6 +1292,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQNG5yeEtp-",
+      "caption": "Beach Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:37:21.773Z"
+    },
     {
       "id": "DQXYN74EvZH",
       "caption": "Red and Gold 50th Birthday Cake",
