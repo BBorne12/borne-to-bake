@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DELUvhhvhb1",
-      "image": "images/pending/DELUvhhvhb1.jpg",
-      "caption": "Astronaut Space Cake",
-      "alt": "Black galaxy cake with astronaut figures, planets and a gold topper",
-      "category": "cakes",
-      "posted_on": "2024-12-29",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DELUvhhvhb1/"
-        }
-      ]
-    },
-    {
       "id": "DEC0CKcucsA",
       "image": "images/pending/DEC0CKcucsA.jpg",
       "caption": "Oatmeal Cream Pie Cake",
@@ -137,6 +122,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DELUvhhvhb1",
+      "caption": "Astronaut Space Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:20:50.387Z"
+    },
     {
       "id": "DEU6tsaOUm-",
       "caption": "Purple Vintage Heart Cake",
@@ -730,12 +721,6 @@
       "caption": "Lavender Heart Cake",
       "decision": "approved",
       "date": "2026-12-18T20:14:37.861Z"
-    },
-    {
-      "id": "DVGgiVsjqQP",
-      "caption": "Butterfly Rosette Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:13:44.414Z"
     }
   ]
 }

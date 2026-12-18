@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/astronaut-space-cake.jpg",
+    "caption": "Astronaut Space Cake",
+    "alt": "Black galaxy cake with astronaut figures, planets and a gold topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/purple-vintage-heart-cake.jpg",
     "caption": "Purple Vintage Heart Cake",
     "alt": "Two-tier lavender heart cake with ruffled piping and pearls",
