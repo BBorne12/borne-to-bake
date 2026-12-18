@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/lavender-heart-cake.jpg",
+    "caption": "Lavender Heart Cake",
+    "alt": "Lavender heart-shaped cake with ruffled piping, pearls and an edible photo",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/butterfly-rosette-birthday-cake.jpg",
     "caption": "Butterfly Rosette Birthday Cake",
     "alt": "Cream rosette cake with pink and purple butterflies and a gold Happy Birthday topper",

@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DVBZKx4jFxz",
-      "image": "images/pending/DVBZKx4jFxz.jpg",
-      "caption": "Lavender Photo Heart Cake",
-      "alt": "Lavender heart-shaped cake with ruffled piping, pearls and an edible photo",
-      "category": "cakes",
-      "posted_on": "2026-02-21",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVBZKx4jFxz/"
-        }
-      ]
-    },
-    {
       "id": "DULUSQYjnz1",
       "image": "images/pending/DULUSQYjnz1.jpg",
       "caption": "Neon Drip 7th Birthday Cake",
@@ -1622,6 +1607,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DVBZKx4jFxz",
+      "caption": "Lavender Heart Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:14:37.861Z"
+    },
     {
       "id": "DVGgiVsjqQP",
       "caption": "Butterfly Rosette Birthday Cake",
