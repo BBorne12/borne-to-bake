@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQC4JRpEgeC",
-      "image": "images/pending/DQC4JRpEgeC.jpg",
-      "caption": "Pink Birthday Sugar Cookies",
-      "alt": "Round sugar cookies with pink sprinkles and Happy Birthday piped in pink",
-      "category": "cookies",
-      "posted_on": "2025-10-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQC4JRpEgeC/"
-        }
-      ]
-    },
-    {
       "id": "DPwofY4EQdI",
       "image": "images/pending/DPwofY4EQdI.jpg",
       "caption": "Two-Tier Photo Birthday Cake",
@@ -1262,6 +1247,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQC4JRpEgeC",
+      "caption": "Pink Birthday Sugar Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T20:49:25.573Z"
+    },
     {
       "id": "DQFMHHTEb_S",
       "caption": "Cookie Monster Smash Cake",

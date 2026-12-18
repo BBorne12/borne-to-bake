@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pink-birthday-sugar-cookies.jpg",
+    "caption": "Pink Birthday Sugar Cookies",
+    "alt": "Round sugar cookies with pink sprinkles and Happy Birthday piped in pink",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/cookie-monster-smash-cake.jpg",
     "caption": "Cookie Monster Smash Cake",
     "alt": "Shaggy blue Cookie Monster cake with googly eyes, a red 1 and chocolate chip cookies",
