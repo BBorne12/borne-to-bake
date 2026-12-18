@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DDz8cFlPsCg",
-      "image": "images/pending/DDz8cFlPsCg.jpg",
-      "caption": "Blue Rosette Birthday Cake",
-      "alt": "Light blue cake with blue rosettes and a black Happy Birthday topper",
-      "category": "cakes",
-      "posted_on": "2024-12-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DDz8cFlPsCg/"
-        }
-      ]
-    },
-    {
       "id": "DDz8Hj4PAAo",
       "image": "images/pending/DDz8Hj4PAAo.jpg",
       "caption": "Designer Calendar Cake",
@@ -62,6 +47,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DDz8cFlPsCg",
+      "caption": "Blue Classic Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:21:56.115Z"
+    },
     {
       "id": "DD5Lzq4vNyN",
       "caption": "Merry Christmas Picture Cookies",
@@ -655,12 +646,6 @@
       "caption": "Pink Pearl 80th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:29:22.960Z"
-    },
-    {
-      "id": "DSxmszplSha",
-      "caption": "Chocolate Lover's Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:29:08.946Z"
     }
   ]
 }

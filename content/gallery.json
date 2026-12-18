@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/blue-classic-birthday-cake.jpg",
+    "caption": "Blue Classic Birthday Cake",
+    "alt": "Light blue cake with blue rosettes and a black Happy Birthday topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/merry-christmas-picture-cookies.jpg",
     "caption": "Merry Christmas Picture Cookies",
     "alt": "Round sugar cookies with Christmas pictures and red and green sprinkles",
