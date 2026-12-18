@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYh4o_yBF2p",
-      "image": "images/pending/DYh4o_yBF2p.jpg",
-      "caption": "Spider-Man Birthday Cake",
-      "alt": "White cake with a Spider-Man face, spider webs, city buildings and a Spider-Man figure on top",
-      "category": "cakes",
-      "posted_on": "2026-05-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYh4o_yBF2p/"
-        }
-      ]
-    },
-    {
       "id": "DYh4O2vtQ61",
       "image": "images/pending/DYh4O2vtQ61.jpg",
       "caption": "Red Spider Birthday Cake",
@@ -1982,6 +1967,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYh4o_yBF2p",
+      "caption": "Spider-Man Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:48:04.036Z"
+    },
     {
       "id": "DZDCuMZR3tf",
       "caption": "Reds Baseball Birthday Cake",

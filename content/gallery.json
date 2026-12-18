@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/spider-man-birthday-cake.jpg",
+    "caption": "Spider-Man Birthday Cake",
+    "alt": "White cake with a Spider-Man face, spider webs, city buildings and a Spider-Man figure on top",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/reds-baseball-birthday-cake.jpg",
     "caption": "Reds Baseball Birthday Cake",
     "alt": "White cake with a Cincinnati Reds logo, baseballs, a mitt and a red number 5 topper",
