@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DM1cZEGsn4L",
-      "image": "images/pending/DM1cZEGsn4L.jpg",
-      "caption": "Wrigley Field Birthday Cake",
-      "alt": "Cubs themed cake with a Wrigley Field sign, baseballs and team logos",
-      "category": "cakes",
-      "posted_on": "2025-08-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DM1cZEGsn4L/"
-        }
-      ]
-    },
-    {
       "id": "DMxXDwxOZNt",
       "image": "images/pending/DMxXDwxOZNt.jpg",
       "caption": "Baby Feet Shower Cake",
@@ -1127,6 +1112,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DM1cZEGsn4L",
+      "caption": "Wrigley Field \"Money Pull\" Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:02:00.290Z"
+    },
     {
       "id": "DNEI-YuPpUT",
       "caption": "Citrus Wedding Cake",
