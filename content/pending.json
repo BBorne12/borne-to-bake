@@ -29,24 +29,15 @@
           "url": "https://www.instagram.com/p/DOOvJGjkeHN/"
         }
       ]
-    },
-    {
-      "id": "DDz8Hj4PAAo",
-      "image": "images/pending/DDz8Hj4PAAo.jpg",
-      "caption": "Designer Calendar Cake",
-      "alt": "Cream cake with a black calendar number design and designer lettering",
-      "category": "cakes",
-      "posted_on": "2024-12-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DDz8Hj4PAAo/"
-        }
-      ]
     }
   ],
   "history": [
+    {
+      "id": "DDz8Hj4PAAo",
+      "caption": "Designer Calendar Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:22:08.768Z"
+    },
     {
       "id": "DDz8cFlPsCg",
       "caption": "Blue Classic Birthday Cake",
@@ -640,12 +631,6 @@
       "caption": "Cow Print 2nd Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:29:35.781Z"
-    },
-    {
-      "id": "DSxflsplbJO",
-      "caption": "Pink Pearl 80th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:29:22.960Z"
     }
   ]
 }
