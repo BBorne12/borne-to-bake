@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFp0PkBumi5",
-      "image": "images/pending/DFp0PkBumi5.jpg",
-      "caption": "Cherry Heart Cake",
-      "alt": "Pink vintage heart cake with ruffled piping and cherries",
-      "category": "cakes",
-      "posted_on": "2025-02-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFp0PkBumi5/"
-        }
-      ]
-    },
-    {
       "id": "DFpz8Z4uO4T",
       "image": "images/pending/DFpz8Z4uO4T.jpg",
       "caption": "Cars 4th Birthday Cake",
@@ -287,6 +272,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFp0PkBumi5",
+      "caption": "Cherry Heart Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:17:45.366Z"
+    },
     {
       "id": "DGgDJj8Ob_K",
       "caption": "Macaron 13th Birthday Cake",
@@ -880,12 +871,6 @@
       "caption": "Motorcycle Dad Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:11:11.771Z"
-    },
-    {
-      "id": "DWwU4iTlbA1",
-      "caption": "Zootopia 7th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:10:56.700Z"
     }
   ]
 }

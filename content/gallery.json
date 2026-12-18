@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/cherry-heart-cake.jpg",
+    "caption": "Cherry Heart Cake",
+    "alt": "Pink vintage heart cake with ruffled piping and cherries",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/macaron-13th-birthday-cake.jpg",
     "caption": "Macaron 13th Birthday Cake",
     "alt": "White cake with pink rosettes, macarons, pearls and a gold 13",
