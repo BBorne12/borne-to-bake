@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DJFKx02PSg3",
-      "image": "images/pending/DJFKx02PSg3.jpg",
-      "caption": "Lemon Crumb Cake",
-      "alt": "Cream cake with lemon curd on top and crumb borders",
-      "category": "cakes",
-      "posted_on": "2025-04-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DJFKx02PSg3/"
-        }
-      ]
-    },
-    {
       "id": "DI9EtFYulm6",
       "image": "images/pending/DI9EtFYulm6.jpg",
       "caption": "Chocolate Cream Pie",
@@ -617,6 +602,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DJFKx02PSg3",
+      "caption": "Banana Cream Pie Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:12:43.288Z"
+    },
     {
       "id": "DJR_XGGOzHW",
       "caption": "Minnie Mouse Drip Cake",
@@ -1210,12 +1201,6 @@
       "caption": "Starry Sky Photo Cake",
       "decision": "approved",
       "date": "2026-12-18T19:45:18.818Z"
-    },
-    {
-      "id": "Da-ngCsJBgj",
-      "caption": "Minnie Mouse 2nd Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:43:40.395Z"
     }
   ]
 }

@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/banana-cream-pie-cake-2.jpg",
+    "caption": "Banana Cream Pie Cake",
+    "alt": "Cream cake with lemon curd on top and crumb borders",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/minnie-mouse-drip-cake.jpg",
     "caption": "Minnie Mouse Drip Cake",
     "alt": "Pink drip cake with gold sprinkles, mouse ears and a pink polka dot bow",
