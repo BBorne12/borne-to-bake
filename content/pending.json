@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DZsygifuUVj",
-      "image": "images/pending/DZsygifuUVj.jpg",
-      "caption": "Gold and Cream 21st Birthday Cake",
-      "alt": "Cream buttercream cake with red script reading Happy 21st and gold and white spheres",
-      "category": "cakes",
-      "posted_on": "2026-06-17",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DZsygifuUVj/"
-        }
-      ]
-    },
-    {
       "id": "DZlJd5vzKpc",
       "image": "images/pending/DZlJd5vzKpc.jpg",
       "caption": "Pink 21st Birthday Cake",
@@ -2072,6 +2057,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DZsygifuUVj",
+      "caption": "Gold and Cream 21st Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:45:43.082Z"
+    },
     {
       "id": "DaNtTikhZBT",
       "caption": "Wrestling Ring Cake",
