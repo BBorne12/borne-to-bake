@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/macaron-60th-birthday-cake.jpg",
+    "caption": "Macaron 60th Birthday Cake",
+    "alt": "White cake with a grass-green base, gold lettering, a gold 60 and a topping of macarons and gold spheres",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/number-six-barbie-cupcake-cake.jpg",
     "caption": "Number Six Barbie Cupcake Cake",
     "alt": "Pink frosted cupcakes arranged in the shape of the number 6 with sparkly toppers",

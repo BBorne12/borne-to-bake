@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DeF3Sd2uUcs",
-      "image": "images/pending/DeF3Sd2uUcs.jpg",
-      "caption": "Macaron 60th Birthday Cake",
-      "alt": "White cake with a grass-green base, gold lettering, a gold 60 and a topping of macarons and gold spheres",
-      "category": "cakes",
-      "posted_on": "2026-10-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DeF3Sd2uUcs/"
-        }
-      ]
-    },
-    {
       "id": "DdtvZfcB0X6",
       "image": "images/pending/DdtvZfcB0X6.jpg",
       "caption": "Mickey Mouse 45th Birthday Cake",
@@ -2237,6 +2222,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DeF3Sd2uUcs",
+      "caption": "Macaron 60th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:37:59.911Z"
+    },
     {
       "id": "DerlUGptN1m",
       "caption": "Number Six Barbie Cupcake Cake",
