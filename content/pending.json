@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKugw-zMNlk",
-      "image": "images/pending/DKugw-zMNlk.jpg",
-      "caption": "Strawberry Graduation Cake",
-      "alt": "Pink ruffled cake with strawberries and cartoon graduation images",
-      "category": "cakes",
-      "posted_on": "2025-06-10",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKugw-zMNlk/"
-        }
-      ]
-    },
-    {
       "id": "DKr0oaLs8Z1",
       "image": "images/pending/DKr0oaLs8Z1.jpg",
       "caption": "Racing Flag Pecan Cake",
@@ -798,6 +783,12 @@
   ],
   "history": [
     {
+      "id": "DKugw-zMNlk",
+      "caption": "Strawberry Graduation Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:08:50.828Z"
+    },
+    {
       "id": "DKurG4iOkZd",
       "caption": "Dog Lover's Graduation Cake",
       "decision": "approved",
@@ -1390,12 +1381,6 @@
       "caption": "Decorate-Your-Own Cookie Kit",
       "decision": "approved",
       "date": "2026-12-18T19:36:26.652Z"
-    },
-    {
-      "id": "Dg0hjMQBDqc",
-      "caption": "IU 40th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-12T12:51:11.399Z"
     }
   ]
 }
