@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKr0oaLs8Z1",
-      "image": "images/pending/DKr0oaLs8Z1.jpg",
-      "caption": "Racing Flag Pecan Cake",
-      "alt": "White cake with pecans, Happy Birthday and checkered racing flags",
-      "category": "cakes",
-      "posted_on": "2025-06-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKr0oaLs8Z1/"
-        }
-      ]
-    },
-    {
       "id": "DKfTCHoOEsG",
       "image": "images/pending/DKfTCHoOEsG.jpg",
       "caption": "Pastel 80th Birthday Cake",
@@ -783,6 +768,12 @@
   ],
   "history": [
     {
+      "id": "DKr0oaLs8Z1",
+      "caption": "Racing Flag Carrot Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:09:41.982Z"
+    },
+    {
       "id": "DKugw-zMNlk",
       "caption": "Strawberry Graduation Cake",
       "decision": "approved",
@@ -1375,12 +1366,6 @@
       "caption": "Barbie Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T19:37:11.841Z"
-    },
-    {
-      "id": "DgaGGwqBzOc",
-      "caption": "Decorate-Your-Own Cookie Kit",
-      "decision": "approved",
-      "date": "2026-12-18T19:36:26.652Z"
     }
   ]
 }
