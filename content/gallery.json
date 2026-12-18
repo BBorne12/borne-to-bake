@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/birthday-queen-crown-cake.jpg",
+    "caption": "Birthday Queen Crown Cake",
+    "alt": "Pink cake with gold sprinkles, a Birthday Queen sign and a jeweled crown on top",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/gold-macaron-birthday-cake.jpg",
     "caption": "Gold Macaron Birthday Cake",
     "alt": "White cake with gold flakes, gold palm leaf toppers, macarons and gold spheres",
