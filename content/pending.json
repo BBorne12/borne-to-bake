@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DVqx3r3jC01",
-      "image": "images/pending/DVqx3r3jC01.jpg",
-      "caption": "Party Girl 50th Birthday Cake",
-      "alt": "Pink drip cake with a sprinkle spill, a doll topper and a gold 50",
-      "category": "cakes",
-      "posted_on": "2026-03-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVqx3r3jC01/"
-        }
-      ]
-    },
-    {
       "id": "DVqxVtQlTon",
       "image": "images/pending/DVqxVtQlTon.jpg",
       "caption": "Dinosaur 1st Birthday Cake",
@@ -1682,6 +1667,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DVqx3r3jC01",
+      "caption": "Party Girl 50th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:12:58.233Z"
+    },
     {
       "id": "DVrAkN9jXno",
       "caption": "Custom Logo Cookies",
