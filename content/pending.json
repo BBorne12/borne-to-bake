@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DPOpvXTjifg",
-      "image": "images/pending/DPOpvXTjifg.jpg",
-      "caption": "Teal Butterfly Cake",
-      "alt": "White cake with teal and gold spheres, teal butterflies and gold wire butterflies",
-      "category": "cakes",
-      "posted_on": "2025-09-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DPOpvXTjifg/"
-        }
-      ]
-    },
-    {
       "id": "DOqk9XCDlPb",
       "image": "images/pending/DOqk9XCDlPb.jpg",
       "caption": "Pink Bow Birthday Cake",
@@ -1202,6 +1187,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DPOpvXTjifg",
+      "caption": "Teal Butterfly Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:52:15.943Z"
+    },
     {
       "id": "DPeNiv4DqyV",
       "caption": "Pink Drip Birthday Cake",

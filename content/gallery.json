@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/teal-butterfly-cake.jpg",
+    "caption": "Teal Butterfly Cake",
+    "alt": "White cake with teal and gold spheres, teal butterflies and gold wire butterflies",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/pink-drip-birthday-cake.jpg",
     "caption": "Pink Drip Birthday Cake",
     "alt": "Pink drip cake topped with gold chocolate spheres",
