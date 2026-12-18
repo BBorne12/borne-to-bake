@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMgqsrwsk93",
-      "image": "images/pending/DMgqsrwsk93.jpg",
-      "caption": "Pink Ombre Crown Cake",
-      "alt": "Rosette cake shading from white to pink with a gold crown on top",
-      "category": "cakes",
-      "posted_on": "2025-07-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMgqsrwsk93/"
-        }
-      ]
-    },
-    {
       "id": "DMfsra7sjF3",
       "image": "images/pending/DMfsra7sjF3.jpg",
       "caption": "Vintage Yellow Bow Cake",
@@ -1037,6 +1022,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMgqsrwsk93",
+      "caption": "Pink Ombre Crown Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:03:30.826Z"
+    },
     {
       "id": "DMi8UK9uOzm",
       "caption": "Ladybug 1st Birthday Cake",
