@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DKNdg51Opyr",
-      "image": "images/pending/DKNdg51Opyr.jpg",
-      "caption": "Sonic Birthday Cake",
-      "alt": "Blue and green cake with Sonic the Hedgehog, gold rings and a red 5",
-      "category": "cakes",
-      "posted_on": "2025-05-28",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DKNdg51Opyr/"
-        }
-      ]
-    },
-    {
       "id": "DJ-WaZEM47O",
       "image": "images/pending/DJ-WaZEM47O.jpg",
       "caption": "Dance Team Congratulations Cake",
@@ -708,6 +693,12 @@
   ],
   "history": [
     {
+      "id": "DKNdg51Opyr",
+      "caption": "Sonic Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:10:43.377Z"
+    },
+    {
       "id": "DKSBFNaOp9A",
       "caption": "Hydrangea Wedding Cake",
       "decision": "approved",
@@ -1300,12 +1291,6 @@
       "caption": "Golf Ball Cake",
       "decision": "approved",
       "date": "2026-12-18T19:38:45.550Z"
-    },
-    {
-      "id": "DdpH7E6le1r",
-      "caption": "Very Hungry Caterpillar Smash Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:38:33.173Z"
     }
   ]
 }

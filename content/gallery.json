@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/sonic-birthday-cake.jpg",
+    "caption": "Sonic Birthday Cake",
+    "alt": "Blue and green cake with Sonic the Hedgehog, gold rings and a red 5",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/hydrangea-wedding-cake.jpg",
     "caption": "Hydrangea Wedding Cake",
     "alt": "Three-tier white textured wedding cake with blue hydrangeas and baby's breath",
