@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DH8zQzzuez-",
-      "image": "images/pending/DH8zQzzuez-.jpg",
-      "caption": "Pineapple Flower Butterfly Cake",
-      "alt": "Gray rosette cake with dried pineapple flowers and gold butterflies",
-      "category": "cakes",
-      "posted_on": "2025-04-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DH8zQzzuez-/"
-        }
-      ]
-    },
-    {
       "id": "DHRvRF3uhbH",
       "image": "images/pending/DHRvRF3uhbH.jpg",
       "caption": "Green Rose Birthday Cake",
@@ -482,6 +467,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DH8zQzzuez-",
+      "caption": "Pineapple Flower Butterfly Hummingbird Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:14:40.366Z"
+    },
     {
       "id": "DH8zm_SOsD7",
       "caption": "Snow White 7th Birthday Cake",
@@ -1075,12 +1066,6 @@
       "caption": "Spider-Man Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:48:23.172Z"
-    },
-    {
-      "id": "DYh4o_yBF2p",
-      "caption": "Spider-Man Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:48:04.036Z"
     }
   ]
 }
