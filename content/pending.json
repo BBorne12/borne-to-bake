@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQXYN74EvZH",
-      "image": "images/pending/DQXYN74EvZH.jpg",
-      "caption": "Red and Gold 50th Birthday Cake",
-      "alt": "Two-tier red and cream quilted cake with gold details, a white flower, a 50 medallion and a crown",
-      "category": "cakes",
-      "posted_on": "2025-10-28",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQXYN74EvZH/"
-        }
-      ]
-    },
-    {
       "id": "DQNG5yeEtp-",
       "image": "images/pending/DQNG5yeEtp-.jpg",
       "caption": "Beach Birthday Cake",
@@ -1322,6 +1307,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQXYN74EvZH",
+      "caption": "Red and Gold 50th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:37:11.682Z"
+    },
     {
       "id": "DQzbDlIkXFW",
       "caption": "Pink Vintage Mini Cake",
