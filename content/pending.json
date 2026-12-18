@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DLdHjAzOy2_",
-      "image": "images/pending/DLdHjAzOy2_.jpg",
-      "caption": "Under the Sea Cupcakes",
-      "alt": "White frosted cupcakes with blue sprinkles and seashell and sea creature toppers",
-      "category": "cupcakes",
-      "posted_on": "2025-06-28",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DLdHjAzOy2_/"
-        }
-      ]
-    },
-    {
       "id": "DLabXYnO76F",
       "image": "images/pending/DLabXYnO76F.jpg",
       "caption": "Daisy Birthday Cake",
@@ -932,6 +917,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DLdHjAzOy2_",
+      "caption": "Under the Sea Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T21:05:08.681Z"
+    },
     {
       "id": "DLdIHZ9ubEq",
       "caption": "Frozen Snowflake Cake",

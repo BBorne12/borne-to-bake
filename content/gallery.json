@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/under-the-sea-cupcakes.jpg",
+    "caption": "Under the Sea Cupcakes",
+    "alt": "White frosted cupcakes with blue sprinkles and seashell and sea creature toppers",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/frozen-snowflake-cake.jpg",
     "caption": "Frozen Snowflake Cake",
     "alt": "White and blue drip cake with snowflakes, rosettes and an ice princess figure",
