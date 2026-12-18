@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/mickey-mouse-45th-birthday-cake.jpg",
+    "caption": "Mickey Mouse 45th Birthday Cake",
+    "alt": "White cake with red, yellow and black polka dots, a Mickey Mouse face with 45 and a black Mickey ears topper",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/macaron-60th-birthday-cake.jpg",
     "caption": "Macaron 60th Birthday Cake",
     "alt": "White cake with a grass-green base, gold lettering, a gold 60 and a topping of macarons and gold spheres",
