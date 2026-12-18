@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DWtoBN5mX3x",
-      "image": "images/pending/DWtoBN5mX3x.jpg",
-      "caption": "Motorcycle Dad Birthday Cake",
-      "alt": "White cake with gold flakes and a black motorcycle topper reading Happy Birthday Dad",
-      "category": "cakes",
-      "posted_on": "2026-04-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DWtoBN5mX3x/"
-        }
-      ]
-    },
-    {
       "id": "DWbabrtFxy3",
       "image": "images/pending/DWbabrtFxy3.jpg",
       "caption": "Banana Pudding Cake",
@@ -1772,6 +1757,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DWtoBN5mX3x",
+      "caption": "Motorcycle Dad Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:11:11.771Z"
+    },
     {
       "id": "DWwU4iTlbA1",
       "caption": "Zootopia 7th Birthday Cake",
