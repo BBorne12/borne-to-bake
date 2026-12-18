@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFldib6vpKV",
-      "image": "images/pending/DFldib6vpKV.jpg",
-      "caption": "Retirement Clock Cake",
-      "alt": "White cake with a blue drip and a clock face reading Who Cares I'm Retired",
-      "category": "cakes",
-      "posted_on": "2025-02-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFldib6vpKV/"
-        }
-      ]
-    },
-    {
       "id": "DFlSo-7vFtr",
       "image": "images/pending/DFlSo-7vFtr.jpg",
       "caption": "Classic Happy Birthday Cake",
@@ -257,6 +242,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFldib6vpKV",
+      "caption": "Retirement Clock Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:18:06.005Z"
+    },
     {
       "id": "DFpz8Z4uO4T",
       "caption": "Cars 4th Birthday Cake",
@@ -850,12 +841,6 @@
       "caption": "Gold Macaron Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:11:59.460Z"
-    },
-    {
-      "id": "DWbabrtFxy3",
-      "caption": "Banana Cream Pie Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:11:43.892Z"
     }
   ]
 }
