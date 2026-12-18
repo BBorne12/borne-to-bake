@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DH8zm_SOsD7",
-      "image": "images/pending/DH8zm_SOsD7.jpg",
-      "caption": "Snow White 7th Birthday Cake",
-      "alt": "Yellow rosette cake with a Snow White topper and a gold 7",
-      "category": "cakes",
-      "posted_on": "2025-04-02",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DH8zm_SOsD7/"
-        }
-      ]
-    },
-    {
       "id": "DH8zQzzuez-",
       "image": "images/pending/DH8zQzzuez-.jpg",
       "caption": "Pineapple Flower Butterfly Cake",
@@ -497,6 +482,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DH8zm_SOsD7",
+      "caption": "Snow White 7th Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:14:17.200Z"
+    },
     {
       "id": "DICb5czvu3C",
       "caption": "Basketball Cake",
@@ -1090,12 +1081,6 @@
       "caption": "Spider-Man Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:48:04.036Z"
-    },
-    {
-      "id": "DZDCuMZR3tf",
-      "caption": "Reds Baseball Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:47:54.756Z"
     }
   ]
 }
