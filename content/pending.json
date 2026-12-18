@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQ1vtiwkUAQ",
-      "image": "images/pending/DQ1vtiwkUAQ.jpg",
-      "caption": "Teddy Bear Cupcakes",
-      "alt": "White frosted cupcakes with blue sprinkles and teddy bear and balloon toppers",
-      "category": "cupcakes",
-      "posted_on": "2025-11-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQ1vtiwkUAQ/"
-        }
-      ]
-    },
-    {
       "id": "DQ1m8ytEeGX",
       "image": "images/pending/DQ1m8ytEeGX.jpg",
       "caption": "Halloween Sugar Cookies",
@@ -1367,6 +1352,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQ1vtiwkUAQ",
+      "caption": "Teddy Bear Baby Shower Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T20:36:37.666Z"
+    },
     {
       "id": "DQ2OrxqklCY",
       "caption": "Champagne Bottle Birthday Cake",
