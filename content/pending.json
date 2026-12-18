@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DerldJsuxU9",
-      "image": "images/pending/DerldJsuxU9.jpg",
-      "caption": "Pink Glam Cupcakes",
-      "alt": "Cupcakes with swirled pink frosting, pink sprinkles and pink fashion-themed toppers",
-      "category": "cupcakes",
-      "posted_on": "2026-10-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DerldJsuxU9/"
-        }
-      ]
-    },
-    {
       "id": "DerlUGptN1m",
       "image": "images/pending/DerlUGptN1m.jpg",
       "caption": "Number Six Pink Cupcake Cake",
@@ -2267,6 +2252,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DerldJsuxU9",
+      "caption": "Barbie Cupcakes",
+      "decision": "approved",
+      "date": "2026-12-18T19:37:11.841Z"
+    },
     {
       "id": "DgaGGwqBzOc",
       "caption": "Decorate-Your-Own Cookie Kit",

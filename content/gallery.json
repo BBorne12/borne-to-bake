@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/barbie-cupcakes.jpg",
+    "caption": "Barbie Cupcakes",
+    "alt": "Cupcakes with swirled pink frosting, pink sprinkles and pink fashion-themed toppers",
+    "category": "cupcakes"
+  },
+  {
     "image": "images/gallery/decorate-your-own-cookie-kit.jpg",
     "caption": "Decorate-Your-Own Cookie Kit",
     "alt": "Plain sugar cookies in holiday shapes in a box with cups of sprinkles for decorating at home",
