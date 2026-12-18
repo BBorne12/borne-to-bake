@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DMxXDwxOZNt",
-      "image": "images/pending/DMxXDwxOZNt.jpg",
-      "caption": "Baby Feet Shower Cake",
-      "alt": "White cake with pink baby footprints, gold butterflies and a baby carriage topper",
-      "category": "cakes",
-      "posted_on": "2025-07-31",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DMxXDwxOZNt/"
-        }
-      ]
-    },
-    {
       "id": "DMqSN5Gu3Ty",
       "image": "images/pending/DMqSN5Gu3Ty.jpg",
       "caption": "Pastel Stripe Birthday Cake",
@@ -1112,6 +1097,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DMxXDwxOZNt",
+      "caption": "Baby Shower Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:02:24.963Z"
+    },
     {
       "id": "DM1cZEGsn4L",
       "caption": "Wrigley Field \"Money Pull\" Birthday Cake",
