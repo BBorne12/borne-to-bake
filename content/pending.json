@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQ7AL9OEcir",
-      "image": "images/pending/DQ7AL9OEcir.jpg",
-      "caption": "Busch Light Cake",
-      "alt": "Blue beer can themed cake with a can on top and white buttercream piping",
-      "category": "cakes",
-      "posted_on": "2025-11-11",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQ7AL9OEcir/"
-        }
-      ]
-    },
-    {
       "id": "DQ2OrxqklCY",
       "image": "images/pending/DQ2OrxqklCY.jpg",
       "caption": "Champagne Bottle Birthday Cake",
@@ -1397,6 +1382,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQ7AL9OEcir",
+      "caption": "Busch Light Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:36:05.628Z"
+    },
     {
       "id": "DRz8cW0kWAf",
       "caption": "Pink Heart Cake",

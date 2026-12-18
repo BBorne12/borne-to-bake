@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/busch-light-cake.jpg",
+    "caption": "Busch Light Cake",
+    "alt": "Blue beer can themed cake with a can on top and white buttercream piping",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/pink-heart-cake.jpg",
     "caption": "Pink Heart Cake",
     "alt": "Pink heart-shaped cake with ruffled piping and an edible photo",
