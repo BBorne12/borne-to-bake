@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/halloween-sugar-cookies.jpg",
+    "caption": "Halloween Sugar Cookies",
+    "alt": "Orange pumpkin cookies and round cookies with Halloween designs and colorful sprinkles",
+    "category": "cookies"
+  },
+  {
     "image": "images/gallery/teddy-bear-baby-shower-cupcakes.jpg",
     "caption": "Teddy Bear Baby Shower Cupcakes",
     "alt": "White frosted cupcakes with blue sprinkles and teddy bear and balloon toppers",

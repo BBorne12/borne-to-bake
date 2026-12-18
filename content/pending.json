@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DQ1m8ytEeGX",
-      "image": "images/pending/DQ1m8ytEeGX.jpg",
-      "caption": "Halloween Sugar Cookies",
-      "alt": "Orange pumpkin cookies and round cookies with Halloween designs and colorful sprinkles",
-      "category": "cookies",
-      "posted_on": "2025-11-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DQ1m8ytEeGX/"
-        }
-      ]
-    },
-    {
       "id": "DQzbDlIkXFW",
       "image": "images/pending/DQzbDlIkXFW.jpg",
       "caption": "Pink Vintage Mini Cake",
@@ -1352,6 +1337,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DQ1m8ytEeGX",
+      "caption": "Halloween Sugar Cookies",
+      "decision": "approved",
+      "date": "2026-12-18T20:36:45.732Z"
+    },
     {
       "id": "DQ1vtiwkUAQ",
       "caption": "Teddy Bear Baby Shower Cupcakes",
