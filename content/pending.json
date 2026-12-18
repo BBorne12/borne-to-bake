@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DJR_XGGOzHW",
-      "image": "images/pending/DJR_XGGOzHW.jpg",
-      "caption": "Pink Bow Drip Cake",
-      "alt": "Pink drip cake with gold sprinkles, mouse ears and a pink polka dot bow",
-      "category": "cakes",
-      "posted_on": "2025-05-05",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DJR_XGGOzHW/"
-        }
-      ]
-    },
-    {
       "id": "DJFKx02PSg3",
       "image": "images/pending/DJFKx02PSg3.jpg",
       "caption": "Lemon Crumb Cake",
@@ -632,6 +617,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DJR_XGGOzHW",
+      "caption": "Minnie Mouse Drip Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:12:13.933Z"
+    },
     {
       "id": "DJ4JLLdugww",
       "caption": "Paris 16th Birthday Cake",
@@ -1225,12 +1216,6 @@
       "caption": "Minnie Mouse 2nd Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T19:43:40.395Z"
-    },
-    {
-      "id": "DbLYv7bh2IK",
-      "caption": "Rainbow Lollipop 7th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T19:43:26.471Z"
     }
   ]
 }
