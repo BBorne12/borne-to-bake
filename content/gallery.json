@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/gingerbread-cake.jpg",
+    "caption": "Gingerbread Cake",
+    "alt": "Cream striped cake topped with oatmeal cream pie cookies",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/astronaut-space-cake.jpg",
     "caption": "Astronaut Space Cake",
     "alt": "Black galaxy cake with astronaut figures, planets and a gold topper",

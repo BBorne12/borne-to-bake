@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DEC0CKcucsA",
-      "image": "images/pending/DEC0CKcucsA.jpg",
-      "caption": "Oatmeal Cream Pie Cake",
-      "alt": "Cream striped cake topped with oatmeal cream pie cookies",
-      "category": "cakes",
-      "posted_on": "2024-12-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DEC0CKcucsA/"
-        }
-      ]
-    },
-    {
       "id": "DECzelRu_4T",
       "image": "images/pending/DECzelRu_4T.jpg",
       "caption": "Homemade Cookie Assortment",
@@ -122,6 +107,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DEC0CKcucsA",
+      "caption": "Gingerbread Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:21:09.145Z"
+    },
     {
       "id": "DELUvhhvhb1",
       "caption": "Astronaut Space Cake",
@@ -715,12 +706,6 @@
       "caption": "Zombies 7th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:15:26.334Z"
-    },
-    {
-      "id": "DVBZKx4jFxz",
-      "caption": "Lavender Heart Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:14:37.861Z"
     }
   ]
 }
