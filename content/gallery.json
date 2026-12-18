@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/cookie-monster-smash-cake.jpg",
+    "caption": "Cookie Monster Smash Cake",
+    "alt": "Shaggy blue Cookie Monster cake with googly eyes, a red 1 and chocolate chip cookies",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/rustic-wedding-cake.jpg",
     "caption": "Rustic Wedding Cake",
     "alt": "Three-tier white wedding cake with roses and a Mr and Mrs topper",
