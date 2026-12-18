@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/purple-butterfly-rosette-cake.jpg",
+    "caption": "Purple Butterfly Rosette Cake",
+    "alt": "White cake with purple and pink rosettes, butterflies and Happy Birthday",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/assorted-cupcakes.jpg",
     "caption": "Assorted Cupcakes",
     "alt": "Chocolate and vanilla cupcakes with assorted colorful frostings and sprinkles",

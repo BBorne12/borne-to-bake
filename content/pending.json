@@ -31,21 +31,6 @@
       ]
     },
     {
-      "id": "DFBFKSOvXqN",
-      "image": "images/pending/DFBFKSOvXqN.jpg",
-      "caption": "Purple Butterfly Rosette Cake",
-      "alt": "White cake with purple and pink rosettes, butterflies and Happy Birthday",
-      "category": "cakes",
-      "posted_on": "2025-01-19",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DFBFKSOvXqN/"
-        }
-      ]
-    },
-    {
       "id": "DFBEje2PSCh",
       "image": "images/pending/DFBEje2PSCh.jpg",
       "caption": "Pecan Coconut Birthday Cake",
@@ -182,6 +167,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DFBFKSOvXqN",
+      "caption": "Purple Butterfly Rosette Cake",
+      "decision": "approved",
+      "date": "2026-12-18T21:18:54.567Z"
+    },
     {
       "id": "DFc7E1juwrX",
       "caption": "Assorted Cupcakes",
@@ -775,12 +766,6 @@
       "caption": "Dinosaur 1st Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:13:17.740Z"
-    },
-    {
-      "id": "DVqx3r3jC01",
-      "caption": "Party Girl 50th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:12:58.233Z"
     }
   ]
 }
