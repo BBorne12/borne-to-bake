@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "DYcI5naOgoC",
-      "image": "images/pending/DYcI5naOgoC.jpg",
-      "caption": "White Rosette Cake",
-      "alt": "Cake covered in white buttercream rosettes",
-      "category": "cakes",
-      "posted_on": "2026-05-17",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DYcI5naOgoC/"
-        }
-      ]
-    },
-    {
       "id": "DYUnwtfRxiC",
       "image": "images/pending/DYUnwtfRxiC.jpg",
       "caption": "Colts Horseshoe Cupcakes",
@@ -1922,6 +1907,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DYcI5naOgoC",
+      "caption": "White Rosette Cake",
+      "decision": "approved",
+      "date": "2026-12-18T19:48:56.803Z"
+    },
     {
       "id": "DYh3ciaNy08",
       "caption": "Lego Face Birthday Cake",
