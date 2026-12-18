@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DSxmszplSha",
-      "image": "images/pending/DSxmszplSha.jpg",
-      "caption": "Chocolate Lover's Birthday Cake",
-      "alt": "Chocolate buttercream cake loaded with candy bars and chocolates, with gold lettering",
-      "category": "cakes",
-      "posted_on": "2025-12-27",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DSxmszplSha/"
-        }
-      ]
-    },
-    {
       "id": "DSxflsplbJO",
       "image": "images/pending/DSxflsplbJO.jpg",
       "caption": "Pink Pearl 80th Birthday Cake",
@@ -1562,6 +1547,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DSxmszplSha",
+      "caption": "Chocolate Lover's Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-18T20:29:08.946Z"
+    },
     {
       "id": "DT5kDjMDbd4",
       "caption": "Snickerdoodle 50th Birthday Cake",

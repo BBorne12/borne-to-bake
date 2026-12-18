@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/chocolate-lover-s-birthday-cake.jpg",
+    "caption": "Chocolate Lover's Birthday Cake",
+    "alt": "Chocolate buttercream cake loaded with candy bars and chocolates, with gold lettering",
+    "category": "cakes"
+  },
+  {
     "image": "images/gallery/snickerdoodle-50th-birthday-cake.jpg",
     "caption": "Snickerdoodle 50th Birthday Cake",
     "alt": "Cinnamon buttercream cake with cookie pieces, a gold Happy Birthday and a gold 50",
