@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BY6BSvOhCxC",
-      "image": "images/pending/BY6BSvOhCxC.jpg",
-      "caption": "Three-Tier Semi-Naked Wedding Cake with Roses",
-      "alt": "Three-tier semi-naked white wedding cake with pink and white roses on a wood slice stand",
-      "category": "wedding",
-      "posted_on": "2017-09-11",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BY6BSvOhCxC/"
-        }
-      ]
-    },
-    {
       "id": "BO-9e6nBicU",
       "image": "images/pending/BO-9e6nBicU.jpg",
       "caption": "Two-Tier Square Cake with Sugar Rose",
@@ -47,6 +32,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BY6BSvOhCxC",
+      "caption": "Three-Tier Semi-Naked Wedding Cake with Roses",
+      "decision": "approved",
+      "date": "2026-12-19T22:54:54.808Z"
+    },
     {
       "id": "BjA7EIPg1Uc",
       "caption": "Mrs. Bridal Shower Cake",
@@ -640,12 +631,6 @@
       "caption": "Rustic Wedding Cake",
       "decision": "approved",
       "date": "2026-12-18T20:37:34.674Z"
-    },
-    {
-      "id": "DQNG5yeEtp-",
-      "caption": "Beach Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:37:21.773Z"
     }
   ]
 }
