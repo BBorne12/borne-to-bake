@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CVbzGX-LRb8",
-      "image": "images/pending/CVbzGX-LRb8.jpg",
-      "caption": "From Miss to Mrs. Bridal Shower Cake",
-      "alt": "Turquoise sheet cake with a piped white wedding dress and From Miss to Mrs written on top",
-      "category": "wedding",
-      "posted_on": "2021-10-25",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CVbzGX-LRb8/"
-        }
-      ]
-    },
-    {
       "id": "CIHvTLAgM7V",
       "image": "images/pending/CIHvTLAgM7V.jpg",
       "caption": "Rustic Three-Tier Greenery Wedding Cake",
@@ -92,6 +77,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CVbzGX-LRb8",
+      "caption": "From Miss to Mrs. Bridal Shower Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:53:10.577Z"
+    },
     {
       "id": "Ci2P-g7uIq9",
       "caption": "Monogram Lace Cake",
@@ -685,12 +676,6 @@
       "caption": "Pink Vintage Mini Cake",
       "decision": "approved",
       "date": "2026-12-18T20:36:59.985Z"
-    },
-    {
-      "id": "DQ1m8ytEeGX",
-      "caption": "Halloween Sugar Cookies",
-      "decision": "approved",
-      "date": "2026-12-18T20:36:45.732Z"
     }
   ]
 }
