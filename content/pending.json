@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CnKG1rSrtcQ",
-      "image": "images/pending/CnKG1rSrtcQ.jpg",
-      "caption": "Gold Sparkle Three-Tier Wedding Cake",
-      "alt": "Three-tier ivory cake covered in gold sprinkles with a monogram topper",
-      "category": "wedding",
-      "posted_on": "2023-01-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CnKG1rSrtcQ/"
-        }
-      ]
-    },
-    {
       "id": "CllZ3k3Owhy",
       "image": "images/pending/CllZ3k3Owhy.jpg",
       "caption": "Two-Tier Ivory Floral Wedding Cake",
@@ -167,6 +152,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CnKG1rSrtcQ",
+      "caption": "Gold Confetti Three-Tier Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:52:13.629Z"
+    },
     {
       "id": "CrgkNKvOAAa",
       "caption": "Bride and Groom Topper Cake",
@@ -760,12 +751,6 @@
       "caption": "Pink Heart Cake",
       "decision": "approved",
       "date": "2026-12-18T20:35:52.295Z"
-    },
-    {
-      "id": "DRz82f4EZMc",
-      "caption": "Scorpio Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:35:35.918Z"
     }
   ]
 }
