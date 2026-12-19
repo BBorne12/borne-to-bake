@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CrgkNKvOAAa",
-      "image": "images/pending/CrgkNKvOAAa.jpg",
-      "caption": "Bride and Groom Topper Cake",
-      "alt": "White textured cake with a bride and groom topper, navy flower, eucalyptus and silver pearls",
-      "category": "wedding",
-      "posted_on": "2023-04-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CrgkNKvOAAa/"
-        }
-      ]
-    },
-    {
       "id": "CnKG1rSrtcQ",
       "image": "images/pending/CnKG1rSrtcQ.jpg",
       "caption": "Gold Sparkle Three-Tier Wedding Cake",
@@ -182,6 +167,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CrgkNKvOAAa",
+      "caption": "Bride and Groom Topper Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:51:45.414Z"
+    },
     {
       "id": "CwK4yiJrR3A",
       "caption": "Two-Tier White Rose Wedding Cake",
@@ -775,12 +766,6 @@
       "caption": "Scorpio Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:35:35.918Z"
-    },
-    {
-      "id": "DR0DM6ckpaR",
-      "caption": "Jelly Cat Rainbow Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:31:12.934Z"
     }
   ]
 }
