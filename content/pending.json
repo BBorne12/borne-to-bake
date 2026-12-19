@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BO-9e6nBicU",
-      "image": "images/pending/BO-9e6nBicU.jpg",
-      "caption": "Two-Tier Square Cake with Sugar Rose",
-      "alt": "Two-tier square white fondant cake with pink ruffle trim and a pink sugar rose",
-      "category": "wedding",
-      "posted_on": "2017-01-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BO-9e6nBicU/"
-        }
-      ]
-    },
-    {
       "id": "BO-85pmBv-_",
       "image": "images/pending/BO-85pmBv-_.jpg",
       "caption": "Three-Tier Ruffle Cake with Red Roses",
@@ -32,6 +17,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BO-9e6nBicU",
+      "caption": "Two-Tier Square Cake with Sugar Rose",
+      "decision": "approved",
+      "date": "2026-12-19T22:55:12.288Z"
+    },
     {
       "id": "BY6BSvOhCxC",
       "caption": "Three-Tier Semi-Naked Wedding Cake with Roses",
@@ -625,12 +616,6 @@
       "caption": "Cookie Monster Smash Cake",
       "decision": "approved",
       "date": "2026-12-18T20:37:44.826Z"
-    },
-    {
-      "id": "DQJw2i8jqhS",
-      "caption": "Rustic Wedding Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:37:34.674Z"
     }
   ]
 }
