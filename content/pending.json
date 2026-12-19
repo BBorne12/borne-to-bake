@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "Czy6eE8LKHQ",
-      "image": "images/pending/Czy6eE8LKHQ.jpg",
-      "caption": "Mr. & Mrs. Cake",
-      "alt": "White cake with pink pearl details, a Mr. & Mrs. silhouette topper and a pink congratulations message",
-      "category": "wedding",
-      "posted_on": "2023-11-18",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/Czy6eE8LKHQ/"
-        }
-      ]
-    },
-    {
       "id": "Czv2YwULdVN",
       "image": "images/pending/Czv2YwULdVN.jpg",
       "caption": "White Cake with Pink Roses",
@@ -242,6 +227,12 @@
     }
   ],
   "history": [
+    {
+      "id": "Czy6eE8LKHQ",
+      "caption": "Mr. & Mrs. Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:51:00.334Z"
+    },
     {
       "id": "DOOvJGjkeHN",
       "caption": "Homemade Buckeyes",
@@ -835,12 +826,6 @@
       "caption": "Coconut Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:30:24.476Z"
-    },
-    {
-      "id": "DSIx25XEltN",
-      "caption": "Kitty Cat Face Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:30:05.890Z"
     }
   ]
 }

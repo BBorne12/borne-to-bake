@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/mr-mrs-cake.jpg",
+    "caption": "Mr. & Mrs. Cake",
+    "alt": "White cake with pink pearl details, a Mr. & Mrs. silhouette topper and a pink congratulations message",
+    "category": "wedding"
+  },
+  {
     "image": "images/gallery/homemade-buckeyes.jpg",
     "caption": "Homemade Buckeyes",
     "alt": "A box of peanut butter buckeye candies dipped in chocolate",
