@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CIHvTLAgM7V",
-      "image": "images/pending/CIHvTLAgM7V.jpg",
-      "caption": "Rustic Three-Tier Greenery Wedding Cake",
-      "alt": "Four-tier white textured wedding cake wrapped in greenery and white roses with a monogram topper",
-      "category": "wedding",
-      "posted_on": "2020-11-28",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CIHvTLAgM7V/"
-        }
-      ]
-    },
-    {
       "id": "BjA7EIPg1Uc",
       "image": "images/pending/BjA7EIPg1Uc.jpg",
       "caption": "Mrs. Bridal Shower Cake",
@@ -77,6 +62,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CIHvTLAgM7V",
+      "caption": "Rustic Three-Tier Greenery Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:53:21.494Z"
+    },
     {
       "id": "CVbzGX-LRb8",
       "caption": "From Miss to Mrs. Bridal Shower Cake",
@@ -670,12 +661,6 @@
       "caption": "Red and Gold 50th Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:37:11.682Z"
-    },
-    {
-      "id": "DQzbDlIkXFW",
-      "caption": "Pink Vintage Mini Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:36:59.985Z"
     }
   ]
 }
