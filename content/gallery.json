@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/white-cake-with-pink-roses.jpg",
+    "caption": "White Cake with Pink Roses",
+    "alt": "White textured cake with a cascade of pink roses and greenery",
+    "category": "wedding"
+  },
+  {
     "image": "images/gallery/mr-mrs-cake.jpg",
     "caption": "Mr. & Mrs. Cake",
     "alt": "White cake with pink pearl details, a Mr. & Mrs. silhouette topper and a pink congratulations message",

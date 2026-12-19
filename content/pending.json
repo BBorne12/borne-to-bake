@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "Czv2YwULdVN",
-      "image": "images/pending/Czv2YwULdVN.jpg",
-      "caption": "White Cake with Pink Roses",
-      "alt": "White textured cake with a cascade of pink roses and greenery",
-      "category": "wedding",
-      "posted_on": "2023-11-17",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/Czv2YwULdVN/"
-        }
-      ]
-    },
-    {
       "id": "CyyhlqXLeW5",
       "image": "images/pending/CyyhlqXLeW5.jpg",
       "caption": "White Pearl Two-Tier Wedding Cake",
@@ -227,6 +212,12 @@
     }
   ],
   "history": [
+    {
+      "id": "Czv2YwULdVN",
+      "caption": "White Cake with Pink Roses",
+      "decision": "approved",
+      "date": "2026-12-19T22:51:10.652Z"
+    },
     {
       "id": "Czy6eE8LKHQ",
       "caption": "Mr. & Mrs. Cake",
@@ -820,12 +811,6 @@
       "caption": "Love You Forever Heart Cake",
       "decision": "approved",
       "date": "2026-12-18T20:30:36.554Z"
-    },
-    {
-      "id": "DR4ywGWESt7",
-      "caption": "Coconut Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:30:24.476Z"
     }
   ]
 }
