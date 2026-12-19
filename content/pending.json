@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BjA7EIPg1Uc",
-      "image": "images/pending/BjA7EIPg1Uc.jpg",
-      "caption": "Mrs. Bridal Shower Cake",
-      "alt": "Two-tier navy and white striped cake with a gold bow, teal flower and Mrs. on the side",
-      "category": "wedding",
-      "posted_on": "2018-05-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BjA7EIPg1Uc/"
-        }
-      ]
-    },
-    {
       "id": "BY6BSvOhCxC",
       "image": "images/pending/BY6BSvOhCxC.jpg",
       "caption": "Three-Tier Semi-Naked Wedding Cake with Roses",
@@ -62,6 +47,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BjA7EIPg1Uc",
+      "caption": "Mrs. Bridal Shower Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:54:40.633Z"
+    },
     {
       "id": "CIHvTLAgM7V",
       "caption": "Rustic Three-Tier Greenery Wedding Cake",
@@ -655,12 +646,6 @@
       "caption": "Beach Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:37:21.773Z"
-    },
-    {
-      "id": "DQXYN74EvZH",
-      "caption": "Red and Gold 50th Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:37:11.682Z"
     }
   ]
 }
