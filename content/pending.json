@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "ClcSxwVr0t8",
-      "image": "images/pending/ClcSxwVr0t8.jpg",
-      "caption": "Ribbed Buttercream Cake with Eucalyptus",
-      "alt": "Tall ribbed ivory buttercream cake topped with eucalyptus and baby's breath",
-      "category": "wedding",
-      "posted_on": "2022-11-26",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/ClcSxwVr0t8/"
-        }
-      ]
-    },
-    {
       "id": "ClHLmJqOSQ0",
       "image": "images/pending/ClHLmJqOSQ0.jpg",
       "caption": "Lavender Watercolor Two-Tier Wedding Cake",
@@ -137,6 +122,12 @@
     }
   ],
   "history": [
+    {
+      "id": "ClcSxwVr0t8",
+      "caption": "Ribbed Buttercream Cake with Eucalyptus",
+      "decision": "approved",
+      "date": "2026-12-19T22:52:37.608Z"
+    },
     {
       "id": "CllZ3k3Owhy",
       "caption": "Two-Tier Ivory Floral Wedding Cake",
@@ -730,12 +721,6 @@
       "caption": "Champagne Bottle Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:36:16.897Z"
-    },
-    {
-      "id": "DQ7AL9OEcir",
-      "caption": "Busch Light Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:36:05.628Z"
     }
   ]
 }
