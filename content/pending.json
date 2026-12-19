@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "Ci2P-g7uIq9",
-      "image": "images/pending/Ci2P-g7uIq9.jpg",
-      "caption": "Monogram Lace Cake",
-      "alt": "Small white cake with piped lace scrolls, sugar pearls and a monogram topper",
-      "category": "wedding",
-      "posted_on": "2022-09-23",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/Ci2P-g7uIq9/"
-        }
-      ]
-    },
-    {
       "id": "CVbzGX-LRb8",
       "image": "images/pending/CVbzGX-LRb8.jpg",
       "caption": "From Miss to Mrs. Bridal Shower Cake",
@@ -107,6 +92,12 @@
     }
   ],
   "history": [
+    {
+      "id": "Ci2P-g7uIq9",
+      "caption": "Monogram Lace Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:53:03.565Z"
+    },
     {
       "id": "ClHLmJqOSQ0",
       "caption": "Lavender Watercolor Two-Tier Wedding Cake",
@@ -700,12 +691,6 @@
       "caption": "Halloween Sugar Cookies",
       "decision": "approved",
       "date": "2026-12-18T20:36:45.732Z"
-    },
-    {
-      "id": "DQ1vtiwkUAQ",
-      "caption": "Teddy Bear Baby Shower Cupcakes",
-      "decision": "approved",
-      "date": "2026-12-18T20:36:37.666Z"
     }
   ]
 }
