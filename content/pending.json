@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CwK4yiJrR3A",
-      "image": "images/pending/CwK4yiJrR3A.jpg",
-      "caption": "Two-Tier White Rose Wedding Cake",
-      "alt": "Two-tier white textured buttercream cake with white roses, greenery and baby's breath",
-      "category": "wedding",
-      "posted_on": "2023-08-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CwK4yiJrR3A/"
-        }
-      ]
-    },
-    {
       "id": "CrgkNKvOAAa",
       "image": "images/pending/CrgkNKvOAAa.jpg",
       "caption": "Bride and Groom Topper Cake",
@@ -197,6 +182,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CwK4yiJrR3A",
+      "caption": "Two-Tier White Rose Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:51:32.216Z"
+    },
     {
       "id": "CyyhlqXLeW5",
       "caption": "White Pearl Two-Tier Wedding Cake",
@@ -790,12 +781,6 @@
       "caption": "Jelly Cat Rainbow Cake",
       "decision": "approved",
       "date": "2026-12-18T20:31:12.934Z"
-    },
-    {
-      "id": "DR0Dc1lkpe5",
-      "caption": "Strawberry Rosette Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:30:45.907Z"
     }
   ]
 }
