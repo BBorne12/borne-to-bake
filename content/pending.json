@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CllZ3k3Owhy",
-      "image": "images/pending/CllZ3k3Owhy.jpg",
-      "caption": "Two-Tier Ivory Floral Wedding Cake",
-      "alt": "Two-tier ivory cake with piped white flowers, green leaves and gold pearls",
-      "category": "wedding",
-      "posted_on": "2022-11-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CllZ3k3Owhy/"
-        }
-      ]
-    },
-    {
       "id": "ClcSxwVr0t8",
       "image": "images/pending/ClcSxwVr0t8.jpg",
       "caption": "Ribbed Buttercream Cake with Eucalyptus",
@@ -152,6 +137,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CllZ3k3Owhy",
+      "caption": "Two-Tier Ivory Floral Wedding Cake",
+      "decision": "approved",
+      "date": "2026-12-19T22:52:23.982Z"
+    },
     {
       "id": "CnKG1rSrtcQ",
       "caption": "Gold Confetti Three-Tier Wedding Cake",
@@ -745,12 +736,6 @@
       "caption": "Busch Light Cake",
       "decision": "approved",
       "date": "2026-12-18T20:36:05.628Z"
-    },
-    {
-      "id": "DRz8cW0kWAf",
-      "caption": "Pink Heart Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:35:52.295Z"
     }
   ]
 }
