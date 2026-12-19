@@ -1,22 +1,12 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "BO-85pmBv-_",
-      "image": "images/pending/BO-85pmBv-_.jpg",
       "caption": "Three-Tier Ruffle Cake with Red Roses",
-      "alt": "Three-tier white cake with buttercream ruffles and red piped roses",
-      "category": "wedding",
-      "posted_on": "2017-01-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BO-85pmBv-_/"
-        }
-      ]
-    }
-  ],
-  "history": [
+      "decision": "approved",
+      "date": "2026-12-19T22:56:27.787Z"
+    },
     {
       "id": "BO-9e6nBicU",
       "caption": "Two-Tier Square Cake with Sugar Rose",
@@ -610,12 +600,6 @@
       "caption": "Pink Birthday Sugar Cookies",
       "decision": "approved",
       "date": "2026-12-18T20:49:25.573Z"
-    },
-    {
-      "id": "DQFMHHTEb_S",
-      "caption": "Cookie Monster Smash Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:37:44.826Z"
     }
   ]
 }
