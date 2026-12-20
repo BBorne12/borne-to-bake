@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pecan-apple-lattice-and-crumble-pies.jpg",
+    "caption": "Pecan, Apple Lattice and Crumble Pies",
+    "alt": "Pecan pie, lattice-top apple pie and a crumble-topped pie side by side",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/chocolate-ganache-tart.jpg",
     "caption": "Chocolate Ganache Tart",
     "alt": "Chocolate tart with a glossy ganache top and chocolate curls",

@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "C4fw6YfruzV",
-      "image": "images/pending/C4fw6YfruzV.jpg",
-      "caption": "Pecan, Apple Lattice and Crumble Pies",
-      "alt": "Pecan pie, lattice-top apple pie and a crumble-topped pie side by side",
-      "category": "pies",
-      "posted_on": "2024-03-14",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/C4fw6YfruzV/"
-        }
-      ]
-    },
-    {
       "id": "C19j9h0LX0f",
       "image": "images/pending/C19j9h0LX0f.jpg",
       "caption": "Crumble-Topped Pie",
@@ -182,6 +167,12 @@
     }
   ],
   "history": [
+    {
+      "id": "C4fw6YfruzV",
+      "caption": "Pecan, Apple Lattice and Crumble Pies",
+      "decision": "approved",
+      "date": "2026-12-20T22:03:00.029Z"
+    },
     {
       "id": "C7MvREnrJE4",
       "caption": "Chocolate Ganache Tart",
@@ -775,12 +766,6 @@
       "caption": "Pink Drip Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:52:01.252Z"
-    },
-    {
-      "id": "DPv6kAqDntz",
-      "caption": "Neon Paint Splatter Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:51:42.459Z"
     }
   ]
 }
