@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BZ9dICOhBuI",
-      "image": "images/pending/BZ9dICOhBuI.jpg",
-      "caption": "Rustic Fruit Galette",
-      "alt": "Rustic free-form fruit galette topped with whipped cream",
-      "category": "pies",
-      "posted_on": "2017-10-07",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BZ9dICOhBuI/"
-        }
-      ]
-    },
-    {
       "id": "BO-4qZkhE8f",
       "image": "images/pending/BO-4qZkhE8f.jpg",
       "caption": "Pecan Pie Slice with Chocolate Drizzle",
@@ -47,6 +32,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BZ9dICOhBuI",
+      "caption": "Rustic Fruit Galette",
+      "decision": "approved",
+      "date": "2026-12-20T22:06:09.155Z"
+    },
     {
       "id": "BZ_K7OUB3AQ",
       "caption": "Fresh Grapefruit Pie",
@@ -640,12 +631,6 @@
       "caption": "Basketball Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T21:02:45.982Z"
-    },
-    {
-      "id": "DMqSN5Gu3Ty",
-      "caption": "Pastel Stripe Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:02:34.743Z"
     }
   ]
 }

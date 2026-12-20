@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/rustic-fruit-galette.jpg",
+    "caption": "Rustic Fruit Galette",
+    "alt": "Rustic free-form fruit galette topped with whipped cream",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/fresh-grapefruit-pie.jpg",
     "caption": "Fresh Grapefruit Pie",
     "alt": "Fresh strawberry pie with glazed whole strawberries in a flaky crust",
