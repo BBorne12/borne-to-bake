@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BZ_K7OUB3AQ",
-      "image": "images/pending/BZ_K7OUB3AQ.jpg",
-      "caption": "Fresh Strawberry Pie",
-      "alt": "Fresh strawberry pie with glazed whole strawberries in a flaky crust",
-      "category": "pies",
-      "posted_on": "2017-10-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BZ_K7OUB3AQ/"
-        }
-      ]
-    },
-    {
       "id": "BZ9dICOhBuI",
       "image": "images/pending/BZ9dICOhBuI.jpg",
       "caption": "Rustic Fruit Galette",
@@ -62,6 +47,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BZ_K7OUB3AQ",
+      "caption": "Fresh Grapefruit Pie",
+      "decision": "approved",
+      "date": "2026-12-20T22:05:55.764Z"
+    },
     {
       "id": "BbjrLyuBdPa",
       "caption": "\"Award Winning\"Apple Cranberry Pie",
@@ -655,12 +646,6 @@
       "caption": "Pastel Stripe Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T21:02:34.743Z"
-    },
-    {
-      "id": "DMxXDwxOZNt",
-      "caption": "Baby Shower Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:02:24.963Z"
     }
   ]
 }

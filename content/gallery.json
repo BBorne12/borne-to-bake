@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/fresh-grapefruit-pie.jpg",
+    "caption": "Fresh Grapefruit Pie",
+    "alt": "Fresh strawberry pie with glazed whole strawberries in a flaky crust",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/award-winning-apple-cranberry-pie.jpg",
     "caption": "\"Award Winning\"Apple Cranberry Pie",
     "alt": "Collage of sliced apples and cranberries in a crust and the finished crumble-topped pie",
