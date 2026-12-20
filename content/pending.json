@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BcIdWifhQcy",
-      "image": "images/pending/BcIdWifhQcy.jpg",
-      "caption": "Thanksgiving Pie Spread",
-      "alt": "A table of homemade pumpkin, pecan and crumble-topped pies",
-      "category": "pies",
-      "posted_on": "2017-11-30",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BcIdWifhQcy/"
-        }
-      ]
-    },
-    {
       "id": "BbjrLyuBdPa",
       "image": "images/pending/BbjrLyuBdPa.jpg",
       "caption": "Apple Cranberry Crumble Pie",
@@ -92,6 +77,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BcIdWifhQcy",
+      "caption": "Thanksgiving Pie Spread",
+      "decision": "approved",
+      "date": "2026-12-20T22:04:51.851Z"
+    },
     {
       "id": "BcTByUwBzz3",
       "caption": "Pecan and Lattice Pies (unbaked and baked)",
@@ -685,12 +676,6 @@
       "caption": "Wrigley Field \"Money Pull\" Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T21:02:00.290Z"
-    },
-    {
-      "id": "DNEI-YuPpUT",
-      "caption": "Citrus Wedding Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:55:07.627Z"
     }
   ]
 }

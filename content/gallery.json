@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/thanksgiving-pie-spread.jpg",
+    "caption": "Thanksgiving Pie Spread",
+    "alt": "A table of homemade pumpkin, pecan and crumble-topped pies",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/pecan-and-lattice-pies-unbaked-and-baked.jpg",
     "caption": "Pecan and Lattice Pies (unbaked and baked)",
     "alt": "Collage of pecan pies and lattice-top fruit pies",
