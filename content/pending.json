@@ -1,22 +1,12 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "BO-YPqyh4bM",
-      "image": "images/pending/BO-YPqyh4bM.jpg",
       "caption": "Lattice Linzer Torte",
-      "alt": "Lattice-top Linzer torte with a jam filling",
-      "category": "pies",
-      "posted_on": "2017-01-07",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BO-YPqyh4bM/"
-        }
-      ]
-    }
-  ],
-  "history": [
+      "decision": "rejected",
+      "date": "2026-12-20T22:06:37.822Z"
+    },
     {
       "id": "BO-4qZkhE8f",
       "caption": "Pecan Tart Slice with Chocolate Drizzle",
@@ -610,12 +600,6 @@
       "caption": "Ladybug 1st Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T21:03:14.337Z"
-    },
-    {
-      "id": "DMlKgfOOQkv",
-      "caption": "Minecraft Creeper Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:02:57.112Z"
     }
   ]
 }
