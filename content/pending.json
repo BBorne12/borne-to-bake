@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BcTByUwBzz3",
-      "image": "images/pending/BcTByUwBzz3.jpg",
-      "caption": "Pecan and Lattice Pies",
-      "alt": "Collage of pecan pies and lattice-top fruit pies",
-      "category": "pies",
-      "posted_on": "2017-12-04",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BcTByUwBzz3/"
-        }
-      ]
-    },
-    {
       "id": "BcIdWifhQcy",
       "image": "images/pending/BcIdWifhQcy.jpg",
       "caption": "Thanksgiving Pie Spread",
@@ -107,6 +92,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BcTByUwBzz3",
+      "caption": "Pecan and Lattice Pies (unbaked and baked)",
+      "decision": "approved",
+      "date": "2026-12-20T22:04:43.985Z"
+    },
     {
       "id": "CaXqHB1pMLY",
       "caption": "Frangipane",
@@ -700,12 +691,6 @@
       "caption": "Citrus Wedding Cake",
       "decision": "approved",
       "date": "2026-12-18T20:55:07.627Z"
-    },
-    {
-      "id": "DOOu0jYkTAd",
-      "caption": "Mahjong Tile Cookies",
-      "decision": "approved",
-      "date": "2026-12-18T20:54:57.927Z"
     }
   ]
 }

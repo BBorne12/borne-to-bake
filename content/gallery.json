@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pecan-and-lattice-pies-unbaked-and-baked.jpg",
+    "caption": "Pecan and Lattice Pies (unbaked and baked)",
+    "alt": "Collage of pecan pies and lattice-top fruit pies",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/frangipane.jpg",
     "caption": "Frangipane",
     "alt": "Golden double-crust pie with swirled vent cuts and a scalloped edge",
