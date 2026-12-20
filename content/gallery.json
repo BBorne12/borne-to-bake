@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/chocolate-ganache-tart.jpg",
+    "caption": "Chocolate Ganache Tart",
+    "alt": "Chocolate tart with a glossy ganache top and chocolate curls",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/mixed-berry-fruit-tart.jpg",
     "caption": "Mixed Berry Fruit Tart",
     "alt": "Round fruit tart topped with rings of strawberries, blackberries, raspberries and blueberries",

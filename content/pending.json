@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "C7MvREnrJE4",
-      "image": "images/pending/C7MvREnrJE4.jpg",
-      "caption": "Chocolate Ganache Tart",
-      "alt": "Chocolate tart with a glossy ganache top and chocolate curls",
-      "category": "pies",
-      "posted_on": "2024-05-20",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/C7MvREnrJE4/"
-        }
-      ]
-    },
-    {
       "id": "C4fw6YfruzV",
       "image": "images/pending/C4fw6YfruzV.jpg",
       "caption": "Pecan, Apple Lattice and Crumble Pies",
@@ -197,6 +182,12 @@
     }
   ],
   "history": [
+    {
+      "id": "C7MvREnrJE4",
+      "caption": "Chocolate Ganache Tart",
+      "decision": "approved",
+      "date": "2026-12-20T22:02:41.291Z"
+    },
     {
       "id": "C-aVB8eOL0Y",
       "caption": "Mixed Berry Fruit Tart",
@@ -790,12 +781,6 @@
       "caption": "Neon Paint Splatter Cake",
       "decision": "approved",
       "date": "2026-12-18T20:51:42.459Z"
-    },
-    {
-      "id": "DPwofY4EQdI",
-      "caption": "Two-Tier K Pop Demon Hunters Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:49:59.969Z"
     }
   ]
 }
