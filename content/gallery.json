@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/pecan-tart-slice-with-chocolate-drizzle.jpg",
+    "caption": "Pecan Tart Slice with Chocolate Drizzle",
+    "alt": "Slice of pecan pie drizzled with chocolate sauce on a white plate",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/rustic-fruit-galette.jpg",
     "caption": "Rustic Fruit Galette",
     "alt": "Rustic free-form fruit galette topped with whipped cream",

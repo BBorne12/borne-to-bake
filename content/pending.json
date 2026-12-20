@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "BO-4qZkhE8f",
-      "image": "images/pending/BO-4qZkhE8f.jpg",
-      "caption": "Pecan Pie Slice with Chocolate Drizzle",
-      "alt": "Slice of pecan pie drizzled with chocolate sauce on a white plate",
-      "category": "pies",
-      "posted_on": "2017-01-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/BO-4qZkhE8f/"
-        }
-      ]
-    },
-    {
       "id": "BO-YPqyh4bM",
       "image": "images/pending/BO-YPqyh4bM.jpg",
       "caption": "Lattice Linzer Torte",
@@ -32,6 +17,12 @@
     }
   ],
   "history": [
+    {
+      "id": "BO-4qZkhE8f",
+      "caption": "Pecan Tart Slice with Chocolate Drizzle",
+      "decision": "approved",
+      "date": "2026-12-20T22:06:26.786Z"
+    },
     {
       "id": "BZ9dICOhBuI",
       "caption": "Rustic Fruit Galette",
@@ -625,12 +616,6 @@
       "caption": "Minecraft Creeper Cake",
       "decision": "approved",
       "date": "2026-12-18T21:02:57.112Z"
-    },
-    {
-      "id": "DMllj0Ou8xk",
-      "caption": "Basketball Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:02:45.982Z"
     }
   ]
 }
