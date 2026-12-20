@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/mixed-berry-fruit-tart.jpg",
+    "caption": "Mixed Berry Fruit Tart",
+    "alt": "Round fruit tart topped with rings of strawberries, blackberries, raspberries and blueberries",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/pies-mxwab7u4.jpg",
     "caption": "Pies: pumpkin, maple pecan crumble, apple, cherry, blueberry",
     "alt": "Pies",

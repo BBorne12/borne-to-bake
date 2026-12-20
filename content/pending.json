@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "C-aVB8eOL0Y",
-      "image": "images/pending/C-aVB8eOL0Y.jpg",
-      "caption": "Mixed Berry Fruit Tart",
-      "alt": "Round fruit tart topped with rings of strawberries, blackberries, raspberries and blueberries",
-      "category": "pies",
-      "posted_on": "2024-08-08",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/C-aVB8eOL0Y/"
-        }
-      ]
-    },
-    {
       "id": "C7MvREnrJE4",
       "image": "images/pending/C7MvREnrJE4.jpg",
       "caption": "Chocolate Ganache Tart",
@@ -212,6 +197,12 @@
     }
   ],
   "history": [
+    {
+      "id": "C-aVB8eOL0Y",
+      "caption": "Mixed Berry Fruit Tart",
+      "decision": "approved",
+      "date": "2026-12-20T22:02:30.567Z"
+    },
     {
       "id": "BO-85pmBv-_",
       "caption": "Three-Tier Ruffle Cake with Red Roses",
@@ -805,12 +796,6 @@
       "caption": "Two-Tier K Pop Demon Hunters Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:49:59.969Z"
-    },
-    {
-      "id": "DQC4JRpEgeC",
-      "caption": "Pink Birthday Sugar Cookies",
-      "decision": "approved",
-      "date": "2026-12-18T20:49:25.573Z"
     }
   ]
 }
