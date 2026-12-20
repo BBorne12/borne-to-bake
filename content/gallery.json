@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/key-lime-pie.jpg",
+    "caption": "Key Lime Pie",
+    "alt": "Key lime pie in a graham cracker crust with piped whipped cream and lime zest",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/crumble-topped-blueberry-pie.jpg",
     "caption": "Crumble-Topped Blueberry Pie",
     "alt": "Golden crumble-topped pie with a fluted crust",

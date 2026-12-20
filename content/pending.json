@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CyWIranLqaP",
-      "image": "images/pending/CyWIranLqaP.jpg",
-      "caption": "Key Lime Pie",
-      "alt": "Key lime pie in a graham cracker crust with piped whipped cream and lime zest",
-      "category": "pies",
-      "posted_on": "2023-10-13",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CyWIranLqaP/"
-        }
-      ]
-    },
-    {
       "id": "CyWILfMrPGY",
       "image": "images/pending/CyWILfMrPGY.jpg",
       "caption": "Sugar Cream Pie",
@@ -152,6 +137,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CyWIranLqaP",
+      "caption": "Key Lime Pie",
+      "decision": "approved",
+      "date": "2026-12-20T22:03:41.343Z"
+    },
     {
       "id": "C19j9h0LX0f",
       "caption": "Crumble-Topped Blueberry Pie",
@@ -745,12 +736,6 @@
       "caption": "Pink Bow Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:52:26.298Z"
-    },
-    {
-      "id": "DPOpvXTjifg",
-      "caption": "Teal Butterfly Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:52:15.943Z"
     }
   ]
 }
