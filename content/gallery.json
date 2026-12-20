@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/award-winning-apple-cranberry-pie.jpg",
+    "caption": "\"Award Winning\"Apple Cranberry Pie",
+    "alt": "Collage of sliced apples and cranberries in a crust and the finished crumble-topped pie",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/thanksgiving-pie-spread.jpg",
     "caption": "Thanksgiving Pie Spread",
     "alt": "A table of homemade pumpkin, pecan and crumble-topped pies",
