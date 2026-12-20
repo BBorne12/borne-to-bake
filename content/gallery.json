@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/frangipane.jpg",
+    "caption": "Frangipane",
+    "alt": "Golden double-crust pie with swirled vent cuts and a scalloped edge",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/sugar-cream-pie.jpg",
     "caption": "Sugar Cream Pie",
     "alt": "Sugar cream pie dusted with nutmeg in a fluted crust",

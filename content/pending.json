@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CaXqHB1pMLY",
-      "image": "images/pending/CaXqHB1pMLY.jpg",
-      "caption": "Double-Crust Pie",
-      "alt": "Golden double-crust pie with swirled vent cuts and a scalloped edge",
-      "category": "pies",
-      "posted_on": "2022-02-24",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CaXqHB1pMLY/"
-        }
-      ]
-    },
-    {
       "id": "BcTByUwBzz3",
       "image": "images/pending/BcTByUwBzz3.jpg",
       "caption": "Pecan and Lattice Pies",
@@ -122,6 +107,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CaXqHB1pMLY",
+      "caption": "Frangipane",
+      "decision": "approved",
+      "date": "2026-12-20T22:04:11.754Z"
+    },
     {
       "id": "CyWILfMrPGY",
       "caption": "Sugar Cream Pie",
@@ -715,12 +706,6 @@
       "caption": "Mahjong Tile Cookies",
       "decision": "approved",
       "date": "2026-12-18T20:54:57.927Z"
-    },
-    {
-      "id": "DOWHy3LDrcp",
-      "caption": "Golf Course Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:52:39.673Z"
     }
   ]
 }
