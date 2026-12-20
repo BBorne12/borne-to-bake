@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "CyWILfMrPGY",
-      "image": "images/pending/CyWILfMrPGY.jpg",
-      "caption": "Sugar Cream Pie",
-      "alt": "Sugar cream pie dusted with nutmeg in a fluted crust",
-      "category": "pies",
-      "posted_on": "2023-10-13",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/CyWILfMrPGY/"
-        }
-      ]
-    },
-    {
       "id": "CaXqHB1pMLY",
       "image": "images/pending/CaXqHB1pMLY.jpg",
       "caption": "Double-Crust Pie",
@@ -137,6 +122,12 @@
     }
   ],
   "history": [
+    {
+      "id": "CyWILfMrPGY",
+      "caption": "Sugar Cream Pie",
+      "decision": "approved",
+      "date": "2026-12-20T22:03:48.995Z"
+    },
     {
       "id": "CyWIranLqaP",
       "caption": "Key Lime Pie",
@@ -730,12 +721,6 @@
       "caption": "Golf Course Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T20:52:39.673Z"
-    },
-    {
-      "id": "DOqk9XCDlPb",
-      "caption": "Pink Bow Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:52:26.298Z"
     }
   ]
 }

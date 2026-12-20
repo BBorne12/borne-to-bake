@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/sugar-cream-pie.jpg",
+    "caption": "Sugar Cream Pie",
+    "alt": "Sugar cream pie dusted with nutmeg in a fluted crust",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/key-lime-pie.jpg",
     "caption": "Key Lime Pie",
     "alt": "Key lime pie in a graham cracker crust with piped whipped cream and lime zest",
