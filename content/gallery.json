@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/crumble-topped-blueberry-pie.jpg",
+    "caption": "Crumble-Topped Blueberry Pie",
+    "alt": "Golden crumble-topped pie with a fluted crust",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/pecan-apple-lattice-and-crumble-pies.jpg",
     "caption": "Pecan, Apple Lattice and Crumble Pies",
     "alt": "Pecan pie, lattice-top apple pie and a crumble-topped pie side by side",

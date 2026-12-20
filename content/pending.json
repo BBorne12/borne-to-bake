@@ -1,21 +1,6 @@
 {
   "posts": [
     {
-      "id": "C19j9h0LX0f",
-      "image": "images/pending/C19j9h0LX0f.jpg",
-      "caption": "Crumble-Topped Pie",
-      "alt": "Golden crumble-topped pie with a fluted crust",
-      "category": "pies",
-      "posted_on": "2024-01-11",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/C19j9h0LX0f/"
-        }
-      ]
-    },
-    {
       "id": "CyWIranLqaP",
       "image": "images/pending/CyWIranLqaP.jpg",
       "caption": "Key Lime Pie",
@@ -167,6 +152,12 @@
     }
   ],
   "history": [
+    {
+      "id": "C19j9h0LX0f",
+      "caption": "Crumble-Topped Blueberry Pie",
+      "decision": "approved",
+      "date": "2026-12-20T22:03:23.555Z"
+    },
     {
       "id": "C4fw6YfruzV",
       "caption": "Pecan, Apple Lattice and Crumble Pies",
@@ -760,12 +751,6 @@
       "caption": "Teal Butterfly Cake",
       "decision": "approved",
       "date": "2026-12-18T20:52:15.943Z"
-    },
-    {
-      "id": "DPeNiv4DqyV",
-      "caption": "Pink Drip Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T20:52:01.252Z"
     }
   ]
 }
