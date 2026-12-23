@@ -9,7 +9,7 @@
 
   const CFG = window.ADMIN_CONFIG || {};
   const MOCK = new URLSearchParams(location.search).has("mock");
-  const CATEGORIES = [["cakes", "Custom Cakes"], ["wedding", "Wedding Cakes"], ["cupcakes", "Cupcakes"], ["cookies", "Cookies"], ["pies", "Pies"], ["misc", "Misc."]];
+  const CATEGORIES = [["cakes", "Custom Cakes"], ["wedding", "Wedding Cakes"], ["cupcakes", "Cupcakes"], ["cookies", "Cookies"], ["pies", "Pies"], ["corporate", "Corporate"], ["misc", "Misc."]];
   const GALLERY_START = "<!-- gallery:start";
   const GALLERY_END = "<!-- gallery:end -->";
 
@@ -579,6 +579,7 @@
     ["nav", "Top menu"],
     ["about", "About"],
     ["order", "How to order"],
+    ["corporate", "Corporate orders"],
     ["contact", "Contact"],
     ["footer", "Footer"],
     ["seo", "Google & link previews"],
@@ -588,6 +589,8 @@
     "hero.eyebrow": "Small line above the headline", "hero.title": "Headline", "hero.lead": "Intro sentence",
     "offer1.title": "Card 1 title", "offer1.text": "Card 1 text", "offer2.title": "Card 2 title", "offer2.text": "Card 2 text",
     "offer3.title": "Card 3 title", "offer3.text": "Card 3 text", "offer4.title": "Card 4 title", "offer4.text": "Card 4 text",
+    "corporate.photo": "Photo", "corporate.script": "Handwritten line", "corporate.heading": "Heading",
+    "corporate.text": "Paragraph", "corporate.points": "Highlights list", "corporate.button": "Button text",
     "gallery.script": "Handwritten line", "gallery.heading": "Heading", "gallery.intro": "Intro",
     "menu.script": "Handwritten line", "menu.heading": "Heading", "menu.intro": "Intro",
     "menu.col1.title": "Left column title", "menu.col1.price": "Left column price", "menu.col1.sub": "Left column note",

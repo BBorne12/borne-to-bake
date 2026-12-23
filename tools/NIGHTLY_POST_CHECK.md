@@ -44,7 +44,7 @@ For each new post:
   ```
   - `caption`: a short gallery title in the style of `content/gallery.json` ("Pink Castle Drip Cake")
   - `alt`: one plain sentence describing the photo
-  - `category`: `cakes` (shown as "Custom Cakes"), `wedding`, `cupcakes`, `cookies`, `pies` or `misc` (anything else, like king cakes, bread or candy)
+  - `category`: `cakes` (shown as "Custom Cakes"), `wedding`, `cupcakes`, `cookies`, `pies`, `corporate` (only when the post is clearly an order for a business, like company logo cookies or client gift boxes) or `misc` (anything else, like king cakes, bread or candy)
 - Add every id you looked at (kept or skipped) to the front of `reviewed_post_ids` in
   `.instagram-sync.json`, and set `last_checked` to today.
 - Leave `history` in `content/pending.json`, `content/gallery.json` and `index.html` alone.

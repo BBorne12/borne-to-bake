@@ -79,7 +79,7 @@
   }, true);
 
   // ---- Sections scrolled to (once each)
-  const names = { gallery: "Gallery", menu: "Holiday menu", about: "About", order: "How to order", contact: "Contact" };
+  const names = { corporate: "Corporate orders", gallery: "Gallery", menu: "Holiday menu", about: "About", order: "How to order", contact: "Contact" };
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((entries) => entries.forEach((en) => {
       if (!en.isIntersecting) return;
