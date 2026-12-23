@@ -1,22 +1,12 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "DVrAkN9jXno",
-      "image": "images/pending/DVrAkN9jXno.jpg",
       "caption": "Custom Logo Cookies",
-      "alt": "Individually wrapped round sugar cookies printed with a business logo",
-      "category": "corporate",
-      "posted_on": "2026-03-09",
-      "original_text": "",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DVrAkN9jXno/"
-        }
-      ]
-    }
-  ],
-  "history": [
+      "decision": "approved",
+      "date": "2026-12-23T23:06:14.490Z"
+    },
     {
       "id": "DhQ_4HbyP5E",
       "caption": "Bluey Birthday Cake",
@@ -610,12 +600,6 @@
       "caption": "Leopard Forty Cake",
       "decision": "approved",
       "date": "2026-12-18T21:03:53.828Z"
-    },
-    {
-      "id": "DMfsra7sjF3",
-      "caption": "Vintage Yellow Bow Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:03:44.168Z"
     }
   ]
 }
