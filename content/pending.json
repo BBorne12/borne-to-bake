@@ -1,22 +1,12 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "DhYaPjSle3a",
-      "image": "images/pending/DhYaPjSle3a.jpg",
       "caption": "Grinch Birthday Cake",
-      "alt": "Green cake with red ruffle borders, Grinch and Cindy Lou edible toppers, a glittery Merry Birthday topper and a Grinch edible image",
-      "category": "cakes",
-      "posted_on": "2026-12-25",
-      "original_text": "Grinch themed birthday cake. Message to place your custom order",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DhYaPjSle3a/"
-        }
-      ]
-    }
-  ],
-  "history": [
+      "decision": "approved",
+      "date": "2026-12-26T17:05:20.029Z"
+    },
     {
       "id": "DhYamZaBl8e",
       "caption": "Jack Skellington Birthday Cake",
@@ -610,12 +600,6 @@
       "caption": "Under the Sea Two-Tier Wedding Cake",
       "decision": "approved",
       "date": "2026-12-18T21:04:36.206Z"
-    },
-    {
-      "id": "DLuqswOsFXr",
-      "caption": "Lindt Chocolate Birthday Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:04:12.079Z"
     }
   ]
 }
