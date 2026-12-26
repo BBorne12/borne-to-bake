@@ -1,25 +1,6 @@
 {
   "posts": [
     {
-      "id": "DhYamZaBl8e",
-      "image": "images/pending/DhYamZaBl8e.jpg",
-      "caption": "Jack Skellington Birthday Cake",
-      "alt": "Purple buttercream cake with black drip, a pink number 7 topper, Jack Skellington and Zero edible toppers and a Happy Birthday Jack edible image",
-      "category": "cakes",
-      "posted_on": "2026-12-25",
-      "original_text": "Jack Skellington themed birthday cake. Chocolate cake, edible image, icing drip, and custom made edible…",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DhYamZaBl8e/"
-        },
-        {
-          "network": "facebook",
-          "url": "https://www.facebook.com/TiffanyBornetoBake/"
-        }
-      ]
-    },
-    {
       "id": "DhYaPjSle3a",
       "image": "images/pending/DhYaPjSle3a.jpg",
       "caption": "Grinch Birthday Cake",
@@ -36,6 +17,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DhYamZaBl8e",
+      "caption": "Jack Skellington Birthday Cake",
+      "decision": "approved",
+      "date": "2026-12-26T17:05:12.555Z"
+    },
     {
       "id": "DVrAkN9jXno",
       "caption": "Custom Logo Cookies",
@@ -629,12 +616,6 @@
       "caption": "Lindt Chocolate Birthday Cake",
       "decision": "approved",
       "date": "2026-12-18T21:04:12.079Z"
-    },
-    {
-      "id": "DLxItHPM9NX",
-      "caption": "Leopard Forty Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:03:53.828Z"
     }
   ]
 }
