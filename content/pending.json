@@ -1,22 +1,12 @@
 {
-  "posts": [
+  "posts": [],
+  "history": [
     {
       "id": "DhdSEIKJ3a-",
-      "image": "images/pending/DhdSEIKJ3a-.jpg",
       "caption": "Red Velvet Christmas Cake",
-      "alt": "White frosted cake with red sprinkles, red dots and Christmas candy figures of a penguin, reindeer and Santa",
-      "category": "cakes",
-      "posted_on": "2026-12-27",
-      "original_text": "Red velvet Christmas cake",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DhdSEIKJ3a-/"
-        }
-      ]
-    }
-  ],
-  "history": [
+      "decision": "approved",
+      "date": "2026-12-28T12:36:41.249Z"
+    },
     {
       "id": "DhdRky0thwU",
       "caption": "Key Lime Pie",
@@ -610,12 +600,6 @@
       "caption": "Under the Sea Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T21:05:08.681Z"
-    },
-    {
-      "id": "DLdIHZ9ubEq",
-      "caption": "Frozen Snowflake Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:04:57.529Z"
     }
   ]
 }
