@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/dark-chocolate-cheesecake.jpg",
+    "caption": "Dark Chocolate Cheesecake",
+    "alt": "Dark chocolate ganache-coated cheesecake topped with chocolate curls on a silver board",
+    "category": "misc"
+  },
+  {
     "image": "images/gallery/grinch-birthday-cake.jpg",
     "caption": "Grinch Birthday Cake",
     "alt": "Green cake with red ruffle borders, Grinch and Cindy Lou edible toppers, a glittery Merry Birthday topper and a Grinch edible image",

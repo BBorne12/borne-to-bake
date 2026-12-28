@@ -16,21 +16,6 @@
       ]
     },
     {
-      "id": "DhdR2A1hGna",
-      "image": "images/pending/DhdR2A1hGna.jpg",
-      "caption": "Dark Chocolate Cheesecake",
-      "alt": "Dark chocolate ganache-coated cheesecake topped with chocolate curls on a silver board",
-      "category": "misc",
-      "posted_on": "2026-12-27",
-      "original_text": "Decadent dark chocolate cheesecake with dark chocolate crust and ganache coating",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DhdR2A1hGna/"
-        }
-      ]
-    },
-    {
       "id": "DhdRky0thwU",
       "image": "images/pending/DhdRky0thwU.jpg",
       "caption": "Key Lime Pie",
@@ -47,6 +32,12 @@
     }
   ],
   "history": [
+    {
+      "id": "DhdR2A1hGna",
+      "caption": "Dark Chocolate Cheesecake",
+      "decision": "approved",
+      "date": "2026-12-28T12:36:19.831Z"
+    },
     {
       "id": "DhYaPjSle3a",
       "caption": "Grinch Birthday Cake",
@@ -640,12 +631,6 @@
       "caption": "Mermaid Anchor Cupcakes",
       "decision": "approved",
       "date": "2026-12-18T21:04:45.472Z"
-    },
-    {
-      "id": "DLim8kaO8Df",
-      "caption": "Under the Sea Two-Tier Wedding Cake",
-      "decision": "approved",
-      "date": "2026-12-18T21:04:36.206Z"
     }
   ]
 }
