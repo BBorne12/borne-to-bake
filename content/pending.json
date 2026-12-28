@@ -14,24 +14,15 @@
           "url": "https://www.instagram.com/p/DhdSEIKJ3a-/"
         }
       ]
-    },
-    {
-      "id": "DhdRky0thwU",
-      "image": "images/pending/DhdRky0thwU.jpg",
-      "caption": "Key Lime Pie",
-      "alt": "Key lime pie with a graham cracker crust and whipped cream rosettes with lime zest around the edge",
-      "category": "pies",
-      "posted_on": "2026-12-27",
-      "original_text": "Key lime pie. Happy birthday, Carlos!",
-      "sources": [
-        {
-          "network": "instagram",
-          "url": "https://www.instagram.com/p/DhdRky0thwU/"
-        }
-      ]
     }
   ],
   "history": [
+    {
+      "id": "DhdRky0thwU",
+      "caption": "Key Lime Pie",
+      "decision": "approved",
+      "date": "2026-12-28T12:36:29.793Z"
+    },
     {
       "id": "DhdR2A1hGna",
       "caption": "Dark Chocolate Cheesecake",
@@ -625,12 +616,6 @@
       "caption": "Frozen Snowflake Cake",
       "decision": "approved",
       "date": "2026-12-18T21:04:57.529Z"
-    },
-    {
-      "id": "DLimId6OmAg",
-      "caption": "Mermaid Anchor Cupcakes",
-      "decision": "approved",
-      "date": "2026-12-18T21:04:45.472Z"
     }
   ]
 }

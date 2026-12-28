@@ -1,5 +1,11 @@
 [
   {
+    "image": "images/gallery/key-lime-pie-2.jpg",
+    "caption": "Key Lime Pie",
+    "alt": "Key lime pie with a graham cracker crust and whipped cream rosettes with lime zest around the edge",
+    "category": "pies"
+  },
+  {
     "image": "images/gallery/dark-chocolate-cheesecake.jpg",
     "caption": "Dark Chocolate Cheesecake",
     "alt": "Dark chocolate ganache-coated cheesecake topped with chocolate curls on a silver board",
