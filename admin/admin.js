@@ -385,7 +385,7 @@
     panel.replaceChildren();
     $(".savebar")?.remove();
     state.dirty = false;
-    ({ posts: renderPosts, gallery: renderGallery, text: renderText, settings: renderSettings, usage: renderUsage, history: renderHistory })[state.tab](panel);
+    ({ posts: renderPosts, gallery: renderGallery, text: renderText, settings: renderSettings, usage: renderUsage, history: renderHistory, quote: renderQuote })[state.tab](panel);
   }
 
   // ----- New posts -----------------------------------------------------------
@@ -466,6 +466,27 @@
       { path: "content/pending.json", text: toJson(pending) },
     ], "Got it, that one stays off the website.");
     render();
+  }
+
+  // ----- Quote form (trial) --------------------------------------------------
+
+  function renderQuote(panel) {
+    panel.append(
+      el("div", { class: "panel-head" }, el("h2", { text: "Request a quote form" })),
+      el("section", { class: "card" },
+        el("h3", { text: "Try it as a customer would" }),
+        el("p", { text: "This is a trial. The website doesn't link to it, and nothing you enter is sent or saved. After you press Send, you'll see the customer's thank-you message and what you would receive." }),
+        el("div", { class: "card-actions" },
+          el("a", { class: "btn btn-primary", href: "../quote/", target: "_blank", rel: "noopener", text: "Open step by step" }),
+          el("a", { class: "btn btn-ghost", href: "../quote/?view=page", target: "_blank", rel: "noopener", text: "Open all on one page" }))),
+      el("section", { class: "card" },
+        el("h3", { text: "Questions to think about" }),
+        el("ul", {},
+          ["Which layout do you like better? Try both on your phone.",
+            "Is anything missing that you always have to ask? Is anything not worth asking?",
+            "Should customers pick from a list of your flavors, or type their own?",
+            "Should it ask for a budget? It's optional now.",
+            "How soon should we promise you'll reply?"].map((t) => el("li", { text: t })))));
   }
 
   // ----- Gallery -------------------------------------------------------------

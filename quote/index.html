@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- TRIAL PAGE: not linked from the website and nothing is sent. Remove "noindex" at launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Request a Quote | Borne to Bake</title>
+  <link rel="icon" href="../images/logo-round.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patua+One&family=Nunito+Sans:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="quote.css">
+</head>
+<body class="quote-page">
+  <div class="trial-bar">
+    <p><strong>Trial page.</strong> Not open to customers yet. Nothing you enter is sent or saved.</p>
+    <div class="trial-switch" role="group" aria-label="Layout to try">
+      <button type="button" data-view="steps">Step by step</button>
+      <button type="button" data-view="page">All on one page</button>
+    </div>
+  </div>
+
+  <header class="quote-header">
+    <a href="../" class="brand">
+      <img src="../images/logo-round.webp" alt="" width="52" height="52">
+      <span>Borne to Bake</span>
+    </a>
+  </header>
+
+  <main class="quote-main">
+    <div id="ask">
+      <div class="section-head">
+        <p class="script">let's make something sweet</p>
+        <h1>Request a Quote</h1>
+        <p>Share the basics, about two minutes. Tiffany will follow up to work out the details with you.</p>
+      </div>
+
+      <ol class="progress" id="progress" aria-label="Progress">
+        <li><button type="button">Treats</button></li>
+        <li><button type="button">Event</button></li>
+        <li><button type="button">Ideas</button></li>
+        <li><button type="button">Contact</button></li>
+      </ol>
+
+      <form id="quote-form" novalidate>
+        <!-- 1 -->
+        <section class="step" aria-labelledby="s1">
+          <h2 id="s1" tabindex="-1">What can we bake for you?</h2>
+          <fieldset data-need="items">
+            <legend>Choose everything you're interested in</legend>
+            <div class="tiles">
+              <label class="tile"><input type="checkbox" name="items" value="Cake"><img src="../images/site/quote-cake.jpg" alt=""><span>Cake</span></label>
+              <label class="tile"><input type="checkbox" name="items" value="Cupcakes"><img src="../images/site/quote-cupcakes.jpg" alt=""><span>Cupcakes</span></label>
+              <label class="tile"><input type="checkbox" name="items" value="Cookies"><img src="../images/site/quote-cookies.jpg" alt=""><span>Cookies</span></label>
+              <label class="tile"><input type="checkbox" name="items" value="Pies"><img src="../images/site/quote-pies.jpg" alt=""><span>Pies</span></label>
+              <label class="tile"><input type="checkbox" name="items" value="Cheesecake or tart"><img src="../images/site/quote-tart.jpg" alt=""><span>Cheesecake or tart</span></label>
+              <label class="tile"><input type="checkbox" name="items" value="Something else / not sure"><img src="../images/site/quote-mix.jpg" alt=""><span>Something else or not sure</span></label>
+            </div>
+            <p class="error" hidden>Please choose at least one. "Not sure" is fine!</p>
+          </fieldset>
+          <fieldset data-need="occasion">
+            <legend>What's the occasion?</legend>
+            <div class="pills">
+              <label><input type="radio" name="occasion" value="Birthday"><span>Birthday</span></label>
+              <label><input type="radio" name="occasion" value="Wedding"><span>Wedding</span></label>
+              <label><input type="radio" name="occasion" value="Shower"><span>Baby or bridal shower</span></label>
+              <label><input type="radio" name="occasion" value="Graduation"><span>Graduation</span></label>
+              <label><input type="radio" name="occasion" value="Holiday"><span>Holiday</span></label>
+              <label><input type="radio" name="occasion" value="Corporate"><span>Work or corporate</span></label>
+              <label><input type="radio" name="occasion" value="Something else"><span>Something else</span></label>
+            </div>
+            <p class="error" hidden>Please choose an occasion.</p>
+          </fieldset>
+        </section>
+
+        <!-- 2 -->
+        <section class="step" aria-labelledby="s2">
+          <h2 id="s2" tabindex="-1">When and how much?</h2>
+          <div class="field" data-need="date">
+            <label for="date">What date do you need it?</label>
+            <input type="date" id="date" name="date">
+            <label class="check"><input type="checkbox" name="flexible" value="yes"> My date is flexible</label>
+            <p class="error" hidden>Please choose a date, today or later.</p>
+            <p class="note" id="soon" hidden>That's less than a week away. You can still send this, but <a href="../#contact">texting Tiffany</a> is the quickest way to find out if she can fit it in.</p>
+          </div>
+          <div class="field" data-need="guests">
+            <label for="guests">About how many people are you serving?</label>
+            <input type="number" id="guests" name="guests" min="1" max="5000" inputmode="numeric" placeholder="25">
+            <p class="hint">A rough number is fine.</p>
+            <p class="error" hidden>Please enter a rough number of people.</p>
+          </div>
+          <div class="field" id="quantities" hidden>
+            <p class="label">Know how many you want? <em>Optional</em></p>
+            <div class="qty" data-item="Cupcakes" hidden><label for="q-cup">Cupcakes</label><input id="q-cup" name="qty_Cupcakes" type="text" placeholder="2 dozen"></div>
+            <div class="qty" data-item="Cookies" hidden><label for="q-cook">Cookies</label><input id="q-cook" name="qty_Cookies" type="text" placeholder="3 dozen"></div>
+            <div class="qty" data-item="Pies" hidden><label for="q-pie">Pies</label><input id="q-pie" name="qty_Pies" type="text" placeholder="2 pies"></div>
+          </div>
+          <fieldset data-need="handoff">
+            <legend>Pickup or delivery?</legend>
+            <div class="pills">
+              <label><input type="radio" name="handoff" value="Pickup"><span>Pickup in southwest Carmel</span></label>
+              <label><input type="radio" name="handoff" value="Delivery"><span>Delivery (small fee)</span></label>
+              <label><input type="radio" name="handoff" value="Not sure"><span>Not sure yet</span></label>
+            </div>
+            <p class="error" hidden>Please choose one. "Not sure yet" is fine.</p>
+          </fieldset>
+          <div class="field" id="where" data-need="place" hidden>
+            <label for="place">Delivery town or ZIP code</label>
+            <input type="text" id="place" name="place" autocomplete="postal-code" placeholder="Zionsville">
+            <p class="error" hidden>Please add a town or ZIP code for delivery.</p>
+          </div>
+        </section>
+
+        <!-- 3 -->
+        <section class="step" aria-labelledby="s3">
+          <h2 id="s3" tabindex="-1">Tell us your ideas</h2>
+          <p class="step-intro">All optional. If you don't know yet, skip ahead and Tiffany will help.</p>
+          <div class="field">
+            <label for="ideas">Theme, colors or style</label>
+            <textarea id="ideas" name="ideas" rows="3" maxlength="1500" placeholder="Pastel butterflies, with &quot;Happy 7th Birthday Emma&quot; on top"></textarea>
+          </div>
+          <div class="field">
+            <label for="flavors">Flavors you'd like</label>
+            <input type="text" id="flavors" name="flavors" maxlength="300" placeholder="Chocolate cake with raspberry filling">
+          </div>
+          <div class="field">
+            <p class="label" id="photo-label">Inspiration photos <em>up to 3</em></p>
+            <div class="photos" id="photos">
+              <label class="add-photo" id="add-photo"><input type="file" id="photo-input" accept="image/*" multiple aria-labelledby="photo-label"><span aria-hidden="true">+</span> Add photos</label>
+            </div>
+            <p class="error" id="photo-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="allergies">Allergies or dietary needs</label>
+            <input type="text" id="allergies" name="allergies" maxlength="300" placeholder="Gluten-free, vegan, nut allergy">
+          </div>
+          <div class="field">
+            <label for="budget">Budget, if you have one in mind</label>
+            <input type="text" id="budget" name="budget" maxlength="100">
+            <p class="hint">Helps Tiffany suggest a size and design that fit.</p>
+          </div>
+        </section>
+
+        <!-- 4 -->
+        <section class="step" aria-labelledby="s4">
+          <h2 id="s4" tabindex="-1">How can Tiffany reach you?</h2>
+          <div class="field" data-need="name">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" maxlength="120">
+            <p class="error" hidden>Please add your name.</p>
+          </div>
+          <div class="field" id="company-field" hidden>
+            <label for="company">Company <em>Optional</em></label>
+            <input type="text" id="company" name="company" autocomplete="organization" maxlength="120">
+          </div>
+          <fieldset>
+            <legend>Best way to follow up</legend>
+            <div class="pills">
+              <label><input type="radio" name="contact" value="Text" checked><span>Text</span></label>
+              <label><input type="radio" name="contact" value="Call"><span>Call</span></label>
+              <label><input type="radio" name="contact" value="Email"><span>Email</span></label>
+            </div>
+          </fieldset>
+          <div class="field" data-need="phone">
+            <label for="phone">Phone number <em id="phone-opt" hidden>Optional</em></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="30">
+            <p class="error" hidden>Please add a 10-digit phone number.</p>
+          </div>
+          <div class="field" data-need="email">
+            <label for="email">Email <em id="email-opt">Optional</em></label>
+            <input type="email" id="email" name="email" autocomplete="email" maxlength="200">
+            <p class="error" hidden>Please add a valid email address.</p>
+          </div>
+          <p class="note">This is a request, not an order. Your date is held once you and Tiffany agree on the details and payment is made.</p>
+        </section>
+
+        <div class="step-nav">
+          <button type="button" class="btn btn-outline" id="back">Back</button>
+          <button type="submit" class="btn btn-primary" id="next">Next</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- After sending -->
+    <div id="done" hidden>
+      <div class="section-head">
+        <p class="script">thank you!</p>
+        <h1 id="done-title" tabindex="-1"></h1>
+        <p id="done-text"></p>
+      </div>
+      <ol class="next-steps">
+        <li><strong>Tiffany reviews your request</strong> and checks her calendar for your date.</li>
+        <li><strong>She contacts you</strong> to talk through the design, flavors and finishing touches.</li>
+        <li><strong>You get your quote.</strong> Your date is held once you approve it and pay.</li>
+      </ol>
+      <p class="done-more">Need to add something? <a href="../#contact">Text or email us</a> any time.</p>
+
+      <section class="preview" aria-labelledby="preview-title">
+        <p class="preview-tag">Trial only: customers won't see this part</p>
+        <h2 id="preview-title">What Tiffany would receive</h2>
+        <dl id="summary"></dl>
+        <div class="photos" id="summary-photos"></div>
+        <button type="button" class="btn btn-outline" id="again">Try it again</button>
+      </section>
+    </div>
+  </main>
+
+  <script src="quote.js"></script>
+</body>
+</html>

@@ -34,6 +34,7 @@ to a Google Apps Script service that checks the PIN and holds the GitHub key; se
 - `stats.js`: sends visit statistics to the admin service (only on bornetobakebakery.com)
 - `images/gallery/`: gallery photos. `images/pending/`: photos waiting for review.
   `images/site/`: photos uploaded in the portal.
+- `quote/`: trial "Request a Quote" form. Opened from the portal only; nothing is sent or saved yet
 - `admin/`: the admin portal
 - `.instagram-sync.json`: posts already looked at by the nightly check
 
