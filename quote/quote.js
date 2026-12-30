@@ -1,5 +1,5 @@
 /* Request a Quote: TRIAL. Nothing is sent or saved; "Send" only shows the confirmation and a
- * preview of what Tiffany would receive. Add ?view=page to open the one-page layout. */
+ * preview of what Tiffany would receive. */
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
@@ -8,7 +8,6 @@
   const steps = $$(".step");
   const progress = $$("#progress li");
   const MAX_PHOTOS = 3;
-  let view = new URLSearchParams(location.search).get("view") === "page" ? "page" : "steps";
   let current = 0;
   let reached = 0;
   let photos = []; // {file, url}
@@ -74,18 +73,15 @@
   }
 
   function draw(focus) {
-    const paged = view === "steps";
-    steps.forEach((s, i) => (s.hidden = paged && i !== current));
-    $("#progress").hidden = !paged;
+    steps.forEach((s, i) => (s.hidden = i !== current));
     progress.forEach((li, i) => {
       li.classList.toggle("is-done", i < current);
       li.toggleAttribute("aria-current", i === current);
       if (i === current) li.setAttribute("aria-current", "step");
       $("button", li).disabled = i > reached;
     });
-    $("#back").hidden = !paged || current === 0;
-    $("#next").textContent = paged && current < steps.length - 1 ? "Next" : "Send my request";
-    $$("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+    $("#back").hidden = current === 0;
+    $("#next").textContent = current < steps.length - 1 ? "Next" : "Send my request";
     if (focus) {
       $("h2", steps[current]).focus({ preventScroll: true });
       $("#progress").scrollIntoView({ block: "start" });
@@ -96,12 +92,12 @@
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    const last = view === "page" || current === steps.length - 1;
+    const last = current === steps.length - 1;
     // Sending checks everything, in case an earlier answer was changed
     for (const i of last ? steps.keys() : [current]) {
       const bad = validate(steps[i]);
       if (bad) {
-        if (view === "steps" && i !== current) go(i);
+        if (i !== current) go(i);
         return showProblem(bad);
       }
     }
@@ -114,7 +110,6 @@
     if (i > current) { const bad = validate(steps[current]); if (bad) return showProblem(bad); }
     go(i);
   }));
-  $$("[data-view]").forEach((b) => b.addEventListener("click", () => { view = b.dataset.view; draw(false); }));
 
   // ----- Photos (kept in this browser tab only)
   $("#photo-input").addEventListener("change", (e) => {

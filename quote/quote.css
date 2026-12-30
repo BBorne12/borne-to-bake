@@ -3,13 +3,10 @@
 .quote-page { min-height: 100vh; }
 
 .trial-bar {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem 1.5rem;
+  text-align: center;
   background: var(--brown); color: var(--cream); padding: .6rem 1.25rem; font-size: .9rem;
 }
 .trial-bar p { margin: 0; }
-.trial-switch { display: flex; border: 1px solid rgba(246,234,210,.45); border-radius: 999px; overflow: hidden; }
-.trial-switch button { font: inherit; font-weight: 700; background: none; color: inherit; border: 0; padding: .4em 1em; cursor: pointer; white-space: nowrap; }
-.trial-switch button[aria-pressed="true"] { background: var(--gold); color: var(--brown); }
 
 .quote-header { width: min(720px, 100% - 2.5rem); margin: 0 auto; padding: 1.25rem 0 0; display: flex; justify-content: center; }
 .quote-main { width: min(720px, 100% - 2.5rem); margin: 0 auto; padding: 1.75rem 0 5rem; }
@@ -55,8 +52,8 @@
 /* Photo tiles */
 .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; }
 .tile { position: relative; cursor: pointer; border-radius: 14px; overflow: hidden; border: 3px solid transparent; background: var(--cream); display: flex; flex-direction: column; }
-.tile img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
-.tile span { padding: .6rem .5rem; text-align: center; font-weight: 700; line-height: 1.25; flex: 1; display: grid; place-items: center; }
+.tile img { width: 100%; height: auto; padding: 1.1rem 1.1rem .2rem; max-width: 170px; margin-inline: auto; }
+.tile span { padding: .5rem .5rem .8rem; text-align: center; font-weight: 700; line-height: 1.25; flex: 1; display: grid; place-items: center; }
 .tile input { position: absolute; top: .6rem; right: .6rem; width: 1.5rem; height: 1.5rem; margin: 0; accent-color: var(--copper-dark); cursor: pointer; }
 .tile:has(:checked) { border-color: var(--copper-dark); }
 .tile:hover { background: #f1dfbd; }
