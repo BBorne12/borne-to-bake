@@ -527,7 +527,7 @@
           } }),
           state.quotesSheet ? el("a", { class: "btn btn-ghost btn-small", href: state.quotesSheet, target: "_blank", rel: "noopener", text: "Open the sheet ↗" }) : null)),
       el("div", { class: "card trial-note" },
-        el("p", { text: "The form is in trial: customers can't find it on the website yet. Requests you send from it show up here and in your email." }),
+        el("p", { text: "Customers can open the form from the website. Each request shows up here and is emailed to you." }),
         el("a", { class: "btn btn-primary btn-small", href: "../quote/" + (MOCK ? "?mock" : ""), target: "_blank", rel: "noopener", text: "Open the quote form" })));
 
     if (state.quotesError) return panel.append(el("p", { class: "empty", text: state.quotesError }));
