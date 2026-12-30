@@ -62,6 +62,21 @@ Give Claude the **Web app URL** and the **RECOVERY_KEY**. Claude will:
 - save the URL and key in `tools/admin-backend/.recovery.json` on this computer only. The file is
   never committed.
 
+## 7. Switch on quote requests
+
+The form at `/quote/` sends requests to the same service. They are stored in a private Google
+Sheet and Drive folder in your account, and emailed to Tiffany.
+
+1. In the *Borne to Bake admin* project at [script.google.com](https://script.google.com), replace
+   everything in `Code.gs` with the current [Code.gs](Code.gs), then **Save**.
+2. Pick **setupQuotes** at the top and click **Run**. Google asks for new permissions: sending email
+   as you (the alerts and confirmations) and using Google Drive (the photos). The log shows the new
+   sheet and folder, and a test email goes to Tiffany.
+3. **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**. The URL stays the same.
+   Opening it should show `"version":2`.
+
+To send the alerts somewhere else, add a Script Property `QUOTE_EMAIL` with the address.
+
 ## Later
 
 - **Change the PIN:** in the portal under **Settings → Change the PIN**, or ask Claude

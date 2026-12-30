@@ -26,7 +26,7 @@
 /* Steps */
 .step { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(1.4rem, 4vw, 2.25rem); }
 .step + .step { margin-top: 1.25rem; }
-.step h2, .preview h2 { font-size: 1.6rem; margin-bottom: 1.1rem; }
+.step h2 { font-size: 1.6rem; margin-bottom: 1.1rem; }
 .step h2:focus, #done-title:focus { outline: none; }
 .step-intro { margin: -.6rem 0 1.25rem; }
 .quote-main fieldset { border: 0; margin: 0 0 1.75rem; padding: 0; min-width: 0; }
@@ -80,25 +80,20 @@
 .add-photo:focus-within { outline: 3px solid var(--gold); outline-offset: 2px; }
 
 .step-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
-.step-nav .btn, .preview .btn { font: inherit; font-weight: 700; cursor: pointer; }
-.step-nav .btn-outline, .preview .btn-outline { background: transparent; }
-.step-nav .btn-outline:hover, .preview .btn-outline:hover { background: var(--brown); }
+.step-nav .btn { font: inherit; font-weight: 700; cursor: pointer; }
+.step-nav .btn-outline { background: transparent; }
+.step-nav .btn-outline:hover { background: var(--brown); }
 #next { margin-left: auto; }
+.step-nav .btn:disabled { opacity: .6; cursor: default; transform: none; }
+.send-error { background: #fbe9e7; border-radius: 10px; padding: .85rem 1rem; margin-top: 1.25rem; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 /* Confirmation */
 .next-steps { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.6rem 1.75rem 1.6rem 3rem; margin: 0; display: grid; gap: .8rem; }
 .next-steps li::marker { font-family: var(--font-display); color: var(--copper-dark); }
 .done-more { text-align: center; margin: 1.5rem 0 0; }
-.preview { margin-top: 2.5rem; padding: 1.5rem; border: 2px dashed var(--copper); border-radius: var(--radius); }
-.preview-tag { margin: 0 0 .4rem; font-weight: 700; font-size: .9rem; color: var(--copper-dark); }
-.preview dl { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: .45rem 1rem; margin: 0 0 1.25rem; }
-.preview dt { font-weight: 700; }
-.preview dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
-.preview .btn { margin-top: 1.25rem; }
 
 @media (max-width: 520px) {
   .tiles { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
-  .preview dl { grid-template-columns: 1fr; gap: 0; }
-  .preview dd { margin-bottom: .6rem; }
   .step-nav .btn { flex: 1; padding-inline: .8em; }
 }

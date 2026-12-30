@@ -1,5 +1,6 @@
-/* Request a Quote: TRIAL. Nothing is sent or saved; "Send" only shows the confirmation and a
- * preview of what Tiffany would receive. */
+/* Request a Quote. Sends the request to the admin service (tools/admin-backend/Code.gs, action
+ * "quote"), which stores it privately and emails Tiffany. On localhost, or with ?mock, nothing is
+ * sent; the request is printed in the browser console instead. */
 (() => {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
@@ -8,9 +9,14 @@
   const steps = $$(".step");
   const progress = $$("#progress li");
   const MAX_PHOTOS = 3;
+  const BACKEND_URL = "https://script.google.com/macros/s/AKfycbw4rrCc-4eQHBXuqrqN6T1ZB_4MLBSumP7KQdiA8Yzg4ptUNS5CyA6CsVogHUG0Re6k/exec"; // same as admin/config.js
+  const MOCK = new URLSearchParams(location.search).has("mock") || location.hostname === "localhost";
+  // One id per request, so a retry after a dropped connection doesn't send it twice
+  const requestId = [...crypto.getRandomValues(new Uint8Array(12))].map((b) => b.toString(16).padStart(2, "0")).join("");
   let current = 0;
   let reached = 0;
-  let photos = []; // {file, url}
+  let photos = []; // JPEG data URLs
+  let sending = false;
 
   const val = (name) => String(new FormData(form).get(name) || "").trim();
   const picked = () => new FormData(form).getAll("items");
@@ -92,6 +98,8 @@
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
+    if (sending) return;
+    $("#send-error").hidden = true;
     const last = current === steps.length - 1;
     // Sending checks everything, in case an earlier answer was changed
     for (const i of last ? steps.keys() : [current]) {
@@ -101,7 +109,7 @@
         return showProblem(bad);
       }
     }
-    if (last) finish(); else go(current + 1);
+    if (last) send(); else go(current + 1);
   });
   form.addEventListener("input", refresh);
   form.addEventListener("change", refresh);
@@ -111,22 +119,47 @@
     go(i);
   }));
 
-  // ----- Photos (kept in this browser tab only)
-  $("#photo-input").addEventListener("change", (e) => {
+  // ----- Photos (made smaller here, sent with the request)
+  function shrink(file, max = 1600) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      const url = URL.createObjectURL(file);
+      img.onload = () => {
+        const scale = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+        const c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round(img.naturalWidth * scale));
+        c.height = Math.max(1, Math.round(img.naturalHeight * scale));
+        const ctx = c.getContext("2d");
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        resolve(c.toDataURL("image/jpeg", 0.8));
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("unreadable")); };
+      img.src = url;
+    });
+  }
+
+  $("#photo-input").addEventListener("change", async (e) => {
     const files = [...e.target.files];
     e.target.value = "";
-    const images = files.filter((f) => f.type.startsWith("image/"));
-    const room = MAX_PHOTOS - photos.length;
-    photos.push(...images.slice(0, room).map((file) => ({ file, url: URL.createObjectURL(file) })));
-    const err = $("#photo-error");
-    err.textContent = images.length < files.length ? "Only photos can be added here." : images.length > room ? `You can add up to ${MAX_PHOTOS} photos.` : "";
-    err.hidden = !err.textContent;
-    drawPhotos();
+    let problem = "";
+    for (const file of files) {
+      if (photos.length >= MAX_PHOTOS) { problem = `You can add up to ${MAX_PHOTOS} photos.`; break; }
+      try {
+        const small = await shrink(file);
+        if (photos.length < MAX_PHOTOS) photos.push(small);
+      } catch (err) { problem = `We couldn't open "${file.name}". Please try a JPG or PNG photo.`; }
+      drawPhotos();
+    }
+    $("#photo-error").textContent = problem;
+    $("#photo-error").hidden = !problem;
   });
 
   function photoImg(p, i) {
     const img = new Image();
-    img.src = p.url;
+    img.src = p;
     img.alt = `Inspiration photo ${i + 1}`;
     const box = document.createElement("div");
     box.className = "photo";
@@ -143,7 +176,6 @@
       x.textContent = "×";
       x.setAttribute("aria-label", `Remove photo ${i + 1}`);
       x.addEventListener("click", () => {
-        URL.revokeObjectURL(p.url);
         photos.splice(i, 1);
         $("#photo-error").hidden = true;
         drawPhotos();
@@ -154,56 +186,67 @@
     $("#add-photo").hidden = photos.length >= MAX_PHOTOS;
   }
 
-  // ----- Confirmation
-  function finish() {
-    const how = { Text: "text you", Call: "call you", Email: "email you" }[val("contact")];
-    const day = chosenDate().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
-    $("#done-title").textContent = `We've got your request, ${val("name").split(/\s+/)[0]}!`;
-    $("#done-text").textContent = `Tiffany will ${how} to go over the details and put together your quote.`;
+  // ----- Sending
+  async function post(body) {
+    if (MOCK) {
+      console.log("Quote request (test mode, not sent)", body);
+      await new Promise((r) => setTimeout(r, 400));
+      return { ok: true, copied: !!body.form.email };
+    }
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 90000);
+    try {
+      // No Content-Type header: keeps this a "simple" request that Apps Script accepts
+      const res = await fetch(BACKEND_URL, { method: "POST", body: JSON.stringify(body), signal: ctrl.signal });
+      return await res.json();
+    } finally { clearTimeout(timer); }
+  }
 
-    const p = digits(val("phone"));
-    const qty = ["Cupcakes", "Cookies", "Pies"].filter((i) => picked().includes(i) && val("qty_" + i)).map((i) => `${i}: ${val("qty_" + i)}`);
-    const rows = [
-      ["Name", val("name")],
-      ["Company", val("occasion") === "Corporate" ? val("company") : ""],
-      ["Follow up by", val("contact")],
-      ["Phone", p ? `(${p.slice(0, 3)}) ${p.slice(3, 6)}-${p.slice(6)}` : ""],
-      ["Email", val("email")],
-      ["Interested in", picked().join(", ")],
-      ["Occasion", val("occasion")],
-      ["Date", day + (val("flexible") ? " (flexible)" : "")],
-      ["Serving", "About " + val("guests")],
-      ["Quantities", qty.join("\n")],
-      ["Pickup/delivery", val("handoff") + (val("handoff") === "Delivery" ? ` to ${val("place")}` : "")],
-      ["Ideas", val("ideas")],
-      ["Flavors", val("flavors")],
-      ["Allergies/dietary", val("allergies")],
-      ["Budget", val("budget")],
-    ];
-    $("#summary").replaceChildren(...rows.filter((r) => r[1]).flatMap(([k, v]) => {
-      const dt = document.createElement("dt"), dd = document.createElement("dd");
-      dt.textContent = k; dd.textContent = v;
-      return [dt, dd];
-    }));
-    $("#summary-photos").replaceChildren(...photos.map(photoImg));
+  async function send() {
+    const items = picked();
+    const quantities = {};
+    $$(".qty").forEach((q) => { const v = val("qty_" + q.dataset.item); if (v && items.includes(q.dataset.item)) quantities[q.dataset.item] = v; });
+    const answers = {
+      items, quantities, flexible: !!val("flexible"),
+      company: val("occasion") === "Corporate" ? val("company") : "",
+      place: val("handoff") === "Delivery" ? val("place") : "",
+    };
+    ["occasion", "date", "guests", "handoff", "ideas", "flavors", "allergies", "budget", "name", "contact", "phone", "email"]
+      .forEach((k) => (answers[k] = val(k)));
+
+    sending = true;
+    $("#next").disabled = $("#back").disabled = true;
+    $("#next").textContent = "Sending…";
+    let out;
+    try {
+      out = await post({ action: "quote", id: requestId, form: answers, photos: photos.map((p) => p.split(",")[1]), trap: val("leave_empty") });
+    } catch (err) { out = { ok: false }; }
+    sending = false;
+    $("#next").disabled = $("#back").disabled = false;
+    draw(false);
+    if (out.ok) return finish(out.copied);
+
+    const box = $("#send-error");
+    const link = document.createElement("a");
+    link.href = "../#contact";
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "text or email Tiffany";
+    box.replaceChildren((out.message || "Sorry, your request didn't go through. Please try again in a moment.") + " Your answers are still here. You can also ", link, ".");
+    box.hidden = false;
+    box.scrollIntoView({ block: "center" });
+  }
+
+  function finish(copied) {
+    const how = { Text: "text you", Call: "call you", Email: "email you" }[val("contact")];
+    $("#done-title").textContent = `We've got your request, ${val("name").split(/\s+/)[0]}!`;
+    $("#done-text").textContent = `Tiffany will ${how} to go over the details and put together your quote.` +
+      (copied ? " We've also emailed you a confirmation." : "");
     $("#ask").hidden = true;
     $("#done").hidden = false;
     $("#done-title").focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }
-
-  $("#again").addEventListener("click", () => {
-    form.reset();
-    photos.forEach((p) => URL.revokeObjectURL(p.url));
-    photos = [];
-    drawPhotos();
-    current = reached = 0;
-    $("#done").hidden = true;
-    $("#ask").hidden = false;
-    refresh();
-    draw(false);
-    window.scrollTo(0, 0);
-  });
 
   const t = today();
   $("#date").min = [t.getFullYear(), String(t.getMonth() + 1).padStart(2, "0"), String(t.getDate()).padStart(2, "0")].join("-");

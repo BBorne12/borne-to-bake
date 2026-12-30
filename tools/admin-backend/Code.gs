@@ -23,6 +23,12 @@
  * They are stored in a Google Sheet in this account and summarized in the portal's
  * "Site usage" tab. Rows older than KEEP_DAYS are deleted.
  *
+ * Quote requests: the form at /quote/ sends requests here with action "quote". They are stored in
+ * a private Google Sheet, with photos in a private Drive folder, both in this account, and shown
+ * in the portal's "Quote requests" tab. Tiffany gets an email for each one. Optional properties:
+ *   QUOTE_EMAIL       where new requests are emailed (default below)
+ *   QUOTES_SHEET_ID, QUOTES_FOLDER_ID   created automatically by setupQuotes
+ *
  * See SETUP.md in this folder.
  */
 
@@ -30,6 +36,9 @@ const SESSION_SECONDS = 6 * 60 * 60;   // CacheService maximum
 const MAX_FAILS = 5;
 const LOCK_SECONDS = 60 * 60;
 const KEEP_DAYS = 400;
+const VERSION = 2;                     // shown at the /exec address, to check which code is live
+const QUOTE_EMAIL_DEFAULT = 'tiffanybornetobake@gmail.com';
+const SITE = 'https://bornetobakebakery.com';
 const TZ = 'America/Indiana/Indianapolis';
 
 // Files the portal may change. Everything else in the repo is off limits.
@@ -42,7 +51,7 @@ const WRITABLE = [
 const READABLE = ['index.html', 'script.js', 'content/gallery.json', 'content/pending.json'];
 
 function doGet() {
-  return json_({ ok: true, service: 'Borne to Bake admin backend' });
+  return json_({ ok: true, service: 'Borne to Bake admin backend', version: VERSION });
 }
 
 function doPost(e) {
@@ -54,6 +63,7 @@ function doPost(e) {
   }
   try {
     if (req.action === 'track') return json_(track_(req));
+    if (req.action === 'quote') return json_(quote_(req));
     if (req.action === 'login') return json_(login_(String(req.pin || '')));
     if (req.action === 'recover') return json_(recover_(req));
     if (!validSession_(req.session)) return json_({ ok: false, error: 'signed_out' });
@@ -65,6 +75,10 @@ function doPost(e) {
       case 'status': return json_(status_());
       case 'changePin': return json_(changePin_(String(req.current || ''), String(req.next || '')));
       case 'stats': return json_(stats_(Number(req.days) || 30));
+      case 'quotes': return json_(quotes_());
+      case 'quotePhoto': return json_(quotePhoto_(req));
+      case 'quoteUpdate': return json_(quoteUpdate_(req));
+      case 'quoteDelete': return json_(quoteDelete_(req));
       case 'logout':
         CacheService.getScriptCache().remove('sess_' + req.session);
         return json_({ ok: true });
@@ -539,4 +553,282 @@ function stats_(days) {
       };
     }),
   };
+}
+
+// ---------------------------------------------------------------------------
+// Quote requests
+// ---------------------------------------------------------------------------
+
+const QUOTE_COLS = ['Received', 'Status', 'Private notes', 'Name', 'Follow up by', 'Phone', 'Email', 'Treats',
+  'Occasion', 'Date needed', 'Serving', 'Pickup or delivery', 'Ideas', 'Flavors', 'Allergies', 'Budget',
+  'Photos', 'ID', 'Data'];
+const Q_STATUS = 2, Q_NOTES = 3, Q_ID = 18, Q_DATA = 19; // column numbers
+const QUOTE_STATUSES = ['New', 'Contacted', 'Quoted', 'Booked', 'Declined', 'Possible spam'];
+const QUOTE_ITEMS = ['Cake', 'Cupcakes', 'Cookies', 'Pies', 'Cheesecake or tart', 'Something else / not sure'];
+const QUOTE_OCCASIONS = ['Birthday', 'Wedding', 'Shower', 'Graduation', 'Holiday', 'Corporate', 'Something else'];
+const QUOTE_MAX_PHOTOS = 3;
+const QUOTE_PHOTO_CHARS = 4 * 1024 * 1024; // base64 characters, about 3 MB
+// Limits against abuse. Gmail lets a script send to 100 addresses a day; past the email limits a
+// request is still stored and shown in the portal.
+const QUOTES_PER_HOUR = 30;
+const ALERTS_PER_6H = 15;
+const COPIES_PER_6H = 9;
+
+/** Run once from the editor: approves the permissions, makes the sheet and folder, sends a test email. */
+function setupQuotes() {
+  const book = quoteBook_();
+  const folder = quoteFolder_();
+  MailApp.sendEmail(quoteEmail_(), 'Quote requests are set up',
+    'This is a test. New quote requests from the Borne to Bake website will be emailed to this address.',
+    { name: 'Borne to Bake website' });
+  Logger.log('Quote requests sheet: ' + book.getUrl());
+  Logger.log('Photo folder: ' + folder.getUrl());
+  Logger.log('Test email sent to ' + quoteEmail_());
+}
+
+function quoteEmail_() { return prop_('QUOTE_EMAIL', true) || QUOTE_EMAIL_DEFAULT; }
+
+function quoteBook_() {
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty('QUOTES_SHEET_ID');
+  if (id) return SpreadsheetApp.openById(id);
+  const book = SpreadsheetApp.create('Borne to Bake – quote requests');
+  const sh = book.getSheets()[0].setName('Requests');
+  sh.appendRow(QUOTE_COLS);
+  sh.setFrozenRows(1);
+  sh.hideColumns(Q_ID, 2);
+  props.setProperty('QUOTES_SHEET_ID', book.getId());
+  return book;
+}
+
+function quoteFolder_() {
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty('QUOTES_FOLDER_ID');
+  if (id) return DriveApp.getFolderById(id);
+  const folder = DriveApp.createFolder('Borne to Bake – quote request photos');
+  props.setProperty('QUOTES_FOLDER_ID', folder.getId());
+  return folder;
+}
+
+const quoteSheet_ = () => quoteBook_().getSheetByName('Requests');
+const line_ = (v, n) => clip_(v, n).replace(/\s+/g, ' ').trim();
+// A leading ' makes Sheets keep the text as typed, so nobody can submit a formula.
+const text_ = (v) => (v === '' || v === undefined || v === null ? '' : "'" + v);
+
+/** Checks and tidies what the form sent. Returns null if something required is missing. */
+function cleanQuote_(f) {
+  f = f && typeof f === 'object' ? f : {};
+  const one = (v, list) => (list.indexOf(v) >= 0 ? v : '');
+  const q = {
+    name: line_(f.name, 120),
+    company: line_(f.company, 120),
+    contact: one(f.contact, ['Text', 'Call', 'Email']),
+    phone: clip_(f.phone, 40).replace(/\D/g, '').replace(/^1(?=\d{10}$)/, ''),
+    email: line_(f.email, 200),
+    items: QUOTE_ITEMS.filter(i => Array.isArray(f.items) && f.items.indexOf(i) >= 0),
+    occasion: one(f.occasion, QUOTE_OCCASIONS),
+    date: /^20\d\d-\d\d-\d\d$/.test(f.date) && !isNaN(new Date(f.date)) ? f.date : '',
+    flexible: f.flexible === true,
+    guests: Math.round(Number(f.guests)) || 0,
+    quantities: {},
+    handoff: one(f.handoff, ['Pickup', 'Delivery', 'Not sure']),
+    place: line_(f.place, 120),
+    ideas: clip_(f.ideas, 1500).trim(),
+    flavors: line_(f.flavors, 300),
+    allergies: line_(f.allergies, 300),
+    budget: line_(f.budget, 100),
+  };
+  ['Cupcakes', 'Cookies', 'Pies'].forEach(i => {
+    const v = f.quantities && line_(f.quantities[i], 60);
+    if (v && q.items.indexOf(i) >= 0) q.quantities[i] = v;
+  });
+  const emailOk = /^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]+$/.test(q.email);
+  if (q.email && !emailOk) return null;
+  if (q.phone && q.phone.length !== 10) return null;
+  if (!q.name || !q.contact || !q.items.length || !q.occasion || !q.date || !q.handoff) return null;
+  if (q.guests < 1 || q.guests > 5000) return null;
+  if (q.contact === 'Email' ? !q.email : !q.phone) return null;
+  return q;
+}
+
+/** Counts one more use of a limit. False when the limit is already reached. */
+function underLimit_(key, max, seconds) {
+  const cache = CacheService.getScriptCache();
+  const start = Math.floor(Date.now() / 1000 / seconds);
+  const k = 'q_' + key + '_' + start;
+  const n = Number(cache.get(k) || 0);
+  if (n >= max) return false;
+  cache.put(k, String(n + 1), Math.min(seconds, 21600));
+  return true;
+}
+
+/**
+ * From the public form (no PIN; it can only add a request):
+ * { action: "quote", id, form: {...}, photos: [base64 JPEG], trap }
+ * Sending the same id again (a retry after a lost connection) does not add a second request.
+ */
+function quote_(req) {
+  if (!idOk_(req.id)) return { ok: false, error: 'bad_request' };
+  const q = cleanQuote_(req.form);
+  if (!q) return { ok: false, error: 'incomplete', message: 'Some answers are missing. Please check them and try again.' };
+  const photos = (Array.isArray(req.photos) ? req.photos : []).slice(0, QUOTE_MAX_PHOTOS);
+  if (photos.some(p => typeof p !== 'string' || p.length > QUOTE_PHOTO_CHARS || p.indexOf('/9j/') !== 0)) {
+    return { ok: false, error: 'bad_photo', message: 'One of the photos could not be used. Please remove it and try again.' };
+  }
+  const suspect = !!req.trap; // a hidden box that people never see, but many spam programs fill in
+
+  let blobs = [];
+  let saveNote = '';
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(20000)) return { ok: false, error: 'busy' };
+  try {
+    const sh = quoteSheet_();
+    if (quoteRow_(sh, req.id)) return { ok: true, repeat: true };
+    if (!underLimit_('hour', QUOTES_PER_HOUR, 3600)) return { ok: false, error: 'limit' };
+    q.id = req.id;
+    q.received = new Date().toISOString();
+    q.photos = [];
+    try {
+      blobs = photos.map((p, i) => Utilities.newBlob(Utilities.base64Decode(p), 'image/jpeg',
+        q.received.slice(0, 10) + ' ' + q.name.replace(/[^\w -]/g, '').slice(0, 40) + ' ' + (i + 1) + '.jpg'));
+      if (blobs.length) {
+        const folder = quoteFolder_();
+        blobs.forEach(b => q.photos.push(folder.createFile(b).getId()));
+      }
+    } catch (err) {
+      // Never lose the request because of a photo
+      console.error(err && err.stack || err);
+      saveNote = 'Some photos could not be saved.';
+    }
+    const where = q.handoff + (q.handoff === 'Delivery' && q.place ? ' to ' + q.place : '');
+    const status = suspect ? 'Possible spam' : 'New';
+    const row = [new Date(q.received), status, text_(saveNote), text_(q.name + (q.company ? ' (' + q.company + ')' : '')), q.contact,
+      text_(fmtPhone_(q.phone)), text_(q.email), q.items.join(', '), q.occasion, text_(q.date + (q.flexible ? ' (flexible)' : '')),
+      q.guests, text_(where), text_(q.ideas), text_(q.flavors), text_(q.allergies), text_(q.budget),
+      q.photos.length, text_(q.id), text_(JSON.stringify(q))];
+    sh.getRange(sh.getLastRow() + 1, 1, 1, QUOTE_COLS.length).setValues([row]);
+  } finally {
+    lock.releaseLock();
+  }
+
+  // The request is safely stored; an email problem must not look like a failure to the customer.
+  let copied = false;
+  if (!suspect) {
+    try { if (underLimit_('alerts', ALERTS_PER_6H, 21600)) notifyTiffany_(q, blobs, saveNote); } catch (err) { console.error('Notification failed: ' + err); }
+    try { copied = copyToCustomer_(q); } catch (err) { console.error('Customer copy failed: ' + err); }
+  }
+  return { ok: true, copied: copied };
+}
+
+const fmtPhone_ = (p) => (p ? '(' + p.slice(0, 3) + ') ' + p.slice(3, 6) + '-' + p.slice(6) : '');
+const fmtDay_ = (d) => Utilities.formatDate(new Date(d + 'T12:00:00Z'), 'UTC', 'EEEE, MMMM d, yyyy');
+
+function notifyTiffany_(q, blobs, saveNote) {
+  const qty = Object.keys(q.quantities).map(k => k + ': ' + q.quantities[k]).join(', ');
+  const rows = [
+    ['Name', q.name], ['Company', q.company], ['Follow up by', q.contact], ['Phone', fmtPhone_(q.phone)], ['Email', q.email], null,
+    ['Interested in', q.items.join(', ')], ['Occasion', q.occasion], ['Date', fmtDay_(q.date) + (q.flexible ? ' (flexible)' : '')],
+    ['Serving', 'About ' + q.guests], ['Quantities', qty],
+    ['Pickup or delivery', q.handoff + (q.handoff === 'Delivery' && q.place ? ' to ' + q.place : '')], null,
+    ['Ideas', q.ideas], ['Flavors', q.flavors], ['Allergies or dietary needs', q.allergies], ['Budget', q.budget],
+    ['Photos', saveNote || (q.photos.length ? q.photos.length + ' attached' : '')],
+  ];
+  const body = rows.filter(r => !r || r[1]).map(r => (r ? r[0] + ': ' + r[1] : '')).join('\n') +
+    '\n\nSee it in the portal: ' + SITE + '/admin/#quote\n';
+  const options = { name: 'Borne to Bake website', attachments: blobs };
+  if (q.email) options.replyTo = q.email;
+  MailApp.sendEmail(quoteEmail_(), 'New quote request: ' + q.name.slice(0, 60) + ', ' + q.items.join(' + ') + ', ' + fmtDay_(q.date), body, options);
+}
+
+/**
+ * A short confirmation. It repeats only the multiple-choice answers, never what was typed, so the
+ * form can't be used to send someone else a message of the sender's choosing.
+ */
+function copyToCustomer_(q) {
+  if (!q.email || !underLimit_('to_' + Utilities.base64EncodeWebSafe(q.email.toLowerCase()).slice(0, 200), 2, 21600)) return false;
+  if (!underLimit_('copies', COPIES_PER_6H, 21600)) return false;
+  const first = ((/^[A-Za-zÀ-ÖØ-öø-ÿ'-]{1,20}/.exec(q.name) || [])[0]) || 'there';
+  const how = { Text: 'text you', Call: 'call you', Email: 'email you' }[q.contact];
+  MailApp.sendEmail(q.email, 'We received your quote request', [
+    'Hi ' + first + ',', '',
+    'Thanks for thinking of Borne to Bake! Tiffany will ' + how + ' to go over the details and put together your quote.', '',
+    'Interested in: ' + q.items.join(', '),
+    'Occasion: ' + q.occasion,
+    'Date: ' + fmtDay_(q.date) + (q.flexible ? ' (flexible)' : ''),
+    'Serving: About ' + q.guests,
+    'Pickup or delivery: ' + q.handoff, '',
+    'This is a request, not an order. Your date is held once you and Tiffany agree on the details and payment is made.', '',
+    'Need to add something? Just reply to this email.', '',
+    'Borne to Bake', SITE,
+  ].join('\n'), { name: 'Borne to Bake', replyTo: quoteEmail_() });
+  return true;
+}
+
+/** The sheet row number of a request, or 0. */
+function quoteRow_(sh, id) {
+  const n = sh.getLastRow() - 1;
+  if (n <= 0 || !idOk_(id)) return 0;
+  const ids = sh.getRange(2, Q_ID, n, 1).getValues();
+  for (let i = 0; i < n; i++) if (String(ids[i][0]) === id) return i + 2;
+  return 0;
+}
+
+/** For the portal: every request, newest first (up to 300). */
+function quotes_() {
+  const book = quoteBook_();
+  const sh = book.getSheetByName('Requests');
+  const n = sh.getLastRow() - 1;
+  const rows = n > 0 ? sh.getRange(2, 1, n, QUOTE_COLS.length).getValues() : [];
+  const list = [];
+  rows.forEach(r => {
+    let q;
+    try { q = JSON.parse(r[Q_DATA - 1]); } catch (err) { return; } // a row someone typed into the sheet
+    q.photos = (q.photos || []).length;
+    q.status = QUOTE_STATUSES.indexOf(r[Q_STATUS - 1]) >= 0 ? r[Q_STATUS - 1] : 'New';
+    q.notes = String(r[Q_NOTES - 1] || '');
+    list.push(q);
+  });
+  list.sort((a, b) => (a.received < b.received ? 1 : -1));
+  return { ok: true, sheetUrl: book.getUrl(), quotes: list.slice(0, 300) };
+}
+
+function quotePhoto_(req) {
+  const sh = quoteSheet_();
+  const row = quoteRow_(sh, req.id);
+  const fileId = row && (JSON.parse(sh.getRange(row, Q_DATA).getValue()).photos || [])[Number(req.n)];
+  if (!fileId) return { ok: false, error: 'missing', message: 'That photo is no longer there.' };
+  return { ok: true, base64: Utilities.base64Encode(DriveApp.getFileById(fileId).getBlob().getBytes()) };
+}
+
+function quoteUpdate_(req) {
+  if (req.status !== undefined && QUOTE_STATUSES.indexOf(req.status) < 0) return { ok: false, error: 'bad_status' };
+  return withQuoteRow_(req.id, (sh, row) => {
+    if (req.status !== undefined) sh.getRange(row, Q_STATUS).setValue(req.status);
+    if (req.notes !== undefined) sh.getRange(row, Q_NOTES).setValue(text_(clip_(req.notes, 3000)));
+  });
+}
+
+/** Removes the request from the sheet. Its photos go to the Drive trash. */
+function quoteDelete_(req) {
+  return withQuoteRow_(req.id, (sh, row) => {
+    const q = JSON.parse(sh.getRange(row, Q_DATA).getValue());
+    (q.photos || []).forEach(id => {
+      try { DriveApp.getFileById(id).setTrashed(true); } catch (err) { console.error(err); }
+    });
+    sh.deleteRow(row);
+  });
+}
+
+function withQuoteRow_(id, fn) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const sh = quoteSheet_();
+    const row = quoteRow_(sh, id);
+    if (!row) return { ok: false, error: 'missing', message: 'That request is no longer there.' };
+    fn(sh, row);
+    return { ok: true };
+  } finally {
+    lock.releaseLock();
+  }
 }

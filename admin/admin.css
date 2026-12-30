@@ -192,3 +192,28 @@ details summary { cursor: pointer; color: var(--copper-dark); font-size: .9rem; 
 .usage-table th { text-align: left; color: var(--muted); font-weight: 700; padding: .4rem .5rem; border-bottom: 1.5px solid var(--line); white-space: nowrap; }
 .usage-table td { padding: .4rem .5rem; border-bottom: 1px solid var(--line); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .mono { font-family: ui-monospace, Consolas, monospace; font-size: .82rem; }
+
+/* ---------- Quote requests ---------- */
+.quote-tools { margin: 0; }
+.trial-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; }
+.trial-note p { margin: 0; flex: 1 1 320px; }
+.pills { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
+.pill { font: inherit; font-size: .9rem; font-weight: 700; padding: .35em .9em; border-radius: 999px; border: 1.5px solid var(--line); background: var(--white); color: var(--brown); cursor: pointer; }
+.pill[aria-pressed=true] { background: var(--brown); color: var(--cream); }
+.quote.is-new { box-shadow: 0 0 0 2px var(--gold), var(--shadow); }
+.quote-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: .5rem 1rem; }
+.quote-head h3 { font-size: 1.3rem; margin-bottom: .15rem; overflow-wrap: anywhere; }
+.quote-head .meta { margin: 0; }
+.quote-head select { width: auto; font-weight: 700; }
+.quote .card-actions .btn { overflow-wrap: anywhere; }
+.quote-details { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: .35rem 1rem; margin: 1rem 0; }
+.quote-details dt { font-weight: 700; }
+.quote-details dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.quote-photos { display: flex; flex-wrap: wrap; gap: .6rem; }
+.quote-photos img { width: 150px; height: 150px; object-fit: cover; border-radius: 10px; }
+.quote-notes textarea { margin: .25rem 0 .5rem; font-weight: 400; }
+.quote-delete { font-size: .85rem; margin-top: .6rem; color: var(--red); }
+@media (max-width: 640px) {
+  .quote-details { grid-template-columns: 1fr; gap: 0; }
+  .quote-details dd { margin-bottom: .5rem; }
+}

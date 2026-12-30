@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- TRIAL PAGE: not linked from the website and nothing is sent. Remove "noindex" at launch. -->
+  <!-- TRIAL PAGE: not linked from the website yet. At launch, remove "noindex" and the trial bar. -->
   <meta name="robots" content="noindex, nofollow">
   <title>Request a Quote | Borne to Bake</title>
   <link rel="icon" href="../images/logo-round.webp" type="image/webp">
@@ -15,7 +15,7 @@
 </head>
 <body class="quote-page">
   <div class="trial-bar">
-    <p><strong>Trial page.</strong> Not open to customers yet. Nothing you enter is sent or saved.</p>
+    <p><strong>Trial page.</strong> Not open to customers yet. Requests sent here do go to Tiffany.</p>
   </div>
 
   <header class="quote-header">
@@ -172,6 +172,10 @@
           <p class="note">This is a request, not an order. Your date is held once you and Tiffany agree on the details and payment is made.</p>
         </section>
 
+        <!-- Hidden from people; spam programs tend to fill it in -->
+        <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="leave_empty" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="error send-error" id="send-error" role="alert" hidden></div>
         <div class="step-nav">
           <button type="button" class="btn btn-outline" id="back">Back</button>
           <button type="submit" class="btn btn-primary" id="next">Next</button>
@@ -193,13 +197,6 @@
       </ol>
       <p class="done-more">Need to add something? <a href="../#contact">Text or email us</a> any time.</p>
 
-      <section class="preview" aria-labelledby="preview-title">
-        <p class="preview-tag">Trial only: customers won't see this part</p>
-        <h2 id="preview-title">What Tiffany would receive</h2>
-        <dl id="summary"></dl>
-        <div class="photos" id="summary-photos"></div>
-        <button type="button" class="btn btn-outline" id="again">Try it again</button>
-      </section>
     </div>
   </main>
 

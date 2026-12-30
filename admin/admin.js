@@ -20,8 +20,11 @@
     files: {},          // path -> text
     gallery: [],
     pending: { posts: [], history: [] },
-    tab: sessionStorage.getItem("btb-tab") || "posts",
+    tab: location.hash === "#quote" ? "quote" : sessionStorage.getItem("btb-tab") || "posts",
     localImages: {},    // path -> data URL, for photos uploaded in this visit
+    quotes: null,       // quote requests, once loaded
+    quotesError: "",
+    quotesSheet: "",
     dirty: false,       // unsaved edits on the current tab
   };
 
@@ -381,6 +384,7 @@
     const count = $("#posts-count");
     count.hidden = n === 0;
     count.textContent = n;
+    drawQuoteCount();
     const panel = $("#panel");
     panel.replaceChildren();
     $(".savebar")?.remove();
@@ -468,23 +472,184 @@
     render();
   }
 
-  // ----- Quote form (trial) --------------------------------------------------
+  // ----- Quote requests ------------------------------------------------------
+
+  const QUOTE_STATUSES = ["New", "Contacted", "Quoted", "Booked", "Declined", "Possible spam"];
+  let quoteFilter = "All";
+
+  function drawQuoteCount() {
+    const n = (state.quotes || []).filter((q) => q.status === "New").length;
+    $("#quotes-count").hidden = n === 0;
+    $("#quotes-count").textContent = n;
+  }
+
+  async function loadQuotes() {
+    let out;
+    try { out = await api("quotes"); } catch (e) {
+      if (e.message === "Signed out") return;
+      out = { ok: false, message: e.message };
+    }
+    if (out.ok) {
+      state.quotes = out.quotes;
+      state.quotesSheet = out.sheetUrl;
+      state.quotesError = "";
+    } else {
+      state.quotesError = out.error === "Unknown action"
+        ? "Quote requests aren't switched on yet. The Apps Script code needs its update (tools/admin-backend/SETUP.md, step 7)."
+        : "Couldn't load the requests: " + (out.message || out.error);
+    }
+    drawQuoteCount();
+    if (state.tab === "quote" && !state.dirty) render();
+  }
+
+  // For changes to one request. Returns true when it was saved.
+  async function quoteCall(action, data, okMessage) {
+    try {
+      const out = await api(action, data);
+      if (!out.ok) throw new Error(out.message || out.error);
+      toast(okMessage);
+      return true;
+    } catch (e) {
+      if (e.message !== "Signed out") toast("Couldn't save: " + e.message, true);
+      return false;
+    }
+  }
 
   function renderQuote(panel) {
     panel.append(
-      el("div", { class: "panel-head" }, el("h2", { text: "Request a quote form" })),
-      el("section", { class: "card" },
-        el("h3", { text: "Try it as a customer would" }),
-        el("p", { text: "This is a trial. The website doesn't link to it, and nothing you enter is sent or saved. After you press Send, you'll see the customer's thank-you message and what you would receive." }),
-        el("div", { class: "card-actions" },
-          el("a", { class: "btn btn-primary", href: "../quote/", target: "_blank", rel: "noopener", text: "Open the quote form" }))),
-      el("section", { class: "card" },
-        el("h3", { text: "Questions to think about" }),
-        el("ul", {},
-          ["Is anything missing that you always have to ask? Is anything not worth asking?",
-            "Should customers pick from a list of your flavors, or type their own?",
-            "Should it ask for a budget? It's optional now.",
-            "How soon should we promise you'll reply?"].map((t) => el("li", { text: t })))));
+      el("div", { class: "panel-head" }, el("h2", { text: "Quote requests" }),
+        el("div", { class: "card-actions quote-tools" },
+          el("button", { class: "btn btn-ghost btn-small", type: "button", text: "Refresh", onclick: async (e) => {
+            if (!confirmLeave()) return;
+            state.dirty = false;
+            e.target.disabled = true;
+            await loadQuotes();
+          } }),
+          state.quotesSheet ? el("a", { class: "btn btn-ghost btn-small", href: state.quotesSheet, target: "_blank", rel: "noopener", text: "Open the sheet ↗" }) : null)),
+      el("div", { class: "card trial-note" },
+        el("p", { text: "The form is in trial: customers can't find it on the website yet. Requests you send from it show up here and in your email." }),
+        el("a", { class: "btn btn-primary btn-small", href: "../quote/" + (MOCK ? "?mock" : ""), target: "_blank", rel: "noopener", text: "Open the quote form" })));
+
+    if (state.quotesError) return panel.append(el("p", { class: "empty", text: state.quotesError }));
+    if (!state.quotes) return panel.append(el("p", { class: "empty", text: "Loading requests…" }));
+    if (!state.quotes.length) return panel.append(el("p", { class: "empty", text: "No requests yet." }));
+
+    const pills = el("div", { class: "pills", role: "group", "aria-label": "Show requests by status" });
+    const list = el("div", {});
+    panel.append(pills, list);
+
+    function drawPills() {
+      pills.replaceChildren(...["All", ...QUOTE_STATUSES].map((s) => {
+        const n = s === "All" ? state.quotes.length : state.quotes.filter((q) => q.status === s).length;
+        if (!n && s !== "All" && s !== quoteFilter) return null;
+        return el("button", { class: "pill", type: "button", "aria-pressed": String(s === quoteFilter), text: `${s} (${n})`, onclick: () => {
+          if (!confirmLeave()) return;
+          state.dirty = false;
+          quoteFilter = s;
+          drawPills();
+          drawList();
+        } });
+      }).filter(Boolean));
+    }
+
+    function drawList() {
+      const shown = state.quotes.filter((q) => quoteFilter === "All" || q.status === quoteFilter);
+      list.replaceChildren(...(shown.length ? shown.map(card) : [el("p", { class: "empty", text: "No requests with this status." })]));
+    }
+
+    function card(q) {
+      const qty = Object.entries(q.quantities || {}).map(([k, v]) => `${k}: ${v}`).join(", ");
+      const details = [
+        ["Date needed", fmtLongDate(q.date) + (q.flexible ? " (flexible)" : "")],
+        ["Occasion", q.occasion],
+        ["Serving", "About " + q.guests],
+        ["Quantities", qty],
+        ["Pickup or delivery", q.handoff + (q.handoff === "Delivery" && q.place ? " to " + q.place : "")],
+        ["Ideas", q.ideas],
+        ["Flavors", q.flavors],
+        ["Allergies or dietary needs", q.allergies],
+        ["Budget", q.budget],
+      ].filter((r) => r[1]);
+
+      const contacts = [
+        q.phone && ["Text", "sms:+1" + q.phone, "Text " + fmtPhone(q.phone)],
+        q.phone && ["Call", "tel:+1" + q.phone, "Call"],
+        q.email && ["Email", "mailto:" + encodeURIComponent(q.email).replace("%40", "@"), "Email " + q.email],
+      ].filter(Boolean).sort((a, b) => (b[0] === q.contact) - (a[0] === q.contact));
+
+      const status = el("select", { "aria-label": "Status of " + q.name + "'s request", onchange: async () => {
+        const before = q.status;
+        status.disabled = true;
+        const ok = await quoteCall("quoteUpdate", { id: q.id, status: status.value }, "Status saved.");
+        status.disabled = false;
+        if (ok) q.status = status.value; else status.value = before;
+        article.classList.toggle("is-new", q.status === "New");
+        drawQuoteCount();
+        drawPills();
+      } }, QUOTE_STATUSES.map((s) => el("option", { value: s, selected: s === q.status, text: s })));
+
+      const notes = el("textarea", { rows: 2, maxlength: "3000", placeholder: "Price quoted, design decisions, anything to remember" }, q.notes || "");
+      const saveNotes = el("button", { class: "btn btn-primary btn-small", type: "button", text: "Save notes", hidden: true, onclick: async () => {
+        const text = notes.value;
+        saveNotes.disabled = true;
+        const ok = await quoteCall("quoteUpdate", { id: q.id, notes: text }, "Notes saved.");
+        saveNotes.disabled = false;
+        if (!ok) return;
+        q.notes = text;
+        checkNotes();
+      } });
+      const checkNotes = () => {
+        saveNotes.hidden = notes.value === (q.notes || "");
+        state.dirty = [...list.querySelectorAll(".quote-notes button")].some((b) => !b.hidden);
+      };
+      notes.addEventListener("input", checkNotes);
+
+      const photoBox = el("div", { class: "quote-photos" });
+      const article = el("article", { class: "card quote" + (q.status === "New" ? " is-new" : "") },
+        el("div", { class: "quote-head" },
+          el("div", {},
+            el("h3", { text: q.name + (q.company ? `, ${q.company}` : "") }),
+            el("p", { class: "meta", text: `${q.items.join(", ")} · received ${fmtWhen(q.received)}` })),
+          status),
+        el("div", { class: "card-actions" }, contacts.map(([, href, text], i) =>
+          el("a", { class: "btn btn-small " + (i ? "btn-ghost" : "btn-primary"), href, text }))),
+        el("p", { class: "hint", text: "Prefers: " + q.contact.toLowerCase() }),
+        el("dl", { class: "quote-details" }, details.flatMap(([k, v]) => [el("dt", { text: k }), el("dd", { text: v })])),
+        q.photos ? el("div", {}, el("button", { class: "btn btn-ghost btn-small", type: "button",
+          text: q.photos === 1 ? "Show 1 photo" : `Show ${q.photos} photos`, onclick: (e) => showPhotos(e.target) }), photoBox) : null,
+        el("div", { class: "quote-notes" }, el("label", {}, "Private notes", notes), saveNotes),
+        el("button", { class: "link-btn quote-delete", type: "button", text: "Delete this request", onclick: async () => {
+          if (!confirm(`Delete ${q.name}'s request? This can't be undone in the portal.`)) return;
+          if (!await quoteCall("quoteDelete", { id: q.id }, "Request deleted.")) return;
+          state.quotes = state.quotes.filter((x) => x !== q);
+          article.remove();
+          checkNotes();
+          drawQuoteCount();
+          if (!state.quotes.length) render(); else drawPills();
+        } }));
+
+      async function showPhotos(button) {
+        button.disabled = true;
+        button.textContent = "Loading…";
+        const got = await Promise.all([...Array(q.photos).keys()].map((n) => api("quotePhoto", { id: q.id, n }).catch(() => ({ ok: false }))));
+        photoBox.replaceChildren(...got.map((out, i) => {
+          if (!out.ok) return el("p", { class: "hint", text: `Photo ${i + 1} couldn't be loaded.` });
+          const bytes = Uint8Array.from(atob(out.base64), (c) => c.charCodeAt(0));
+          const url = URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" }));
+          return el("a", { href: url, target: "_blank", title: "Open full size" }, el("img", { src: url, alt: `Inspiration photo ${i + 1} from ${q.name}` }));
+        }));
+        button.remove();
+      }
+      return article;
+    }
+
+    drawPills();
+    drawList();
+  }
+
+  function fmtLongDate(d) {
+    const x = new Date(d + "T12:00:00");
+    return isNaN(x) ? d : x.toLocaleDateString(undefined, { weekday: "short", month: "long", day: "numeric", year: "numeric" });
   }
 
   // ----- Gallery -------------------------------------------------------------
@@ -1044,6 +1209,7 @@
   function signOut(message) {
     if (state.session && !MOCK) api("logout").catch(() => {});
     state.session = "";
+    state.quotes = null;
     sessionStorage.removeItem("btb-session");
     $("#app").hidden = true;
     $("#login").hidden = false;
@@ -1060,6 +1226,7 @@
       $("#app").hidden = false;
       render();
       watchStatus();
+      loadQuotes();
     } catch (e) {
       if (e.message !== "Signed out") signOut(e.message);
     } finally {
@@ -1153,6 +1320,27 @@
     if (action === "undo") return { ok: false, message: "Undo isn't available in test mode." };
     if (action === "changePin") return /^\d{4,12}$/.test(d.next) ? { ok: true } : { ok: false, message: "Bad PIN" };
     if (action === "stats") return mockStats(d.days);
+    if (action === "quotes") {
+      mock.quotes = mock.quotes || [
+        { id: "mockquote1", name: "Sample Customer", company: "", contact: "Text", phone: "3175550100", email: "sample@example.com", items: ["Cake", "Cupcakes"],
+          occasion: "Birthday", date: "2027-02-20", flexible: true, guests: 25, quantities: { Cupcakes: "2 dozen" }, handoff: "Delivery", place: "Zionsville",
+          ideas: "Pastel butterflies", flavors: "Lemon with raspberry", allergies: "", budget: "", photos: 2, received: new Date(Date.now() - 36e5).toISOString(), status: "New", notes: "" },
+        { id: "mockquote2", name: "Sample Office", company: "Example Co.", contact: "Email", phone: "", email: "office@example.com", items: ["Cookies"],
+          occasion: "Corporate", date: "2027-03-05", flexible: false, guests: 80, quantities: {}, handoff: "Pickup", place: "",
+          ideas: "", flavors: "", allergies: "One nut allergy", budget: "", photos: 0, received: "2026-12-28T15:00:00Z", status: "Quoted", notes: "Sent the price Monday" },
+      ];
+      return { ok: true, sheetUrl: "https://docs.google.com/", quotes: mock.quotes.map((q) => ({ ...q })) };
+    }
+    if (action === "quoteUpdate") {
+      const q = mock.quotes.find((x) => x.id === d.id);
+      for (const k of ["status", "notes"]) if (d[k] !== undefined) q[k] = d[k];
+      return { ok: true };
+    }
+    if (action === "quoteDelete") { mock.quotes = mock.quotes.filter((x) => x.id !== d.id); return { ok: true }; }
+    if (action === "quotePhoto") {
+      const buf = new Uint8Array(await (await fetch("../images/gallery/" + ["blackberry-cake.jpg", "christmas-sugar-cookies.jpg"][d.n])).arrayBuffer());
+      return { ok: true, base64: btoa(Array.from(buf, (b) => String.fromCharCode(b)).join("")) };
+    }
     if (action === "status") return { ok: true, live: true };
     if (action === "logout") return { ok: true };
     return { ok: false, error: "unknown" };
